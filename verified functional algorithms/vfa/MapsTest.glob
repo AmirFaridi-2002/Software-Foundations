@@ -1,0 +1,315 @@
+DIGEST e583cf168b14f3e92fde4b825777f502
+FVFA.MapsTest
+R70:75 Coq.Strings.String <> <> lib
+R102:105 VFA.Maps <> <> lib
+ax 119:125 <> MISSING
+mod 142:146 <> Check
+R212:218 VFA.MapsTest <> MISSING defax
+R212:218 VFA.MapsTest <> MISSING defax
+R411:414 Coq.Init.Datatypes <> Some constr
+R411:414 Coq.Init.Datatypes <> Some constr
+R594:597 Coq.Init.Datatypes <> None constr
+R594:597 Coq.Init.Datatypes <> None constr
+R679:683 VFA.MapsTest Check <> mod
+R711:714 VFA.Maps <> <> lib
+R724:728 VFA.MapsTest Check <> mod
+def 732:740 <> Unnamed_thm
+R737:740 Coq.Init.Logic <> True ind
+R888:900 VFA.Maps <> t_apply_empty prfax
+binder 913:913 <> A:3
+R928:930 Coq.Init.Datatypes <> nat ind
+binder 924:924 <> x:4
+R938:938 VFA.MapsTest <> A:3 var
+binder 934:934 <> v:5
+R943:944 Coq.Init.Logic <> eq ind
+R946:946 VFA.MapsTest <> A:3 var
+R950:956 VFA.Maps <> t_empty def
+R958:958 VFA.MapsTest <> A:3 var
+R960:960 VFA.MapsTest <> v:5 var
+R962:962 VFA.MapsTest <> x:4 var
+R965:965 VFA.MapsTest <> v:5 var
+R888:900 VFA.Maps <> t_apply_empty prfax
+binder 913:913 <> A:6
+R928:930 Coq.Init.Datatypes <> nat ind
+binder 924:924 <> x:7
+R938:938 VFA.MapsTest <> A:6 var
+binder 934:934 <> v:8
+R943:944 Coq.Init.Logic <> eq ind
+R946:946 VFA.MapsTest <> A:6 var
+R950:956 VFA.Maps <> t_empty def
+R958:958 VFA.MapsTest <> A:6 var
+R960:960 VFA.MapsTest <> v:8 var
+R962:962 VFA.MapsTest <> x:7 var
+R965:965 VFA.MapsTest <> v:8 var
+R1017:1029 VFA.Maps <> t_apply_empty prfax
+def 1032:1040 <> Unnamed_thm
+R1037:1040 Coq.Init.Logic <> True ind
+R1195:1205 VFA.Maps <> t_update_eq prfax
+binder 1218:1218 <> A:9
+R1233:1241 VFA.Maps <> total_map def
+R1243:1243 VFA.MapsTest <> A:9 var
+binder 1229:1229 <> m:10
+R1251:1253 Coq.Init.Datatypes <> nat ind
+binder 1247:1247 <> x:11
+R1261:1261 VFA.MapsTest <> A:9 var
+binder 1257:1257 <> v:12
+R1267:1268 Coq.Init.Logic <> eq ind
+R1270:1270 VFA.MapsTest <> A:9 var
+R1274:1281 VFA.Maps <> t_update def
+R1283:1283 VFA.MapsTest <> A:9 var
+R1285:1285 VFA.MapsTest <> m:10 var
+R1287:1287 VFA.MapsTest <> x:11 var
+R1289:1289 VFA.MapsTest <> v:12 var
+R1291:1291 VFA.MapsTest <> x:11 var
+R1294:1294 VFA.MapsTest <> v:12 var
+R1195:1205 VFA.Maps <> t_update_eq prfax
+binder 1218:1218 <> A:13
+R1233:1241 VFA.Maps <> total_map def
+R1243:1243 VFA.MapsTest <> A:13 var
+binder 1229:1229 <> m:14
+R1251:1253 Coq.Init.Datatypes <> nat ind
+binder 1247:1247 <> x:15
+R1261:1261 VFA.MapsTest <> A:13 var
+binder 1257:1257 <> v:16
+R1267:1268 Coq.Init.Logic <> eq ind
+R1270:1270 VFA.MapsTest <> A:13 var
+R1274:1281 VFA.Maps <> t_update def
+R1283:1283 VFA.MapsTest <> A:13 var
+R1285:1285 VFA.MapsTest <> m:14 var
+R1287:1287 VFA.MapsTest <> x:15 var
+R1289:1289 VFA.MapsTest <> v:16 var
+R1291:1291 VFA.MapsTest <> x:15 var
+R1294:1294 VFA.MapsTest <> v:16 var
+R1346:1356 VFA.Maps <> t_update_eq prfax
+def 1359:1367 <> Unnamed_thm
+R1364:1367 Coq.Init.Logic <> True ind
+R1524:1535 VFA.Maps <> t_update_neq prfax
+binder 1548:1548 <> X:17
+R1563:1563 VFA.MapsTest <> X:17 var
+binder 1559:1559 <> v:18
+R1575:1577 Coq.Init.Datatypes <> nat ind
+binder 1567:1568 <> x1:19
+binder 1570:1571 <> x2:20
+R1585:1593 VFA.Maps <> total_map def
+R1595:1595 VFA.MapsTest <> X:17 var
+binder 1581:1581 <> m:21
+R1606:1608 Coq.Init.Logic <> not def
+R1612:1613 Coq.Init.Logic <> eq ind
+R1615:1617 Coq.Init.Datatypes <> nat ind
+R1619:1620 VFA.MapsTest <> x1:19 var
+R1622:1623 VFA.MapsTest <> x2:20 var
+R1629:1630 Coq.Init.Logic <> eq ind
+R1632:1632 VFA.MapsTest <> X:17 var
+R1636:1643 VFA.Maps <> t_update def
+R1645:1645 VFA.MapsTest <> X:17 var
+R1647:1647 VFA.MapsTest <> m:21 var
+R1649:1650 VFA.MapsTest <> x1:19 var
+R1652:1652 VFA.MapsTest <> v:18 var
+R1654:1655 VFA.MapsTest <> x2:20 var
+R1659:1659 VFA.MapsTest <> m:21 var
+R1661:1662 VFA.MapsTest <> x2:20 var
+R1524:1535 VFA.Maps <> t_update_neq prfax
+binder 1548:1548 <> X:22
+R1563:1563 VFA.MapsTest <> X:22 var
+binder 1559:1559 <> v:23
+R1575:1577 Coq.Init.Datatypes <> nat ind
+binder 1567:1568 <> x1:24
+binder 1570:1571 <> x2:25
+R1585:1593 VFA.Maps <> total_map def
+R1595:1595 VFA.MapsTest <> X:22 var
+binder 1581:1581 <> m:26
+R1606:1608 Coq.Init.Logic <> not def
+R1612:1613 Coq.Init.Logic <> eq ind
+R1615:1617 Coq.Init.Datatypes <> nat ind
+R1619:1620 VFA.MapsTest <> x1:24 var
+R1622:1623 VFA.MapsTest <> x2:25 var
+R1629:1630 Coq.Init.Logic <> eq ind
+R1632:1632 VFA.MapsTest <> X:22 var
+R1636:1643 VFA.Maps <> t_update def
+R1645:1645 VFA.MapsTest <> X:22 var
+R1647:1647 VFA.MapsTest <> m:26 var
+R1649:1650 VFA.MapsTest <> x1:24 var
+R1652:1652 VFA.MapsTest <> v:23 var
+R1654:1655 VFA.MapsTest <> x2:25 var
+R1659:1659 VFA.MapsTest <> m:26 var
+R1661:1662 VFA.MapsTest <> x2:25 var
+R1715:1726 VFA.Maps <> t_update_neq prfax
+def 1729:1737 <> Unnamed_thm
+R1734:1737 Coq.Init.Logic <> True ind
+R1900:1914 VFA.Maps <> t_update_shadow prfax
+binder 1927:1927 <> A:27
+R1942:1950 VFA.Maps <> total_map def
+R1952:1952 VFA.MapsTest <> A:27 var
+binder 1938:1938 <> m:28
+R1964:1964 VFA.MapsTest <> A:27 var
+binder 1956:1957 <> v1:29
+binder 1959:1960 <> v2:30
+R1972:1974 Coq.Init.Datatypes <> nat ind
+binder 1968:1968 <> x:31
+R1980:1981 Coq.Init.Logic <> eq ind
+R1984:1992 VFA.Maps <> total_map def
+R1994:1994 VFA.MapsTest <> A:27 var
+R1999:2006 VFA.Maps <> t_update def
+R2008:2008 VFA.MapsTest <> A:27 var
+R2012:2019 VFA.Maps <> t_update def
+R2021:2021 VFA.MapsTest <> A:27 var
+R2023:2023 VFA.MapsTest <> m:28 var
+R2025:2025 VFA.MapsTest <> x:31 var
+R2027:2028 VFA.MapsTest <> v1:29 var
+R2031:2031 VFA.MapsTest <> x:31 var
+R2033:2034 VFA.MapsTest <> v2:30 var
+R2042:2049 VFA.Maps <> t_update def
+R2051:2051 VFA.MapsTest <> A:27 var
+R2053:2053 VFA.MapsTest <> m:28 var
+R2055:2055 VFA.MapsTest <> x:31 var
+R2057:2058 VFA.MapsTest <> v2:30 var
+R1900:1914 VFA.Maps <> t_update_shadow prfax
+binder 1927:1927 <> A:32
+R1942:1950 VFA.Maps <> total_map def
+R1952:1952 VFA.MapsTest <> A:32 var
+binder 1938:1938 <> m:33
+R1964:1964 VFA.MapsTest <> A:32 var
+binder 1956:1957 <> v1:34
+binder 1959:1960 <> v2:35
+R1972:1974 Coq.Init.Datatypes <> nat ind
+binder 1968:1968 <> x:36
+R1980:1981 Coq.Init.Logic <> eq ind
+R1984:1992 VFA.Maps <> total_map def
+R1994:1994 VFA.MapsTest <> A:32 var
+R1999:2006 VFA.Maps <> t_update def
+R2008:2008 VFA.MapsTest <> A:32 var
+R2012:2019 VFA.Maps <> t_update def
+R2021:2021 VFA.MapsTest <> A:32 var
+R2023:2023 VFA.MapsTest <> m:33 var
+R2025:2025 VFA.MapsTest <> x:36 var
+R2027:2028 VFA.MapsTest <> v1:34 var
+R2031:2031 VFA.MapsTest <> x:36 var
+R2033:2034 VFA.MapsTest <> v2:35 var
+R2042:2049 VFA.Maps <> t_update def
+R2051:2051 VFA.MapsTest <> A:32 var
+R2053:2053 VFA.MapsTest <> m:33 var
+R2055:2055 VFA.MapsTest <> x:36 var
+R2057:2058 VFA.MapsTest <> v2:35 var
+R2111:2125 VFA.Maps <> t_update_shadow prfax
+def 2128:2136 <> Unnamed_thm
+R2133:2136 Coq.Init.Logic <> True ind
+R2295:2307 VFA.Maps <> t_update_same prfax
+binder 2320:2320 <> X:37
+R2335:2337 Coq.Init.Datatypes <> nat ind
+binder 2331:2331 <> x:38
+R2345:2353 VFA.Maps <> total_map def
+R2355:2355 VFA.MapsTest <> X:37 var
+binder 2341:2341 <> m:39
+R2361:2362 Coq.Init.Logic <> eq ind
+R2365:2373 VFA.Maps <> total_map def
+R2375:2375 VFA.MapsTest <> X:37 var
+R2380:2387 VFA.Maps <> t_update def
+R2389:2389 VFA.MapsTest <> X:37 var
+R2391:2391 VFA.MapsTest <> m:39 var
+R2393:2393 VFA.MapsTest <> x:38 var
+R2396:2396 VFA.MapsTest <> m:39 var
+R2398:2398 VFA.MapsTest <> x:38 var
+R2402:2402 VFA.MapsTest <> m:39 var
+R2295:2307 VFA.Maps <> t_update_same prfax
+binder 2320:2320 <> X:40
+R2335:2337 Coq.Init.Datatypes <> nat ind
+binder 2331:2331 <> x:41
+R2345:2353 VFA.Maps <> total_map def
+R2355:2355 VFA.MapsTest <> X:40 var
+binder 2341:2341 <> m:42
+R2361:2362 Coq.Init.Logic <> eq ind
+R2365:2373 VFA.Maps <> total_map def
+R2375:2375 VFA.MapsTest <> X:40 var
+R2380:2387 VFA.Maps <> t_update def
+R2389:2389 VFA.MapsTest <> X:40 var
+R2391:2391 VFA.MapsTest <> m:42 var
+R2393:2393 VFA.MapsTest <> x:41 var
+R2396:2396 VFA.MapsTest <> m:42 var
+R2398:2398 VFA.MapsTest <> x:41 var
+R2402:2402 VFA.MapsTest <> m:42 var
+R2454:2466 VFA.Maps <> t_update_same prfax
+def 2469:2477 <> Unnamed_thm
+R2474:2477 Coq.Init.Logic <> True ind
+R2642:2657 VFA.Maps <> t_update_permute prfax
+binder 2670:2670 <> X:43
+R2689:2689 VFA.MapsTest <> X:43 var
+binder 2681:2682 <> v1:44
+binder 2684:2685 <> v2:45
+R2701:2703 Coq.Init.Datatypes <> nat ind
+binder 2693:2694 <> x1:46
+binder 2696:2697 <> x2:47
+R2711:2719 VFA.Maps <> total_map def
+R2721:2721 VFA.MapsTest <> X:43 var
+binder 2707:2707 <> m:48
+R2732:2734 Coq.Init.Logic <> not def
+R2738:2739 Coq.Init.Logic <> eq ind
+R2741:2743 Coq.Init.Datatypes <> nat ind
+R2745:2746 VFA.MapsTest <> x2:47 var
+R2748:2749 VFA.MapsTest <> x1:46 var
+R2756:2757 Coq.Init.Logic <> eq ind
+R2760:2768 VFA.Maps <> total_map def
+R2770:2770 VFA.MapsTest <> X:43 var
+R2775:2782 VFA.Maps <> t_update def
+R2784:2784 VFA.MapsTest <> X:43 var
+R2788:2795 VFA.Maps <> t_update def
+R2797:2797 VFA.MapsTest <> X:43 var
+R2799:2799 VFA.MapsTest <> m:48 var
+R2801:2802 VFA.MapsTest <> x2:47 var
+R2804:2805 VFA.MapsTest <> v2:45 var
+R2808:2809 VFA.MapsTest <> x1:46 var
+R2811:2812 VFA.MapsTest <> v1:44 var
+R2820:2827 VFA.Maps <> t_update def
+R2829:2829 VFA.MapsTest <> X:43 var
+R2833:2840 VFA.Maps <> t_update def
+R2842:2842 VFA.MapsTest <> X:43 var
+R2844:2844 VFA.MapsTest <> m:48 var
+R2846:2847 VFA.MapsTest <> x1:46 var
+R2849:2850 VFA.MapsTest <> v1:44 var
+R2853:2854 VFA.MapsTest <> x2:47 var
+R2856:2857 VFA.MapsTest <> v2:45 var
+R2642:2657 VFA.Maps <> t_update_permute prfax
+binder 2670:2670 <> X:49
+R2689:2689 VFA.MapsTest <> X:49 var
+binder 2681:2682 <> v1:50
+binder 2684:2685 <> v2:51
+R2701:2703 Coq.Init.Datatypes <> nat ind
+binder 2693:2694 <> x1:52
+binder 2696:2697 <> x2:53
+R2711:2719 VFA.Maps <> total_map def
+R2721:2721 VFA.MapsTest <> X:49 var
+binder 2707:2707 <> m:54
+R2732:2734 Coq.Init.Logic <> not def
+R2738:2739 Coq.Init.Logic <> eq ind
+R2741:2743 Coq.Init.Datatypes <> nat ind
+R2745:2746 VFA.MapsTest <> x2:53 var
+R2748:2749 VFA.MapsTest <> x1:52 var
+R2756:2757 Coq.Init.Logic <> eq ind
+R2760:2768 VFA.Maps <> total_map def
+R2770:2770 VFA.MapsTest <> X:49 var
+R2775:2782 VFA.Maps <> t_update def
+R2784:2784 VFA.MapsTest <> X:49 var
+R2788:2795 VFA.Maps <> t_update def
+R2797:2797 VFA.MapsTest <> X:49 var
+R2799:2799 VFA.MapsTest <> m:54 var
+R2801:2802 VFA.MapsTest <> x2:53 var
+R2804:2805 VFA.MapsTest <> v2:51 var
+R2808:2809 VFA.MapsTest <> x1:52 var
+R2811:2812 VFA.MapsTest <> v1:50 var
+R2820:2827 VFA.Maps <> t_update def
+R2829:2829 VFA.MapsTest <> X:49 var
+R2833:2840 VFA.Maps <> t_update def
+R2842:2842 VFA.MapsTest <> X:49 var
+R2844:2844 VFA.MapsTest <> m:54 var
+R2846:2847 VFA.MapsTest <> x1:52 var
+R2849:2850 VFA.MapsTest <> v1:50 var
+R2853:2854 VFA.MapsTest <> x2:53 var
+R2856:2857 VFA.MapsTest <> v2:51 var
+R2910:2925 VFA.Maps <> t_update_permute prfax
+def 2928:2936 <> Unnamed_thm
+R2933:2936 Coq.Init.Logic <> True ind
+R4087:4099 VFA.Maps <> t_apply_empty prfax
+R4162:4172 VFA.Maps <> t_update_eq prfax
+R4236:4247 VFA.Maps <> t_update_neq prfax
+R4314:4328 VFA.Maps <> t_update_shadow prfax
+R4393:4405 VFA.Maps <> t_update_same prfax
+R4473:4488 VFA.Maps <> t_update_permute prfax

@@ -1,0 +1,2126 @@
+DIGEST 33e76e8397adc0fed31133189eff2b5b
+FQC.TImp
+R173:176 Coq.Bool.Bool <> <> lib
+R178:182 Coq.Arith.Arith <> <> lib
+R184:188 Coq.Arith.EqNat <> <> lib
+R190:193 Coq.Lists.List <> <> lib
+R203:215 Coq.Lists.List ListNotations <> mod
+R250:259 QuickChick.QuickChick <> <> lib
+R261:267 QuickChick.Tactics <> <> lib
+R277:286 QuickChick.Checker QcNotation <> mod
+R288:304 QuickChick.Generators QcDefaultNotation <> mod
+R393:394 QC.QC <> <> lib
+ind 2679:2680 <> id
+constr 2688:2689 <> Id
+R2696:2699 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2693:2695 Coq.Init.Datatypes <> nat ind
+R2700:2701 QC.TImp <> id:1 ind
+scheme 2679:2680 <> id_rect
+scheme 2679:2680 <> id_ind
+scheme 2679:2680 <> id_rec
+scheme 2679:2680 <> id_sind
+def 3028:3034 <> max_elt
+R3040:3043 Coq.Init.Datatypes <> list ind
+R3045:3046 QC.TImp <> id ind
+binder 3037:3038 <> al:3
+R3051:3053 Coq.Init.Datatypes <> nat ind
+R3066:3067 QC.TImp <> al:3 var
+R3078:3080 Coq.Init.Datatypes <> nil constr
+R3091:3091 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3097:3099 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3092:3093 QC.TImp <> Id constr
+R3107:3109 Coq.Init.Peano <> max abbrev
+R3115:3121 QC.TImp <> max_elt:4 def
+def 3147:3151 <> fresh
+R3157:3160 Coq.Init.Datatypes <> list ind
+R3162:3163 QC.TImp <> id ind
+binder 3154:3155 <> al:6
+R3168:3169 QC.TImp <> id ind
+R3176:3177 QC.TImp <> Id constr
+R3180:3180 Coq.Init.Datatypes <> S constr
+R3183:3189 QC.TImp <> max_elt def
+R3191:3192 QC.TImp <> al:6 var
+inst 3332:3340 <> eq_id_dec
+R3351:3352 QC.TImp <> id ind
+binder 3343:3344 <> x1:7
+binder 3346:3347 <> x2:8
+R3357:3359 QuickChick.Decidability <> Dec class
+R3364:3366 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3362:3363 QC.TImp <> x1:7 var
+R3367:3368 QC.TImp <> x2:8 var
+inst 3563:3569 <> show_id
+R3573:3576 QuickChick.Show <> Show class
+R3578:3579 QC.TImp <> id ind
+R3588:3591 QuickChick.Show <> show meth
+binder 3593:3593 <> x:9
+R3613:3613 QC.TImp <> x:9 var
+R3604:3605 QC.TImp <> Id constr
+R3618:3621 QuickChick.Show <> show meth
+def 4064:4076 <> get_fresh_ids
+binder 4078:4078 <> n:11
+binder 4080:4080 <> l:12
+R4093:4093 QC.TImp <> n:11 var
+R4109:4109 QC.TImp <> l:12 var
+R4115:4115 Coq.Init.Datatypes <> S constr
+R4123:4135 QC.TImp <> get_fresh_ids:13 def
+R4141:4141 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4149:4153 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4142:4146 QC.TImp <> fresh def
+R4148:4148 QC.TImp <> l:12 var
+R4154:4154 QC.TImp <> l:12 var
+inst 4555:4562 <> shrinkId
+R4566:4571 QuickChick.Classes <> Shrink class
+R4573:4574 QC.TImp <> id ind
+R4583:4588 QuickChick.Classes <> shrink meth
+binder 4590:4590 <> x:15
+R4595:4596 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+ind 4741:4742 <> ty
+constr 4747:4751 <> TBool
+constr 4755:4758 <> TNat
+scheme 4741:4742 <> ty_rect
+scheme 4741:4742 <> ty_ind
+scheme 4741:4742 <> ty_rec
+scheme 4741:4742 <> ty_sind
+R5345:5354 QC.TImp <> GenSizedty inst
+R5398:5405 QC.TImp <> Shrinkty inst
+R5448:5453 QC.TImp <> Showty inst
+inst 5846:5854 <> eq_dec_ty
+R5863:5864 QC.TImp <> ty ind
+binder 5857:5857 <> x:37
+binder 5859:5859 <> y:38
+R5869:5871 QuickChick.Decidability <> Dec class
+R5875:5877 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5874:5874 QC.TImp <> x:37 var
+R5878:5878 QC.TImp <> y:38 var
+def 7007:7009 <> Map
+binder 7011:7011 <> A:39
+R7016:7019 Coq.Init.Datatypes <> list ind
+R7024:7026 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R7022:7023 QC.TImp <> id ind
+R7027:7027 QC.TImp <> A:39 var
+def 7086:7094 <> map_empty
+binder 7097:7097 <> A:40
+R7102:7104 QC.TImp <> Map def
+R7106:7106 QC.TImp <> A:40 var
+R7111:7112 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 7292:7298 <> map_get
+binder 7301:7301 <> A:41
+R7309:7311 QC.TImp <> Map def
+R7313:7313 QC.TImp <> A:41 var
+binder 7305:7305 <> m:42
+binder 7316:7316 <> x:43
+R7320:7325 Coq.Init.Datatypes <> option ind
+R7327:7327 QC.TImp <> A:41 var
+R7340:7340 QC.TImp <> m:42 var
+R7351:7352 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R7357:7360 Coq.Init.Datatypes <> None constr
+R7372:7375 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R7366:7366 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7368:7369 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7371:7371 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7390:7391 QuickChick.Decidability <> :::x_'?' not
+R7386:7388 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7385:7385 QC.TImp <> x:43 var
+R7410:7416 QC.TImp <> map_get:44 def
+R7421:7421 QC.TImp <> x:43 var
+R7398:7401 Coq.Init.Datatypes <> Some constr
+def 7545:7551 <> map_set
+binder 7554:7554 <> A:46
+R7560:7562 QC.TImp <> Map def
+R7564:7564 QC.TImp <> A:46 var
+binder 7558:7558 <> m:47
+R7570:7571 QC.TImp <> id ind
+binder 7568:7568 <> x:48
+R7577:7577 QC.TImp <> A:46 var
+binder 7575:7575 <> v:49
+R7582:7584 QC.TImp <> Map def
+R7586:7586 QC.TImp <> A:46 var
+R7597:7600 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R7591:7591 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7593:7594 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7596:7596 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7592:7592 QC.TImp <> x:48 var
+R7595:7595 QC.TImp <> v:49 var
+R7601:7601 QC.TImp <> m:47 var
+def 7679:7685 <> map_dom
+binder 7688:7688 <> A:50
+R7694:7696 QC.TImp <> Map def
+R7698:7698 QC.TImp <> A:50 var
+binder 7692:7692 <> m:51
+R7703:7706 Coq.Init.Datatypes <> list ind
+R7708:7709 QC.TImp <> id ind
+R7722:7722 QC.TImp <> m:51 var
+R7733:7734 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R7739:7740 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R7753:7756 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R7746:7746 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7749:7750 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7752:7752 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7765:7768 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R7769:7775 QC.TImp <> map_dom:52 def
+ind 7963:7970 <> bound_to
+constr 8010:8013 <> Bind
+binder 7973:7973 <> A:54
+R7983:7986 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7978:7980 QC.TImp <> Map def
+R7989:7992 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7987:7988 QC.TImp <> id ind
+R7994:7997 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 8024:8024 <> x:57
+binder 8026:8026 <> m:58
+binder 8028:8028 <> a:59
+R8051:8054 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8042:8044 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8031:8037 QC.TImp <> map_get def
+R8041:8041 QC.TImp <> x:57 var
+R8039:8039 QC.TImp <> m:58 var
+R8045:8048 Coq.Init.Datatypes <> Some constr
+R8050:8050 QC.TImp <> a:59 var
+R8055:8062 QC.TImp <> bound_to:55 ind
+R8068:8068 QC.TImp <> a:59 var
+R8066:8066 QC.TImp <> x:57 var
+R8064:8064 QC.TImp <> m:58 var
+scheme 7963:7970 <> bound_to_ind
+scheme 7963:7970 <> bound_to_sind
+inst 8506:8517 <> dec_bound_to
+binder 8520:8520 <> A:60
+binder 8530:8534 <> Gamma:61
+binder 8536:8536 <> x:62
+R8543:8543 QC.TImp <> A:60 var
+binder 8539:8539 <> T:63
+R8575:8575 QC.TImp <> A:60 var
+binder 8569:8569 <> x:64
+binder 8571:8571 <> y:65
+R8579:8581 QuickChick.Decidability <> Dec class
+R8585:8587 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8584:8584 QC.TImp <> x:64 var
+R8588:8588 QC.TImp <> y:65 var
+binder 8557:8557 <> D:66
+R8604:8606 QuickChick.Decidability <> Dec class
+R8609:8616 QC.TImp <> bound_to ind
+R8626:8626 QC.TImp <> T:63 var
+R8624:8624 QC.TImp <> x:62 var
+R8618:8622 QC.TImp <> Gamma:61 var
+R8659:8675 Coq.ssr.ssrbool <> decidable def
+R8690:8696 QC.TImp <> map_get def
+R8690:8696 QC.TImp <> map_get def
+inst 10314:10325 <> dec_bound_to
+binder 10328:10328 <> A:67
+binder 10338:10342 <> Gamma:68
+binder 10344:10344 <> x:69
+R10351:10351 QC.TImp <> A:67 var
+binder 10347:10347 <> T:70
+R10383:10383 QC.TImp <> A:67 var
+binder 10377:10377 <> x:71
+binder 10379:10379 <> y:72
+R10387:10389 QuickChick.Decidability <> Dec class
+R10393:10395 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10392:10392 QC.TImp <> x:71 var
+R10396:10396 QC.TImp <> y:72 var
+binder 10365:10365 <> D:73
+R10404:10406 QuickChick.Decidability <> Dec class
+R10409:10416 QC.TImp <> bound_to ind
+R10426:10426 QC.TImp <> T:70 var
+R10424:10424 QC.TImp <> x:69 var
+R10418:10422 QC.TImp <> Gamma:68 var
+R10459:10475 Coq.ssr.ssrbool <> decidable def
+R10490:10496 QC.TImp <> map_get def
+R10490:10496 QC.TImp <> map_get def
+def 10767:10773 <> context
+R10778:10780 QC.TImp <> Map def
+R10782:10783 QC.TImp <> ty ind
+def 11303:11327 <> gen_typed_id_from_context
+R11338:11344 QC.TImp <> context def
+binder 11330:11334 <> Gamma:74
+R11352:11353 QC.TImp <> ty ind
+binder 11348:11348 <> T:75
+R11370:11370 QuickChick.Generators <> G def
+R11373:11378 Coq.Init.Datatypes <> option ind
+R11380:11381 QC.TImp <> id ind
+R11389:11394 QuickChick.Producer <> oneOf_ def
+R11417:11424 Coq.Lists.List <> map def
+R11476:11486 Coq.Lists.List <> filter def
+R11513:11517 QC.TImp <> Gamma:74 var
+R11494:11494 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11496:11496 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11499:11499 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 11497:11498 <> T':76
+binder 11495:11495 <> x:77
+binder 11494:11499 <> pat:78
+R11510:11510 QuickChick.Decidability <> :::x_'?' not
+R11505:11507 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11504:11504 QC.TImp <> T:75 var
+R11508:11509 QC.TImp <> T':76 var
+R11432:11432 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11434:11434 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11437:11437 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 11435:11436 <> T':79
+binder 11433:11433 <> x:80
+binder 11432:11437 <> pat:81
+R11442:11444 ExtLib.Structures.Monad <> ret meth
+R11447:11450 Coq.Init.Datatypes <> Some constr
+R11452:11452 QC.TImp <> x:80 var
+R11397:11399 ExtLib.Structures.Monad <> ret meth
+R11401:11404 Coq.Init.Datatypes <> None constr
+def 11930:11940 <> gen_context
+R11947:11949 Coq.Init.Datatypes <> nat ind
+binder 11943:11943 <> n:82
+R11954:11954 QuickChick.Generators <> G def
+R11956:11962 QC.TImp <> context def
+R11983:11995 QC.TImp <> get_fresh_ids def
+R11997:11997 QC.TImp <> n:82 var
+R11999:12000 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+binder 11973:11978 <> domain:83
+R12012:12015 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R12036:12041 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R12016:12023 QuickChick.Producer <> vectorOf def
+R12027:12035 QuickChick.Classes <> arbitrary meth
+R12025:12025 QC.TImp <> n:82 var
+binder 12007:12011 <> range:84
+R12042:12044 ExtLib.Structures.Monad <> ret meth
+R12047:12058 Coq.Lists.List <> combine def
+R12067:12071 QC.TImp <> range:84 var
+R12060:12065 QC.TImp <> domain:83 var
+ind 12545:12547 <> exp
+constr 12563:12566 <> EVar
+constr 12584:12587 <> ENum
+constr 12606:12610 <> EPlus
+constr 12636:12641 <> EMinus
+constr 12667:12671 <> EMult
+constr 12697:12701 <> ETrue
+constr 12713:12718 <> EFalse
+constr 12730:12732 <> EEq
+constr 12758:12760 <> ELe
+constr 12786:12789 <> ENot
+constr 12808:12811 <> EAnd
+R12572:12575 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12570:12571 QC.TImp <> id ind
+R12576:12578 QC.TImp <> exp:85 ind
+R12594:12597 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12591:12593 Coq.Init.Datatypes <> nat ind
+R12598:12600 QC.TImp <> exp:85 ind
+R12617:12620 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12614:12616 QC.TImp <> exp:85 ind
+R12624:12627 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12621:12623 QC.TImp <> exp:85 ind
+R12628:12630 QC.TImp <> exp:85 ind
+R12648:12651 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12645:12647 QC.TImp <> exp:85 ind
+R12655:12658 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12652:12654 QC.TImp <> exp:85 ind
+R12659:12661 QC.TImp <> exp:85 ind
+R12678:12681 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12675:12677 QC.TImp <> exp:85 ind
+R12685:12688 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12682:12684 QC.TImp <> exp:85 ind
+R12689:12691 QC.TImp <> exp:85 ind
+R12705:12707 QC.TImp <> exp:85 ind
+R12722:12724 QC.TImp <> exp:85 ind
+R12739:12742 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12736:12738 QC.TImp <> exp:85 ind
+R12746:12749 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12743:12745 QC.TImp <> exp:85 ind
+R12750:12752 QC.TImp <> exp:85 ind
+R12767:12770 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12764:12766 QC.TImp <> exp:85 ind
+R12774:12777 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12771:12773 QC.TImp <> exp:85 ind
+R12778:12780 QC.TImp <> exp:85 ind
+R12796:12799 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12793:12795 QC.TImp <> exp:85 ind
+R12800:12802 QC.TImp <> exp:85 ind
+R12818:12821 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12815:12817 QC.TImp <> exp:85 ind
+R12825:12828 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12822:12824 QC.TImp <> exp:85 ind
+R12829:12831 QC.TImp <> exp:85 ind
+scheme 12545:12547 <> exp_rect
+scheme 12545:12547 <> exp_ind
+scheme 12545:12547 <> exp_rec
+scheme 12545:12547 <> exp_sind
+ind 13282:13289 <> has_type
+constr 13327:13332 <> Ty_Var
+constr 13405:13410 <> Ty_Num
+constr 13462:13468 <> Ty_Plus
+constr 13583:13590 <> Ty_Minus
+constr 13706:13712 <> Ty_Mult
+constr 13827:13833 <> Ty_True
+constr 13879:13886 <> Ty_False
+constr 13933:13937 <> Ty_Eq
+constr 14051:14055 <> Ty_Le
+constr 14169:14174 <> Ty_Not
+constr 14253:14258 <> Ty_And
+R13300:13303 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13293:13299 QC.TImp <> context def
+R13307:13310 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13304:13306 QC.TImp <> exp ind
+R13313:13316 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13311:13312 QC.TImp <> ty ind
+R14408:14415 QC.TImp <> has_type:93 ind
+binder 13343:13343 <> x:94
+binder 13345:13345 <> T:95
+binder 13347:13351 <> Gamma:96
+R13376:13379 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13358:13365 QC.TImp <> bound_to ind
+R13375:13375 QC.TImp <> T:95 var
+R13373:13373 QC.TImp <> x:94 var
+R13367:13371 QC.TImp <> Gamma:96 var
+R13385:13389 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13396:13400 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13380:13384 QC.TImp <> Gamma:96 var
+R13390:13393 QC.TImp <> EVar constr
+R13395:13395 QC.TImp <> x:94 var
+R13401:13401 QC.TImp <> T:95 var
+binder 13421:13425 <> Gamma:97
+binder 13427:13427 <> n:98
+R13439:13443 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13450:13454 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13434:13438 QC.TImp <> Gamma:97 var
+R13444:13447 QC.TImp <> ENum constr
+R13449:13449 QC.TImp <> n:98 var
+R13455:13458 QC.TImp <> TNat constr
+binder 13479:13483 <> Gamma:99
+binder 13485:13486 <> e1:100
+binder 13488:13489 <> e2:101
+R13517:13520 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13501:13505 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13508:13512 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13496:13500 QC.TImp <> Gamma:99 var
+R13506:13507 QC.TImp <> e1:100 var
+R13513:13516 QC.TImp <> TNat constr
+R13542:13549 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13526:13530 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13533:13537 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13521:13525 QC.TImp <> Gamma:99 var
+R13531:13532 QC.TImp <> e2:101 var
+R13538:13541 QC.TImp <> TNat constr
+R13555:13559 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13571:13575 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13550:13554 QC.TImp <> Gamma:99 var
+R13560:13564 QC.TImp <> EPlus constr
+R13566:13567 QC.TImp <> e1:100 var
+R13569:13570 QC.TImp <> e2:101 var
+R13576:13579 QC.TImp <> TNat constr
+binder 13601:13605 <> Gamma:102
+binder 13607:13608 <> e1:103
+binder 13610:13611 <> e2:104
+R13639:13642 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13623:13627 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13630:13634 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13618:13622 QC.TImp <> Gamma:102 var
+R13628:13629 QC.TImp <> e1:103 var
+R13635:13638 QC.TImp <> TNat constr
+R13664:13671 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13648:13652 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13655:13659 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13643:13647 QC.TImp <> Gamma:102 var
+R13653:13654 QC.TImp <> e2:104 var
+R13660:13663 QC.TImp <> TNat constr
+R13677:13681 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13694:13698 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13672:13676 QC.TImp <> Gamma:102 var
+R13682:13687 QC.TImp <> EMinus constr
+R13689:13690 QC.TImp <> e1:103 var
+R13692:13693 QC.TImp <> e2:104 var
+R13699:13702 QC.TImp <> TNat constr
+binder 13723:13727 <> Gamma:105
+binder 13729:13730 <> e1:106
+binder 13732:13733 <> e2:107
+R13761:13764 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13745:13749 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13752:13756 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13740:13744 QC.TImp <> Gamma:105 var
+R13750:13751 QC.TImp <> e1:106 var
+R13757:13760 QC.TImp <> TNat constr
+R13786:13793 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13770:13774 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13777:13781 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13765:13769 QC.TImp <> Gamma:105 var
+R13775:13776 QC.TImp <> e2:107 var
+R13782:13785 QC.TImp <> TNat constr
+R13799:13803 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13815:13819 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13794:13798 QC.TImp <> Gamma:105 var
+R13804:13808 QC.TImp <> EMult constr
+R13810:13811 QC.TImp <> e1:106 var
+R13813:13814 QC.TImp <> e2:107 var
+R13820:13823 QC.TImp <> TNat constr
+binder 13844:13848 <> Gamma:108
+R13856:13860 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13866:13870 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13851:13855 QC.TImp <> Gamma:108 var
+R13861:13865 QC.TImp <> ETrue constr
+R13871:13875 QC.TImp <> TBool constr
+binder 13897:13901 <> Gamma:109
+R13909:13913 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13920:13924 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13904:13908 QC.TImp <> Gamma:109 var
+R13914:13919 QC.TImp <> EFalse constr
+R13925:13929 QC.TImp <> TBool constr
+binder 13948:13952 <> Gamma:110
+binder 13954:13955 <> e1:111
+binder 13957:13958 <> e2:112
+R13986:13989 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13970:13974 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13977:13981 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13965:13969 QC.TImp <> Gamma:110 var
+R13975:13976 QC.TImp <> e1:111 var
+R13982:13985 QC.TImp <> TNat constr
+R14011:14018 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13995:13999 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14002:14006 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R13990:13994 QC.TImp <> Gamma:110 var
+R14000:14001 QC.TImp <> e2:112 var
+R14007:14010 QC.TImp <> TNat constr
+R14024:14028 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14038:14042 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14019:14023 QC.TImp <> Gamma:110 var
+R14029:14031 QC.TImp <> EEq constr
+R14033:14034 QC.TImp <> e1:111 var
+R14036:14037 QC.TImp <> e2:112 var
+R14043:14047 QC.TImp <> TBool constr
+binder 14066:14070 <> Gamma:113
+binder 14072:14073 <> e1:114
+binder 14075:14076 <> e2:115
+R14104:14107 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14088:14092 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14095:14099 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14083:14087 QC.TImp <> Gamma:113 var
+R14093:14094 QC.TImp <> e1:114 var
+R14100:14103 QC.TImp <> TNat constr
+R14129:14136 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14113:14117 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14120:14124 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14108:14112 QC.TImp <> Gamma:113 var
+R14118:14119 QC.TImp <> e2:115 var
+R14125:14128 QC.TImp <> TNat constr
+R14142:14146 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14156:14160 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14137:14141 QC.TImp <> Gamma:113 var
+R14147:14149 QC.TImp <> ELe constr
+R14151:14152 QC.TImp <> e1:114 var
+R14154:14155 QC.TImp <> e2:115 var
+R14161:14165 QC.TImp <> TBool constr
+binder 14185:14189 <> Gamma:116
+binder 14191:14191 <> e:117
+R14219:14223 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14203:14207 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14209:14213 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14198:14202 QC.TImp <> Gamma:116 var
+R14208:14208 QC.TImp <> e:117 var
+R14214:14218 QC.TImp <> TBool constr
+R14229:14233 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14240:14244 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14224:14228 QC.TImp <> Gamma:116 var
+R14234:14237 QC.TImp <> ENot constr
+R14239:14239 QC.TImp <> e:117 var
+R14245:14249 QC.TImp <> TBool constr
+binder 14269:14273 <> Gamma:118
+binder 14275:14276 <> e1:119
+binder 14278:14279 <> e2:120
+R14308:14311 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14291:14295 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14298:14302 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14286:14290 QC.TImp <> Gamma:118 var
+R14296:14297 QC.TImp <> e1:119 var
+R14303:14307 QC.TImp <> TBool constr
+R14334:14341 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14317:14321 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14324:14328 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14312:14316 QC.TImp <> Gamma:118 var
+R14322:14323 QC.TImp <> e2:120 var
+R14329:14333 QC.TImp <> TBool constr
+R14347:14351 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14362:14366 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R14342:14346 QC.TImp <> Gamma:118 var
+R14352:14355 QC.TImp <> EAnd constr
+R14357:14358 QC.TImp <> e1:119 var
+R14360:14361 QC.TImp <> e2:120 var
+R14367:14371 QC.TImp <> TBool constr
+scheme 13282:13289 <> has_type_ind
+scheme 13282:13289 <> has_type_sind
+R14408:14415 QC.TImp <> has_type ind
+not 14380:14380 <> :::x_'||-'_x_'\IN'_x
+R15821:15824 QC.TImp <> TNat constr
+R15891:15895 QC.TImp <> TBool constr
+inst 16149:16160 <> dec_has_type
+R16167:16169 QC.TImp <> exp ind
+binder 16163:16163 <> e:121
+R16181:16187 QC.TImp <> context def
+binder 16173:16177 <> Gamma:122
+R16195:16196 QC.TImp <> ty ind
+binder 16191:16191 <> T:123
+R16203:16205 QuickChick.Decidability <> Dec class
+R16213:16217 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R16219:16223 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R16208:16212 QC.TImp <> Gamma:122 var
+R16218:16218 QC.TImp <> e:121 var
+R16224:16224 QC.TImp <> T:123 var
+R16359:16375 Coq.ssr.ssrbool <> decidable def
+R16504:16515 QC.TImp <> dec_bound_to inst
+R16504:16515 QC.TImp <> dec_bound_to inst
+def 18194:18203 <> bindGenOpt
+binder 18206:18206 <> A:124
+binder 18208:18208 <> B:125
+R18238:18238 QuickChick.Generators <> G def
+R18241:18246 Coq.Init.Datatypes <> option ind
+R18248:18248 QC.TImp <> A:124 var
+binder 18232:18234 <> gma:126
+R18258:18261 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18257:18257 QC.TImp <> A:124 var
+R18262:18262 QuickChick.Generators <> G def
+R18265:18270 Coq.Init.Datatypes <> option ind
+R18272:18272 QC.TImp <> B:125 var
+binder 18253:18253 <> k:127
+R18289:18289 QuickChick.Generators <> G def
+R18292:18297 Coq.Init.Datatypes <> option ind
+R18299:18299 QC.TImp <> B:125 var
+R18309:18312 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R18316:18321 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R18313:18315 QC.TImp <> gma:126 var
+binder 18307:18308 <> ma:128
+R18328:18329 QC.TImp <> ma:128 var
+R18340:18343 Coq.Init.Datatypes <> Some constr
+R18350:18350 QC.TImp <> k:127 var
+R18358:18361 Coq.Init.Datatypes <> None constr
+R18366:18368 ExtLib.Structures.Monad <> ret meth
+R18370:18373 Coq.Init.Datatypes <> None constr
+R18542:18556 QuickChick.Producer BindOptNotation <> mod
+mod 19088:19102 <> TypePlayground1
+ind 19116:19123 TypePlayground1 has_type
+constr 19163:19168 TypePlayground1 Ty_Var
+R19134:19137 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19127:19133 QC.TImp <> context def
+R19141:19144 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19138:19140 QC.TImp <> exp ind
+R19147:19150 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19145:19146 QC.TImp <> ty ind
+binder 19179:19179 <> x:132
+binder 19181:19181 <> T:133
+binder 19183:19187 <> Gamma:134
+R19214:19217 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19196:19203 QC.TImp <> bound_to ind
+R19213:19213 QC.TImp <> T:133 var
+R19211:19211 QC.TImp <> x:132 var
+R19205:19209 QC.TImp <> Gamma:134 var
+R19218:19225 QC.TImp <> has_type:130 ind
+R19242:19242 QC.TImp <> T:133 var
+R19234:19237 QC.TImp <> EVar constr
+R19239:19239 QC.TImp <> x:132 var
+R19227:19231 QC.TImp <> Gamma:134 var
+scheme 19116:19123 TypePlayground1 has_type_ind
+scheme 19116:19123 TypePlayground1 has_type_sind
+R19250:19264 QC.TImp TypePlayground1 <> mod
+def 19682:19695 <> gen_typed_evar
+R19706:19712 QC.TImp <> context def
+binder 19698:19702 <> Gamma:135
+R19720:19721 QC.TImp <> ty ind
+binder 19716:19716 <> T:136
+R19726:19726 QuickChick.Generators <> G def
+R19729:19734 Coq.Init.Datatypes <> option ind
+R19736:19738 QC.TImp <> exp ind
+R19747:19751 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R19785:19789 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R19752:19776 QC.TImp <> gen_typed_id_from_context def
+R19778:19782 QC.TImp <> Gamma:135 var
+R19784:19784 QC.TImp <> T:136 var
+binder 19746:19746 <> x:137
+R19790:19792 ExtLib.Structures.Monad <> ret meth
+R19795:19798 Coq.Init.Datatypes <> Some constr
+R19801:19804 QC.TImp <> EVar constr
+R19806:19806 QC.TImp <> x:137 var
+mod 20136:20150 <> TypePlayground2
+ind 20164:20171 TypePlayground2 has_type
+constr 20209:20214 TypePlayground2 Ty_Var
+constr 20290:20295 TypePlayground2 Ty_Num
+constr 20351:20357 TypePlayground2 Ty_True
+constr 20404:20411 TypePlayground2 Ty_False
+R20182:20185 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20175:20181 QC.TImp <> context def
+R20189:20192 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20186:20188 QC.TImp <> exp ind
+R20195:20198 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20193:20194 QC.TImp <> ty ind
+binder 20225:20225 <> x:140
+binder 20227:20227 <> T:141
+binder 20229:20233 <> Gamma:142
+R20258:20261 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20240:20247 QC.TImp <> bound_to ind
+R20257:20257 QC.TImp <> T:141 var
+R20255:20255 QC.TImp <> x:140 var
+R20249:20253 QC.TImp <> Gamma:142 var
+R20262:20269 QC.TImp <> has_type:138 ind
+R20286:20286 QC.TImp <> T:141 var
+R20278:20281 QC.TImp <> EVar constr
+R20283:20283 QC.TImp <> x:140 var
+R20271:20275 QC.TImp <> Gamma:142 var
+binder 20306:20310 <> Gamma:143
+binder 20312:20312 <> n:144
+R20319:20326 QC.TImp <> has_type:138 ind
+R20344:20347 QC.TImp <> TNat constr
+R20336:20339 QC.TImp <> ENum constr
+R20341:20341 QC.TImp <> n:144 var
+R20328:20332 QC.TImp <> Gamma:143 var
+binder 20368:20372 <> Gamma:145
+R20375:20382 QC.TImp <> has_type:138 ind
+R20396:20400 QC.TImp <> TBool constr
+R20390:20394 QC.TImp <> ETrue constr
+R20384:20388 QC.TImp <> Gamma:145 var
+binder 20422:20426 <> Gamma:146
+R20429:20436 QC.TImp <> has_type:138 ind
+R20451:20455 QC.TImp <> TBool constr
+R20444:20449 QC.TImp <> EFalse constr
+R20438:20442 QC.TImp <> Gamma:146 var
+scheme 20164:20171 TypePlayground2 has_type_ind
+scheme 20164:20171 TypePlayground2 has_type_sind
+R20463:20477 QC.TImp TypePlayground2 <> mod
+def 20779:20783 <> base'
+binder 20785:20789 <> Gamma:147
+binder 20791:20791 <> T:148
+R20795:20798 Coq.Init.Datatypes <> list ind
+R20801:20801 QuickChick.Generators <> G def
+R20804:20809 Coq.Init.Datatypes <> option ind
+R20811:20813 QC.TImp <> exp ind
+R20848:20857 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R20826:20839 QC.TImp <> gen_typed_evar def
+R20841:20845 QC.TImp <> Gamma:147 var
+R20847:20847 QC.TImp <> T:148 var
+R20864:20864 QC.TImp <> T:148 var
+R20879:20882 QC.TImp <> TNat constr
+R20888:20889 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R20926:20926 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R20891:20894 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R20904:20906 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R20895:20903 QuickChick.Classes <> arbitrary meth
+binder 20890:20890 <> n:150
+R20907:20909 ExtLib.Structures.Monad <> ret meth
+R20912:20915 Coq.Init.Datatypes <> Some constr
+R20918:20921 QC.TImp <> ENum constr
+R20923:20923 QC.TImp <> n:150 var
+R20936:20940 QC.TImp <> TBool constr
+R20945:20946 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R20963:20965 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R20983:20984 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R20947:20949 ExtLib.Structures.Monad <> ret meth
+R20952:20955 Coq.Init.Datatypes <> Some constr
+R20957:20961 QC.TImp <> ETrue constr
+R20966:20968 ExtLib.Structures.Monad <> ret meth
+R20971:20974 Coq.Init.Datatypes <> Some constr
+R20976:20981 QC.TImp <> EFalse constr
+def 21685:21688 <> base
+binder 21690:21694 <> Gamma:151
+binder 21696:21696 <> T:152
+R21734:21743 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R21707:21707 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21709:21710 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21733:21733 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21711:21724 QC.TImp <> gen_typed_evar def
+R21726:21730 QC.TImp <> Gamma:151 var
+R21732:21732 QC.TImp <> T:152 var
+R21750:21750 QC.TImp <> T:152 var
+R21765:21768 QC.TImp <> TNat constr
+R21774:21775 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R21817:21817 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R21776:21776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21778:21779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21816:21816 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21781:21784 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R21794:21796 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R21785:21793 QuickChick.Classes <> arbitrary meth
+binder 21780:21780 <> n:154
+R21797:21799 ExtLib.Structures.Monad <> ret meth
+R21802:21805 Coq.Init.Datatypes <> Some constr
+R21808:21811 QC.TImp <> ENum constr
+R21813:21813 QC.TImp <> n:154 var
+R21827:21831 QC.TImp <> TBool constr
+R21836:21837 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R21859:21878 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R21901:21902 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R21838:21838 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21840:21841 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21858:21858 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21842:21844 ExtLib.Structures.Monad <> ret meth
+R21847:21850 Coq.Init.Datatypes <> Some constr
+R21852:21856 QC.TImp <> ETrue constr
+R21879:21879 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21881:21882 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21900:21900 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21883:21885 ExtLib.Structures.Monad <> ret meth
+R21888:21891 Coq.Init.Datatypes <> Some constr
+R21893:21898 QC.TImp <> EFalse constr
+def 21927:21940 <> gen_has_type_2
+binder 21942:21946 <> Gamma:155
+binder 21948:21948 <> T:156
+R21953:21961 QuickChick.Generators <> backtrack def
+R21964:21967 QC.TImp <> base def
+R21969:21973 QC.TImp <> Gamma:155 var
+R21975:21975 QC.TImp <> T:156 var
+mod 22122:22136 <> TypePlayground3
+ind 22150:22157 TypePlayground3 has_type
+constr 22196:22201 TypePlayground3 Ty_Var
+constr 22279:22285 TypePlayground3 Ty_Plus
+R22168:22171 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22161:22167 QC.TImp <> context def
+R22175:22178 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22172:22174 QC.TImp <> exp ind
+R22181:22184 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22179:22180 QC.TImp <> ty ind
+binder 22212:22212 <> x:159
+binder 22214:22214 <> T:160
+binder 22216:22220 <> Gamma:161
+R22246:22249 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22228:22235 QC.TImp <> bound_to ind
+R22245:22245 QC.TImp <> T:160 var
+R22243:22243 QC.TImp <> x:159 var
+R22237:22241 QC.TImp <> Gamma:161 var
+R22250:22257 QC.TImp <> has_type:157 ind
+R22274:22274 QC.TImp <> T:160 var
+R22266:22269 QC.TImp <> EVar constr
+R22271:22271 QC.TImp <> x:159 var
+R22259:22263 QC.TImp <> Gamma:161 var
+binder 22296:22300 <> Gamma:162
+binder 22302:22303 <> e1:163
+binder 22305:22306 <> e2:164
+R22335:22338 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22313:22320 QC.TImp <> has_type:157 ind
+R22331:22334 QC.TImp <> TNat constr
+R22328:22329 QC.TImp <> e1:163 var
+R22322:22326 QC.TImp <> Gamma:162 var
+R22361:22368 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22339:22346 QC.TImp <> has_type:157 ind
+R22357:22360 QC.TImp <> TNat constr
+R22354:22355 QC.TImp <> e2:164 var
+R22348:22352 QC.TImp <> Gamma:162 var
+R22369:22376 QC.TImp <> has_type:157 ind
+R22398:22401 QC.TImp <> TNat constr
+R22385:22389 QC.TImp <> EPlus constr
+R22391:22392 QC.TImp <> e1:163 var
+R22394:22395 QC.TImp <> e2:164 var
+R22378:22382 QC.TImp <> Gamma:162 var
+scheme 22150:22157 TypePlayground3 has_type_ind
+scheme 22150:22157 TypePlayground3 has_type_sind
+R22409:22423 QC.TImp TypePlayground3 <> mod
+def 22895:22908 <> gen_has_type_3
+binder 22910:22913 <> size:165
+binder 22915:22919 <> Gamma:166
+binder 22921:22921 <> T:167
+R22925:22925 QuickChick.Generators <> G def
+R22928:22933 Coq.Init.Datatypes <> option ind
+R22935:22937 QC.TImp <> exp ind
+R22951:22954 QC.TImp <> size:165 var
+R22965:22965 Coq.Init.Datatypes <> O constr
+R22970:22983 QC.TImp <> gen_typed_evar def
+R22985:22989 QC.TImp <> Gamma:166 var
+R22991:22991 QC.TImp <> T:167 var
+R22997:22997 Coq.Init.Datatypes <> S constr
+R23012:23020 QuickChick.Generators <> backtrack def
+R23060:23069 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R23029:23030 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23058:23059 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23031:23031 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23033:23034 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23057:23057 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23035:23048 QC.TImp <> gen_typed_evar def
+R23050:23054 QC.TImp <> Gamma:166 var
+R23056:23056 QC.TImp <> T:167 var
+R23076:23076 QC.TImp <> T:167 var
+R23094:23097 QC.TImp <> TNat constr
+R23113:23114 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23269:23270 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R23115:23115 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23120:23121 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23268:23268 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23116:23119 QC.TImp <> size:165 var
+R23124:23128 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23160:23182 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23129:23142 QC.TImp <> gen_has_type_3:168 def
+R23156:23159 QC.TImp <> TNat constr
+R23150:23154 QC.TImp <> Gamma:166 var
+binder 23122:23123 <> e1:171
+R23185:23189 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23221:23243 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23190:23203 QC.TImp <> gen_has_type_3:168 def
+R23217:23220 QC.TImp <> TNat constr
+R23211:23215 QC.TImp <> Gamma:166 var
+binder 23183:23184 <> e2:172
+R23244:23246 ExtLib.Structures.Monad <> ret meth
+R23249:23252 Coq.Init.Datatypes <> Some constr
+R23255:23259 QC.TImp <> EPlus constr
+R23261:23262 QC.TImp <> e1:171 var
+R23264:23265 QC.TImp <> e2:172 var
+R23288:23289 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 23415:23433 <> gen_exp_typed_sized
+R23455:23457 Coq.Init.Datatypes <> nat ind
+binder 23448:23451 <> size:173
+R23469:23475 QC.TImp <> context def
+binder 23461:23465 <> Gamma:174
+R23483:23484 QC.TImp <> ty ind
+binder 23479:23479 <> T:175
+R23496:23496 QuickChick.Generators <> G def
+R23499:23504 Coq.Init.Datatypes <> option ind
+R23506:23508 QC.TImp <> exp ind
+R23528:23531 QC.TImp <> base def
+R23533:23537 QC.TImp <> Gamma:174 var
+R23539:23539 QC.TImp <> T:175 var
+binder 23520:23523 <> base:177
+binder 23555:23559 <> size':178
+R23574:23574 QC.TImp <> T:175 var
+R23587:23590 QC.TImp <> TNat constr
+R23601:23602 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R23754:23762 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R23915:23923 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R24074:24074 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R23603:23603 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23608:23609 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23752:23753 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23604:23607 QC.TImp <> size:173 var
+R23612:23616 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23653:23668 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23617:23635 QC.TImp <> gen_exp_typed_sized:176 def
+R23649:23652 QC.TImp <> TNat constr
+R23643:23647 QC.TImp <> Gamma:174 var
+R23637:23641 QC.TImp <> size':178 var
+binder 23610:23611 <> e1:180
+R23671:23675 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23712:23727 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23676:23694 QC.TImp <> gen_exp_typed_sized:176 def
+R23708:23711 QC.TImp <> TNat constr
+R23702:23706 QC.TImp <> Gamma:174 var
+R23696:23700 QC.TImp <> size':178 var
+binder 23669:23670 <> e2:181
+R23728:23730 ExtLib.Structures.Monad <> ret meth
+R23733:23736 Coq.Init.Datatypes <> Some constr
+R23739:23743 QC.TImp <> EPlus constr
+R23745:23746 QC.TImp <> e1:180 var
+R23748:23749 QC.TImp <> e2:181 var
+R23763:23763 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23768:23769 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23913:23914 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23764:23767 QC.TImp <> size:173 var
+R23772:23776 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23813:23828 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23777:23795 QC.TImp <> gen_exp_typed_sized:176 def
+R23809:23812 QC.TImp <> TNat constr
+R23803:23807 QC.TImp <> Gamma:174 var
+R23797:23801 QC.TImp <> size':178 var
+binder 23770:23771 <> e1:182
+R23831:23835 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23872:23887 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23836:23854 QC.TImp <> gen_exp_typed_sized:176 def
+R23868:23871 QC.TImp <> TNat constr
+R23862:23866 QC.TImp <> Gamma:174 var
+R23856:23860 QC.TImp <> size':178 var
+binder 23829:23830 <> e2:183
+R23888:23890 ExtLib.Structures.Monad <> ret meth
+R23893:23896 Coq.Init.Datatypes <> Some constr
+R23899:23904 QC.TImp <> EMinus constr
+R23906:23907 QC.TImp <> e1:182 var
+R23909:23910 QC.TImp <> e2:183 var
+R23924:23924 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23929:23930 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24073:24073 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23925:23928 QC.TImp <> size:173 var
+R23933:23937 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23974:23989 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23938:23956 QC.TImp <> gen_exp_typed_sized:176 def
+R23970:23973 QC.TImp <> TNat constr
+R23964:23968 QC.TImp <> Gamma:174 var
+R23958:23962 QC.TImp <> size':178 var
+binder 23931:23932 <> e1:184
+R23992:23996 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24033:24048 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R23997:24015 QC.TImp <> gen_exp_typed_sized:176 def
+R24029:24032 QC.TImp <> TNat constr
+R24023:24027 QC.TImp <> Gamma:174 var
+R24017:24021 QC.TImp <> size':178 var
+binder 23990:23991 <> e2:185
+R24049:24051 ExtLib.Structures.Monad <> ret meth
+R24054:24057 Coq.Init.Datatypes <> Some constr
+R24060:24064 QC.TImp <> EMult constr
+R24066:24067 QC.TImp <> e1:184 var
+R24069:24070 QC.TImp <> e2:185 var
+R24082:24086 QC.TImp <> TBool constr
+R24095:24096 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R24248:24257 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R24409:24418 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R24508:24517 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R24671:24672 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R24097:24097 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24102:24103 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24246:24247 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24098:24101 QC.TImp <> size:173 var
+R24106:24110 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24147:24163 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24111:24129 QC.TImp <> gen_exp_typed_sized:176 def
+R24143:24146 QC.TImp <> TNat constr
+R24137:24141 QC.TImp <> Gamma:174 var
+R24131:24135 QC.TImp <> size':178 var
+binder 24104:24105 <> e1:186
+R24166:24170 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24207:24223 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24171:24189 QC.TImp <> gen_exp_typed_sized:176 def
+R24203:24206 QC.TImp <> TNat constr
+R24197:24201 QC.TImp <> Gamma:174 var
+R24191:24195 QC.TImp <> size':178 var
+binder 24164:24165 <> e2:187
+R24224:24226 ExtLib.Structures.Monad <> ret meth
+R24229:24232 Coq.Init.Datatypes <> Some constr
+R24235:24237 QC.TImp <> EEq constr
+R24239:24240 QC.TImp <> e1:186 var
+R24242:24243 QC.TImp <> e2:187 var
+R24258:24258 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24263:24264 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24407:24408 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24259:24262 QC.TImp <> size:173 var
+R24267:24271 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24308:24324 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24272:24290 QC.TImp <> gen_exp_typed_sized:176 def
+R24304:24307 QC.TImp <> TNat constr
+R24298:24302 QC.TImp <> Gamma:174 var
+R24292:24296 QC.TImp <> size':178 var
+binder 24265:24266 <> e1:188
+R24327:24331 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24368:24384 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24332:24350 QC.TImp <> gen_exp_typed_sized:176 def
+R24364:24367 QC.TImp <> TNat constr
+R24358:24362 QC.TImp <> Gamma:174 var
+R24352:24356 QC.TImp <> size':178 var
+binder 24325:24326 <> e2:189
+R24385:24387 ExtLib.Structures.Monad <> ret meth
+R24390:24393 Coq.Init.Datatypes <> Some constr
+R24396:24398 QC.TImp <> ELe constr
+R24400:24401 QC.TImp <> e1:188 var
+R24403:24404 QC.TImp <> e2:189 var
+R24419:24419 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24424:24425 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24507:24507 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24420:24423 QC.TImp <> size:173 var
+R24428:24432 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24470:24486 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24433:24451 QC.TImp <> gen_exp_typed_sized:176 def
+R24465:24469 QC.TImp <> TBool constr
+R24459:24463 QC.TImp <> Gamma:174 var
+R24453:24457 QC.TImp <> size':178 var
+binder 24426:24427 <> e1:190
+R24487:24489 ExtLib.Structures.Monad <> ret meth
+R24492:24495 Coq.Init.Datatypes <> Some constr
+R24498:24501 QC.TImp <> ENot constr
+R24503:24504 QC.TImp <> e1:190 var
+R24518:24518 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24523:24524 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24670:24670 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24519:24522 QC.TImp <> size:173 var
+R24527:24531 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24569:24585 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24532:24550 QC.TImp <> gen_exp_typed_sized:176 def
+R24564:24568 QC.TImp <> TBool constr
+R24558:24562 QC.TImp <> Gamma:174 var
+R24552:24556 QC.TImp <> size':178 var
+binder 24525:24526 <> e1:191
+R24588:24592 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24630:24646 QuickChick.Producer BindOptNotation ::monad_scope:x_'<--'_x_';;'_x not
+R24593:24611 QC.TImp <> gen_exp_typed_sized:176 def
+R24625:24629 QC.TImp <> TBool constr
+R24619:24623 QC.TImp <> Gamma:174 var
+R24613:24617 QC.TImp <> size':178 var
+binder 24586:24587 <> e2:192
+R24647:24649 ExtLib.Structures.Monad <> ret meth
+R24652:24655 Coq.Init.Datatypes <> Some constr
+R24658:24661 QC.TImp <> EAnd constr
+R24663:24664 QC.TImp <> e1:191 var
+R24666:24667 QC.TImp <> e2:192 var
+binder 23550:23553 <> recs:193
+R24693:24696 QC.TImp <> size:173 var
+R24707:24707 Coq.Init.Datatypes <> O constr
+R24716:24724 QuickChick.Generators <> backtrack def
+R24726:24729 QC.TImp <> base:177 var
+R24735:24735 Coq.Init.Datatypes <> S constr
+R24750:24758 QuickChick.Generators <> backtrack def
+R24765:24768 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R24761:24764 QC.TImp <> base:177 var
+R24769:24772 QC.TImp <> recs:193 var
+def 25094:25111 <> gen_typed_has_type
+binder 25122:25129 <> num_vars:195
+binder 25145:25158 <> top_level_size:196
+R25170:25175 QuickChick.Checker <> forAll def
+binder 25205:25209 <> Gamma:197
+R25216:25221 QuickChick.Checker <> forAll def
+binder 25238:25238 <> T:198
+R25245:25250 QuickChick.Checker <> forAll def
+binder 25302:25303 <> me:199
+R25316:25317 QC.TImp <> me:199 var
+R25328:25331 Coq.Init.Datatypes <> Some constr
+R25338:25338 QuickChick.Decidability <> :::x_'?' not
+R25357:25358 QuickChick.Decidability <> :::x_'?' not
+R25339:25346 QC.TImp <> has_type ind
+R25348:25352 QC.TImp <> Gamma:197 var
+R25356:25356 QC.TImp <> T:198 var
+R25364:25367 Coq.Init.Datatypes <> None constr
+R25372:25376 Coq.Init.Datatypes <> false constr
+R25253:25271 QC.TImp <> gen_exp_typed_sized def
+R25273:25286 QC.TImp <> top_level_size:196 var
+R25288:25292 QC.TImp <> Gamma:197 var
+R25294:25294 QC.TImp <> T:198 var
+R25223:25231 QuickChick.Classes <> arbitrary meth
+R25178:25188 QC.TImp <> gen_context def
+R25190:25197 QC.TImp <> num_vars:195 var
+ind 25906:25910 <> value
+constr 25915:25918 <> VNat
+constr 25937:25941 <> VBool
+R25925:25928 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25922:25924 Coq.Init.Datatypes <> nat ind
+R25929:25933 QC.TImp <> value:201 ind
+R25949:25952 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25945:25948 Coq.Init.Datatypes <> bool ind
+R25953:25957 QC.TImp <> value:201 ind
+scheme 25906:25910 <> value_rect
+scheme 25906:25910 <> value_ind
+scheme 25906:25910 <> value_rec
+scheme 25906:25910 <> value_sind
+ind 26131:26144 <> has_type_value
+constr 26175:26180 <> TyVNat
+constr 26229:26235 <> TyVBool
+R26153:26156 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26148:26152 QC.TImp <> value ind
+R26159:26162 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26157:26158 QC.TImp <> ty ind
+binder 26192:26192 <> n:210
+R26195:26208 QC.TImp <> has_type_value:208 ind
+R26220:26223 QC.TImp <> TNat constr
+R26211:26214 QC.TImp <> VNat constr
+R26217:26217 QC.TImp <> n:210 var
+binder 26246:26246 <> b:211
+R26249:26262 QC.TImp <> has_type_value:208 ind
+R26274:26278 QC.TImp <> TBool constr
+R26265:26269 QC.TImp <> VBool constr
+R26271:26271 QC.TImp <> b:211 var
+scheme 26131:26144 <> has_type_value_ind
+scheme 26131:26144 <> has_type_value_sind
+inst 26301:26318 <> dec_has_type_value
+binder 26320:26320 <> v:212
+binder 26322:26322 <> T:213
+R26326:26328 QuickChick.Decidability <> Dec class
+R26331:26344 QC.TImp <> has_type_value ind
+R26346:26346 QC.TImp <> v:212 var
+R26348:26348 QC.TImp <> T:213 var
+R26379:26395 Coq.ssr.ssrbool <> decidable def
+def 26454:26468 <> gen_typed_value
+R26475:26476 QC.TImp <> ty ind
+binder 26471:26471 <> T:214
+R26481:26481 QuickChick.Generators <> G def
+R26483:26487 QC.TImp <> value ind
+R26500:26500 QC.TImp <> T:214 var
+R26511:26514 QC.TImp <> TNat constr
+R26521:26524 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R26534:26536 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R26525:26533 QuickChick.Classes <> arbitrary meth
+binder 26520:26520 <> n:216
+R26537:26539 ExtLib.Structures.Monad <> ret meth
+R26542:26545 QC.TImp <> VNat constr
+R26547:26547 QC.TImp <> n:216 var
+R26554:26558 QC.TImp <> TBool constr
+R26564:26567 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R26577:26579 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R26568:26576 QuickChick.Classes <> arbitrary meth
+binder 26563:26563 <> b:217
+R26580:26582 ExtLib.Structures.Monad <> ret meth
+R26585:26589 QC.TImp <> VBool constr
+R26591:26591 QC.TImp <> b:217 var
+def 26769:26773 <> state
+R26778:26780 QC.TImp <> Map def
+R26782:26786 QC.TImp <> value ind
+ind 27279:27294 <> well_typed_state
+constr 27328:27335 <> TS_Empty
+constr 27378:27384 <> TS_Elem
+R27305:27308 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27298:27304 QC.TImp <> context def
+R27314:27317 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27309:27313 QC.TImp <> state def
+R27339:27354 QC.TImp <> well_typed_state:218 ind
+R27366:27374 QC.TImp <> map_empty def
+R27356:27364 QC.TImp <> map_empty def
+binder 27396:27396 <> x:220
+binder 27398:27398 <> v:221
+binder 27400:27400 <> T:222
+binder 27402:27403 <> st:223
+binder 27405:27409 <> Gamma:224
+R27434:27437 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27416:27429 QC.TImp <> has_type_value ind
+R27431:27431 QC.TImp <> v:221 var
+R27433:27433 QC.TImp <> T:222 var
+R27463:27470 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27438:27453 QC.TImp <> well_typed_state:218 ind
+R27461:27462 QC.TImp <> st:223 var
+R27455:27459 QC.TImp <> Gamma:224 var
+R27471:27486 QC.TImp <> well_typed_state:218 ind
+R27509:27510 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R27504:27504 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27506:27506 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27508:27508 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27505:27505 QC.TImp <> x:220 var
+R27507:27507 QC.TImp <> v:221 var
+R27511:27512 QC.TImp <> st:223 var
+R27494:27495 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R27489:27489 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27491:27491 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27493:27493 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27490:27490 QC.TImp <> x:220 var
+R27492:27492 QC.TImp <> T:222 var
+R27496:27500 QC.TImp <> Gamma:224 var
+scheme 27279:27294 <> well_typed_state_ind
+scheme 27279:27294 <> well_typed_state_sind
+inst 27536:27555 <> dec_well_typed_state
+binder 27557:27561 <> Gamma:225
+binder 27563:27564 <> st:226
+R27568:27570 QuickChick.Decidability <> Dec class
+R27573:27588 QC.TImp <> well_typed_state ind
+R27590:27594 QC.TImp <> Gamma:225 var
+R27596:27597 QC.TImp <> st:226 var
+R27628:27644 Coq.ssr.ssrbool <> decidable def
+R27778:27780 QuickChick.Decidability <> dec meth
+R27784:27786 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27778:27780 QuickChick.Decidability <> dec meth
+R27784:27786 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27875:27892 QC.TImp <> dec_has_type_value inst
+R27875:27892 QC.TImp <> dec_has_type_value inst
+def 27946:27965 <> gen_well_typed_state
+R27976:27982 QC.TImp <> context def
+binder 27968:27972 <> Gamma:227
+R27987:27987 QuickChick.Generators <> G def
+R27989:27993 QC.TImp <> state def
+R28000:28010 QuickChick.Generators <> sequenceGen def
+R28013:28020 Coq.Lists.List <> map def
+R28129:28133 QC.TImp <> Gamma:227 var
+R28028:28028 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28030:28031 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28033:28033 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 28032:28032 <> T:228
+binder 28029:28029 <> x:229
+binder 28028:28033 <> pat:230
+R28066:28069 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R28087:28116 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R28070:28084 QC.TImp <> gen_typed_value def
+R28086:28086 QC.TImp <> T:228 var
+binder 28065:28065 <> v:231
+R28117:28119 ExtLib.Structures.Monad <> ret meth
+R28121:28121 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28123:28124 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28126:28126 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28122:28122 QC.TImp <> x:229 var
+R28125:28125 QC.TImp <> v:231 var
+def 28463:28466 <> eval
+R28474:28478 QC.TImp <> state def
+binder 28469:28470 <> st:232
+R28486:28488 QC.TImp <> exp ind
+binder 28482:28482 <> e:233
+R28493:28498 Coq.Init.Datatypes <> option ind
+R28500:28504 QC.TImp <> value ind
+R28517:28517 QC.TImp <> e:233 var
+R28528:28531 QC.TImp <> EVar constr
+R28538:28544 QC.TImp <> map_get def
+R28546:28547 QC.TImp <> st:232 var
+R28555:28558 QC.TImp <> ENum constr
+R28565:28568 Coq.Init.Datatypes <> Some constr
+R28571:28574 QC.TImp <> VNat constr
+R28583:28587 QC.TImp <> EPlus constr
+R28620:28623 QC.TImp <> eval:234 def
+R28625:28626 QC.TImp <> st:232 var
+R28608:28611 QC.TImp <> eval:234 def
+R28613:28614 QC.TImp <> st:232 var
+R28642:28645 Coq.Init.Datatypes <> Some constr
+R28648:28651 QC.TImp <> VNat constr
+R28658:28661 Coq.Init.Datatypes <> Some constr
+R28664:28667 QC.TImp <> VNat constr
+R28676:28679 Coq.Init.Datatypes <> Some constr
+R28682:28685 QC.TImp <> VNat constr
+R28690:28692 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R28712:28715 Coq.Init.Datatypes <> None constr
+R28729:28734 QC.TImp <> EMinus constr
+R28767:28770 QC.TImp <> eval:234 def
+R28772:28773 QC.TImp <> st:232 var
+R28755:28758 QC.TImp <> eval:234 def
+R28760:28761 QC.TImp <> st:232 var
+R28789:28792 Coq.Init.Datatypes <> Some constr
+R28795:28798 QC.TImp <> VNat constr
+R28805:28808 Coq.Init.Datatypes <> Some constr
+R28811:28814 QC.TImp <> VNat constr
+R28823:28826 Coq.Init.Datatypes <> Some constr
+R28829:28832 QC.TImp <> VNat constr
+R28837:28839 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R28859:28862 Coq.Init.Datatypes <> None constr
+R28876:28880 QC.TImp <> EMult constr
+R28913:28916 QC.TImp <> eval:234 def
+R28918:28919 QC.TImp <> st:232 var
+R28901:28904 QC.TImp <> eval:234 def
+R28906:28907 QC.TImp <> st:232 var
+R28935:28938 Coq.Init.Datatypes <> Some constr
+R28941:28944 QC.TImp <> VNat constr
+R28951:28954 Coq.Init.Datatypes <> Some constr
+R28957:28960 QC.TImp <> VNat constr
+R28969:28972 Coq.Init.Datatypes <> Some constr
+R28975:28978 QC.TImp <> VNat constr
+R28983:28985 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R29005:29008 Coq.Init.Datatypes <> None constr
+R29022:29026 QC.TImp <> ETrue constr
+R29037:29040 Coq.Init.Datatypes <> Some constr
+R29043:29047 QC.TImp <> VBool constr
+R29049:29052 Coq.Init.Datatypes <> true constr
+R29061:29066 QC.TImp <> EFalse constr
+R29076:29079 Coq.Init.Datatypes <> Some constr
+R29082:29086 QC.TImp <> VBool constr
+R29088:29092 Coq.Init.Datatypes <> false constr
+R29100:29102 QC.TImp <> EEq constr
+R29135:29138 QC.TImp <> eval:234 def
+R29140:29141 QC.TImp <> st:232 var
+R29123:29126 QC.TImp <> eval:234 def
+R29128:29129 QC.TImp <> st:232 var
+R29157:29160 Coq.Init.Datatypes <> Some constr
+R29163:29166 QC.TImp <> VNat constr
+R29173:29176 Coq.Init.Datatypes <> Some constr
+R29179:29182 QC.TImp <> VNat constr
+R29191:29194 Coq.Init.Datatypes <> Some constr
+R29197:29201 QC.TImp <> VBool constr
+R29206:29209 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R29229:29232 Coq.Init.Datatypes <> None constr
+R29246:29248 QC.TImp <> ELe constr
+R29281:29284 QC.TImp <> eval:234 def
+R29286:29287 QC.TImp <> st:232 var
+R29269:29272 QC.TImp <> eval:234 def
+R29274:29275 QC.TImp <> st:232 var
+R29303:29306 Coq.Init.Datatypes <> Some constr
+R29309:29312 QC.TImp <> VNat constr
+R29319:29322 Coq.Init.Datatypes <> Some constr
+R29325:29328 QC.TImp <> VNat constr
+R29337:29340 Coq.Init.Datatypes <> Some constr
+R29343:29347 QC.TImp <> VBool constr
+R29352:29355 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R29375:29378 Coq.Init.Datatypes <> None constr
+R29392:29395 QC.TImp <> ENot constr
+R29412:29415 QC.TImp <> eval:234 def
+R29420:29420 QC.TImp <> e:233 var
+R29417:29418 QC.TImp <> st:232 var
+R29433:29436 Coq.Init.Datatypes <> Some constr
+R29439:29443 QC.TImp <> VBool constr
+R29451:29454 Coq.Init.Datatypes <> Some constr
+R29457:29461 QC.TImp <> VBool constr
+R29464:29467 Coq.Init.Datatypes <> negb def
+R29484:29487 Coq.Init.Datatypes <> None constr
+R29501:29504 QC.TImp <> EAnd constr
+R29538:29541 QC.TImp <> eval:234 def
+R29543:29544 QC.TImp <> st:232 var
+R29526:29529 QC.TImp <> eval:234 def
+R29531:29532 QC.TImp <> st:232 var
+R29598:29601 Coq.Init.Datatypes <> Some constr
+R29604:29608 QC.TImp <> VBool constr
+R29614:29617 Coq.Init.Datatypes <> Some constr
+R29620:29623 QC.TImp <> VNat constr
+R29632:29635 Coq.Init.Datatypes <> Some constr
+R29638:29642 QC.TImp <> VBool constr
+R29645:29648 Coq.Init.Datatypes <> negb def
+R29739:29742 Coq.Init.Datatypes <> None constr
+def 30105:30110 <> isNone
+binder 30113:30113 <> A:236
+R30128:30133 Coq.Init.Datatypes <> option ind
+R30135:30135 QC.TImp <> A:236 var
+binder 30124:30124 <> m:237
+R30149:30149 QC.TImp <> m:237 var
+R30160:30163 Coq.Init.Datatypes <> None constr
+R30168:30171 Coq.Init.Datatypes <> true constr
+R30177:30180 Coq.Init.Datatypes <> Some constr
+R30187:30191 Coq.Init.Datatypes <> false constr
+ax 30212:30231 <> expression_soundness
+binder 30242:30246 <> Gamma:239
+binder 30248:30249 <> st:240
+binder 30251:30251 <> e:241
+binder 30253:30253 <> T:242
+R30285:30289 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30260:30275 QC.TImp <> well_typed_state ind
+R30277:30281 QC.TImp <> Gamma:239 var
+R30283:30284 QC.TImp <> st:240 var
+R30307:30314 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30295:30299 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R30301:30305 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R30290:30294 QC.TImp <> Gamma:239 var
+R30300:30300 QC.TImp <> e:241 var
+R30306:30306 QC.TImp <> T:242 var
+R30333:30335 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30315:30320 QC.TImp <> isNone def
+R30323:30326 QC.TImp <> eval def
+R30328:30329 QC.TImp <> st:240 var
+R30331:30331 QC.TImp <> e:241 var
+R30336:30340 Coq.Init.Datatypes <> false constr
+def 30423:30447 <> expression_soundness_exec
+binder 30458:30465 <> num_vars:245
+binder 30481:30494 <> top_level_size:246
+R30506:30511 QuickChick.Checker <> forAll def
+binder 30542:30546 <> Gamma:247
+R30553:30558 QuickChick.Checker <> forAll def
+binder 30594:30595 <> st:248
+R30602:30607 QuickChick.Checker <> forAll def
+binder 30624:30624 <> T:249
+R30631:30636 QuickChick.Checker <> forAll def
+binder 30675:30676 <> me:250
+R30689:30690 QC.TImp <> me:250 var
+R30701:30704 Coq.Init.Datatypes <> Some constr
+R30711:30714 Coq.Init.Datatypes <> negb def
+R30717:30722 QC.TImp <> isNone def
+R30725:30728 QC.TImp <> eval def
+R30730:30731 QC.TImp <> st:248 var
+R30746:30749 Coq.Init.Datatypes <> true constr
+R30639:30657 QC.TImp <> gen_exp_typed_sized def
+R30661:30665 QC.TImp <> Gamma:247 var
+R30667:30667 QC.TImp <> T:249 var
+R30609:30617 QuickChick.Classes <> arbitrary meth
+R30561:30580 QC.TImp <> gen_well_typed_state def
+R30582:30586 QC.TImp <> Gamma:247 var
+R30514:30524 QC.TImp <> gen_context def
+R30526:30533 QC.TImp <> num_vars:245 var
+def 31428:31464 <> expression_soundness_exec_firstshrink
+binder 31475:31482 <> num_vars:272
+binder 31498:31511 <> top_level_size:273
+R31523:31528 QuickChick.Checker <> forAll def
+binder 31559:31563 <> Gamma:274
+R31570:31575 QuickChick.Checker <> forAll def
+binder 31611:31612 <> st:275
+R31619:31624 QuickChick.Checker <> forAll def
+binder 31641:31641 <> T:276
+R31648:31659 QuickChick.Checker <> forAllShrink def
+binder 31705:31706 <> me:277
+R31719:31720 QC.TImp <> me:277 var
+R31731:31734 Coq.Init.Datatypes <> Some constr
+R31741:31744 Coq.Init.Datatypes <> negb def
+R31747:31752 QC.TImp <> isNone def
+R31755:31758 QC.TImp <> eval def
+R31760:31761 QC.TImp <> st:275 var
+R31776:31779 Coq.Init.Datatypes <> true constr
+R31693:31698 QuickChick.Classes <> shrink meth
+R31662:31680 QC.TImp <> gen_exp_typed_sized def
+R31684:31688 QC.TImp <> Gamma:274 var
+R31690:31690 QC.TImp <> T:276 var
+R31626:31634 QuickChick.Classes <> arbitrary meth
+R31578:31597 QC.TImp <> gen_well_typed_state def
+R31599:31603 QC.TImp <> Gamma:274 var
+R31531:31541 QC.TImp <> gen_context def
+R31543:31550 QC.TImp <> num_vars:272 var
+def 33356:33366 <> shrink_base
+R33373:33375 QC.TImp <> exp ind
+binder 33369:33369 <> e:279
+R33380:33383 Coq.Init.Datatypes <> list ind
+R33385:33387 QC.TImp <> exp ind
+R33400:33400 QC.TImp <> e:279 var
+R33411:33414 QC.TImp <> ENum constr
+R33421:33423 Coq.Lists.List <> map def
+R33431:33436 QuickChick.Classes <> shrink meth
+R33425:33428 QC.TImp <> ENum constr
+R33445:33449 QC.TImp <> ETrue constr
+R33454:33455 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33461:33466 QC.TImp <> EFalse constr
+R33471:33471 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R33477:33477 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R33472:33476 QC.TImp <> ETrue constr
+R33488:33489 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 33849:33859 <> shrink_evar
+R33866:33867 QC.TImp <> ty ind
+binder 33862:33862 <> T:281
+R33875:33877 QC.TImp <> exp ind
+binder 33871:33871 <> e:282
+R33882:33885 Coq.Init.Datatypes <> list ind
+R33887:33889 QC.TImp <> exp ind
+R33902:33902 QC.TImp <> e:282 var
+R33913:33916 QC.TImp <> EVar constr
+R33933:33933 QC.TImp <> T:281 var
+R33946:33949 QC.TImp <> TNat constr
+R33954:33954 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R33961:33961 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R33955:33958 QC.TImp <> ENum constr
+R33969:33973 QC.TImp <> TBool constr
+R33978:33978 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R33984:33986 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R33993:33993 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R33979:33983 QC.TImp <> ETrue constr
+R33987:33992 QC.TImp <> EFalse constr
+R34012:34013 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 34642:34651 <> shrink_rec
+R34658:34659 QC.TImp <> ty ind
+binder 34654:34654 <> T:285
+R34667:34669 QC.TImp <> exp ind
+binder 34663:34663 <> e:286
+R34674:34677 Coq.Init.Datatypes <> list ind
+R34679:34681 QC.TImp <> exp ind
+R34694:34694 QC.TImp <> e:286 var
+R34705:34709 QC.TImp <> EPlus constr
+R34726:34729 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R34732:34742 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R34743:34743 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34796:34808 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34861:34861 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34744:34751 Coq.Lists.List <> map def
+R34780:34789 QC.TImp <> shrink_rec:287 def
+R34791:34791 QC.TImp <> T:285 var
+binder 34758:34760 <> e1':289
+R34765:34769 QC.TImp <> EPlus constr
+R34771:34773 QC.TImp <> e1':289 var
+R34809:34816 Coq.Lists.List <> map def
+R34845:34854 QC.TImp <> shrink_rec:287 def
+R34856:34856 QC.TImp <> T:285 var
+binder 34823:34825 <> e2':290
+R34830:34834 QC.TImp <> EPlus constr
+R34839:34841 QC.TImp <> e2':290 var
+R34867:34869 QC.TImp <> EEq constr
+R34889:34892 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R34884:34888 QC.TImp <> ETrue constr
+R34899:34909 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R34893:34898 QC.TImp <> EFalse constr
+R34910:34910 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34964:34976 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35030:35030 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34911:34918 Coq.Lists.List <> map def
+R34945:34954 QC.TImp <> shrink_rec:287 def
+R34956:34959 QC.TImp <> TNat constr
+binder 34925:34927 <> e1':291
+R34932:34934 QC.TImp <> EEq constr
+R34936:34938 QC.TImp <> e1':291 var
+R34977:34984 Coq.Lists.List <> map def
+R35011:35020 QC.TImp <> shrink_rec:287 def
+R35022:35025 QC.TImp <> TNat constr
+binder 34991:34993 <> e2':292
+R34998:35000 QC.TImp <> EEq constr
+R35005:35007 QC.TImp <> e2':292 var
+R35041:35042 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 35130:35145 <> shrink_exp_typed
+R35152:35153 QC.TImp <> ty ind
+binder 35148:35148 <> T:293
+R35161:35163 QC.TImp <> exp ind
+binder 35157:35157 <> e:294
+R35168:35171 Coq.Init.Datatypes <> list ind
+R35173:35175 QC.TImp <> exp ind
+R35188:35188 QC.TImp <> e:294 var
+R35199:35202 QC.TImp <> EVar constr
+R35219:35219 QC.TImp <> T:293 var
+R35232:35235 QC.TImp <> TNat constr
+R35240:35240 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35247:35247 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35241:35244 QC.TImp <> ENum constr
+R35255:35259 QC.TImp <> TBool constr
+R35264:35264 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R35270:35272 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R35279:35279 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R35265:35269 QC.TImp <> ETrue constr
+R35273:35278 QC.TImp <> EFalse constr
+R35293:35296 QC.TImp <> ENum constr
+R35303:35304 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R35310:35314 QC.TImp <> ETrue constr
+R35319:35320 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R35326:35331 QC.TImp <> EFalse constr
+R35336:35336 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35342:35342 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35337:35341 QC.TImp <> ETrue constr
+R35348:35352 QC.TImp <> EPlus constr
+R35369:35372 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35375:35385 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35386:35386 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35445:35457 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35516:35516 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35387:35394 Coq.Lists.List <> map def
+R35423:35438 QC.TImp <> shrink_exp_typed:295 def
+R35440:35440 QC.TImp <> T:293 var
+binder 35401:35403 <> e1':298
+R35408:35412 QC.TImp <> EPlus constr
+R35414:35416 QC.TImp <> e1':298 var
+R35458:35465 Coq.Lists.List <> map def
+R35494:35509 QC.TImp <> shrink_exp_typed:295 def
+R35511:35511 QC.TImp <> T:293 var
+binder 35472:35474 <> e2':299
+R35479:35483 QC.TImp <> EPlus constr
+R35488:35490 QC.TImp <> e2':299 var
+R35522:35527 QC.TImp <> EMinus constr
+R35544:35547 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35550:35553 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35554:35554 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35566:35577 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35555:35559 QC.TImp <> EPlus constr
+R35578:35578 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35638:35650 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35710:35710 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35579:35586 Coq.Lists.List <> map def
+R35616:35631 QC.TImp <> shrink_exp_typed:295 def
+R35633:35633 QC.TImp <> T:293 var
+binder 35593:35595 <> e1':300
+R35600:35605 QC.TImp <> EMinus constr
+R35607:35609 QC.TImp <> e1':300 var
+R35651:35658 Coq.Lists.List <> map def
+R35688:35703 QC.TImp <> shrink_exp_typed:295 def
+R35705:35705 QC.TImp <> T:293 var
+binder 35665:35667 <> e2':301
+R35672:35677 QC.TImp <> EMinus constr
+R35682:35684 QC.TImp <> e2':301 var
+R35716:35720 QC.TImp <> EMult constr
+R35737:35740 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35743:35746 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35747:35747 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35759:35770 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35748:35752 QC.TImp <> EPlus constr
+R35771:35771 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35830:35842 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35901:35901 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35772:35779 Coq.Lists.List <> map def
+R35808:35823 QC.TImp <> shrink_exp_typed:295 def
+R35825:35825 QC.TImp <> T:293 var
+binder 35786:35788 <> e1':302
+R35793:35797 QC.TImp <> EMult constr
+R35799:35801 QC.TImp <> e1':302 var
+R35843:35850 Coq.Lists.List <> map def
+R35879:35894 QC.TImp <> shrink_exp_typed:295 def
+R35896:35896 QC.TImp <> T:293 var
+binder 35857:35859 <> e2':303
+R35864:35868 QC.TImp <> EMult constr
+R35873:35875 QC.TImp <> e2':303 var
+R35907:35909 QC.TImp <> EEq constr
+R35929:35932 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35924:35928 QC.TImp <> ETrue constr
+R35939:35949 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R35933:35938 QC.TImp <> EFalse constr
+R35950:35950 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36010:36022 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36082:36082 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R35951:35958 Coq.Lists.List <> map def
+R35985:36000 QC.TImp <> shrink_exp_typed:295 def
+R36002:36005 QC.TImp <> TNat constr
+binder 35965:35967 <> e1':304
+R35972:35974 QC.TImp <> EEq constr
+R35976:35978 QC.TImp <> e1':304 var
+R36023:36030 Coq.Lists.List <> map def
+R36057:36072 QC.TImp <> shrink_exp_typed:295 def
+R36074:36077 QC.TImp <> TNat constr
+binder 36037:36039 <> e2':305
+R36044:36046 QC.TImp <> EEq constr
+R36051:36053 QC.TImp <> e2':305 var
+R36088:36090 QC.TImp <> ELe constr
+R36110:36113 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36105:36109 QC.TImp <> ETrue constr
+R36120:36123 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36114:36119 QC.TImp <> EFalse constr
+R36124:36124 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36134:36145 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36125:36127 QC.TImp <> EEq constr
+R36146:36146 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36206:36218 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36278:36278 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36147:36154 Coq.Lists.List <> map def
+R36181:36196 QC.TImp <> shrink_exp_typed:295 def
+R36198:36201 QC.TImp <> TNat constr
+binder 36161:36163 <> e1':306
+R36168:36170 QC.TImp <> ELe constr
+R36172:36174 QC.TImp <> e1':306 var
+R36219:36226 Coq.Lists.List <> map def
+R36253:36268 QC.TImp <> shrink_exp_typed:295 def
+R36270:36273 QC.TImp <> TNat constr
+binder 36233:36235 <> e2':307
+R36240:36242 QC.TImp <> ELe constr
+R36247:36249 QC.TImp <> e2':307 var
+R36284:36287 QC.TImp <> ENot constr
+R36303:36306 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36298:36302 QC.TImp <> ETrue constr
+R36313:36316 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36307:36312 QC.TImp <> EFalse constr
+R36318:36322 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36359:36359 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36317:36317 QC.TImp <> e:294 var
+R36323:36330 Coq.Lists.List <> map def
+R36338:36353 QC.TImp <> shrink_exp_typed:295 def
+R36357:36357 QC.TImp <> e:294 var
+R36355:36355 QC.TImp <> T:293 var
+R36332:36335 QC.TImp <> ENot constr
+R36365:36368 QC.TImp <> EAnd constr
+R36388:36391 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36383:36387 QC.TImp <> ETrue constr
+R36398:36401 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36392:36397 QC.TImp <> EFalse constr
+R36404:36407 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36410:36420 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36421:36421 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36483:36495 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36557:36557 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R36422:36429 Coq.Lists.List <> map def
+R36457:36472 QC.TImp <> shrink_exp_typed:295 def
+R36474:36478 QC.TImp <> TBool constr
+binder 36436:36438 <> e1':308
+R36443:36446 QC.TImp <> EAnd constr
+R36448:36450 QC.TImp <> e1':308 var
+R36496:36503 Coq.Lists.List <> map def
+R36531:36546 QC.TImp <> shrink_exp_typed:295 def
+R36548:36552 QC.TImp <> TBool constr
+binder 36510:36512 <> e2':309
+R36517:36520 QC.TImp <> EAnd constr
+R36525:36527 QC.TImp <> e2':309 var
+def 36788:36808 <> shrink_typed_has_type
+binder 36819:36826 <> num_vars:310
+binder 36842:36855 <> top_level_size:311
+R36867:36872 QuickChick.Checker <> forAll def
+binder 36902:36906 <> Gamma:312
+R36913:36918 QuickChick.Checker <> forAll def
+binder 36935:36935 <> T:313
+R36942:36947 QuickChick.Checker <> forAll def
+binder 36999:37000 <> me:314
+R37013:37014 QC.TImp <> me:314 var
+R37025:37028 Coq.Init.Datatypes <> Some constr
+R37039:37050 Coq.Lists.List <> forallb def
+R37088:37103 QC.TImp <> shrink_exp_typed def
+R37105:37105 QC.TImp <> T:313 var
+binder 37057:37058 <> e':316
+R37063:37063 QuickChick.Decidability <> :::x_'?' not
+R37083:37084 QuickChick.Decidability <> :::x_'?' not
+R37064:37071 QC.TImp <> has_type ind
+R37073:37077 QC.TImp <> Gamma:312 var
+R37079:37080 QC.TImp <> e':316 var
+R37082:37082 QC.TImp <> T:313 var
+R37119:37123 Coq.Init.Datatypes <> false constr
+R36950:36968 QC.TImp <> gen_exp_typed_sized def
+R36970:36983 QC.TImp <> top_level_size:311 var
+R36985:36989 QC.TImp <> Gamma:312 var
+R36991:36991 QC.TImp <> T:313 var
+R36920:36928 QuickChick.Classes <> arbitrary meth
+R36875:36885 QC.TImp <> gen_context def
+R36887:36894 QC.TImp <> num_vars:310 var
+def 37388:37398 <> lift_shrink
+binder 37401:37401 <> A:317
+R37426:37429 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37425:37425 QC.TImp <> A:317 var
+R37430:37433 Coq.Init.Datatypes <> list ind
+R37435:37435 QC.TImp <> A:317 var
+binder 37419:37421 <> shr:318
+R37443:37448 Coq.Init.Datatypes <> option ind
+R37450:37450 QC.TImp <> A:317 var
+binder 37439:37439 <> m:319
+R37466:37469 Coq.Init.Datatypes <> list ind
+R37472:37477 Coq.Init.Datatypes <> option ind
+R37479:37479 QC.TImp <> A:317 var
+R37493:37493 QC.TImp <> m:319 var
+R37504:37507 Coq.Init.Datatypes <> Some constr
+R37514:37521 Coq.Lists.List <> map def
+R37529:37531 QC.TImp <> shr:318 var
+R37523:37526 Coq.Init.Datatypes <> Some constr
+R37545:37546 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 37664:37689 <> expression_soundness_exec'
+binder 37700:37707 <> num_vars:321
+binder 37723:37736 <> top_level_size:322
+R37748:37753 QuickChick.Checker <> forAll def
+binder 37784:37788 <> Gamma:323
+R37795:37800 QuickChick.Checker <> forAll def
+binder 37836:37837 <> st:324
+R37844:37849 QuickChick.Checker <> forAll def
+binder 37866:37866 <> T:325
+R37873:37884 QuickChick.Checker <> forAllShrink def
+binder 37988:37989 <> me:326
+R38002:38003 QC.TImp <> me:326 var
+R38014:38017 Coq.Init.Datatypes <> Some constr
+R38024:38027 Coq.Init.Datatypes <> negb def
+R38030:38035 QC.TImp <> isNone def
+R38038:38041 QC.TImp <> eval def
+R38043:38044 QC.TImp <> st:324 var
+R38059:38062 Coq.Init.Datatypes <> true constr
+R37934:37944 QC.TImp <> lift_shrink def
+R37947:37962 QC.TImp <> shrink_exp_typed def
+R37964:37964 QC.TImp <> T:325 var
+R37887:37905 QC.TImp <> gen_exp_typed_sized def
+R37909:37913 QC.TImp <> Gamma:323 var
+R37915:37915 QC.TImp <> T:325 var
+R37851:37859 QuickChick.Classes <> arbitrary meth
+R37803:37822 QC.TImp <> gen_well_typed_state def
+R37824:37828 QC.TImp <> Gamma:323 var
+R37756:37766 QC.TImp <> gen_context def
+R37768:37775 QC.TImp <> num_vars:321 var
+ind 38604:38606 <> com
+constr 38622:38626 <> CSkip
+constr 38639:38643 <> CAsgn
+constr 38671:38674 <> CSeq
+constr 38702:38704 <> CIf
+constr 38740:38745 <> CWhile
+R38631:38633 QC.TImp <> com:328 ind
+R38651:38655 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38649:38650 QC.TImp <> id ind
+R38659:38662 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38656:38658 QC.TImp <> exp ind
+R38663:38665 QC.TImp <> com:328 ind
+R38683:38686 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38680:38682 QC.TImp <> com:328 ind
+R38690:38693 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38687:38689 QC.TImp <> com:328 ind
+R38694:38696 QC.TImp <> com:328 ind
+R38714:38717 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38711:38713 QC.TImp <> exp ind
+R38721:38724 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38718:38720 QC.TImp <> com:328 ind
+R38728:38731 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38725:38727 QC.TImp <> com:328 ind
+R38732:38734 QC.TImp <> com:328 ind
+R38752:38755 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38749:38751 QC.TImp <> exp ind
+R38759:38762 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38756:38758 QC.TImp <> com:328 ind
+R38763:38765 QC.TImp <> com:328 ind
+scheme 38604:38606 <> com_rect
+scheme 38604:38606 <> com_ind
+scheme 38604:38606 <> com_rec
+scheme 38604:38606 <> com_sind
+R38792:38796 QC.TImp <> CSkip constr
+not 38778:38778 <> :::'SKIP'
+R38826:38830 QC.TImp <> CAsgn constr
+not 38808:38808 <> :::x_'::='_x
+R38879:38882 QC.TImp <> CSeq constr
+not 38861:38861 <> :::x_';;;'_x
+R38967:38972 QC.TImp <> CWhile constr
+not 38936:38936 <> :::'WHILE'_x_'DO'_x_'END'
+R39067:39069 QC.TImp <> CIf constr
+not 39024:39024 <> :::'TEST'_x_'THEN'_x_'ELSE'_x_'FI'
+ind 39589:39602 <> well_typed_com
+constr 39636:39640 <> TSkip
+constr 39689:39693 <> TAsgn
+constr 39816:39819 <> TSeq
+constr 39948:39950 <> TIf
+constr 40112:40117 <> TWhile
+R39613:39616 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39606:39612 QC.TImp <> context def
+R39620:39623 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39617:39619 QC.TImp <> com ind
+binder 39651:39655 <> Gamma:337
+R39658:39671 QC.TImp <> well_typed_com:335 ind
+R39679:39683 QC.TImp <> CSkip constr
+R39673:39677 QC.TImp <> Gamma:337 var
+binder 39705:39709 <> Gamma:338
+binder 39711:39711 <> x:339
+binder 39713:39713 <> e:340
+binder 39715:39715 <> T:341
+R39742:39751 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39724:39731 QC.TImp <> bound_to ind
+R39741:39741 QC.TImp <> T:341 var
+R39739:39739 QC.TImp <> x:339 var
+R39733:39737 QC.TImp <> Gamma:338 var
+R39769:39778 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39757:39761 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R39763:39767 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R39752:39756 QC.TImp <> Gamma:338 var
+R39762:39762 QC.TImp <> e:340 var
+R39768:39768 QC.TImp <> T:341 var
+R39779:39792 QC.TImp <> well_typed_com:335 ind
+R39801:39805 QC.TImp <> CAsgn constr
+R39807:39807 QC.TImp <> x:339 var
+R39809:39809 QC.TImp <> e:340 var
+R39794:39798 QC.TImp <> Gamma:338 var
+binder 39831:39835 <> Gamma:342
+binder 39837:39838 <> c1:343
+binder 39840:39841 <> c2:344
+R39873:39876 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39850:39863 QC.TImp <> well_typed_com:335 ind
+R39871:39872 QC.TImp <> c1:343 var
+R39865:39869 QC.TImp <> Gamma:342 var
+R39900:39909 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39877:39890 QC.TImp <> well_typed_com:335 ind
+R39898:39899 QC.TImp <> c2:344 var
+R39892:39896 QC.TImp <> Gamma:342 var
+R39910:39923 QC.TImp <> well_typed_com:335 ind
+R39932:39935 QC.TImp <> CSeq constr
+R39937:39938 QC.TImp <> c1:343 var
+R39940:39941 QC.TImp <> c2:344 var
+R39925:39929 QC.TImp <> Gamma:342 var
+binder 39961:39965 <> Gamma:345
+binder 39967:39967 <> b:346
+binder 39969:39970 <> c1:347
+binder 39972:39973 <> c2:348
+R40003:40012 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39987:39991 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R39993:39997 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R39982:39986 QC.TImp <> Gamma:345 var
+R39992:39992 QC.TImp <> b:346 var
+R39998:40002 QC.TImp <> TBool constr
+R40036:40039 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40013:40026 QC.TImp <> well_typed_com:335 ind
+R40034:40035 QC.TImp <> c1:347 var
+R40028:40032 QC.TImp <> Gamma:345 var
+R40063:40072 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40040:40053 QC.TImp <> well_typed_com:335 ind
+R40061:40062 QC.TImp <> c2:348 var
+R40055:40059 QC.TImp <> Gamma:345 var
+R40073:40086 QC.TImp <> well_typed_com:335 ind
+R40095:40097 QC.TImp <> CIf constr
+R40099:40099 QC.TImp <> b:346 var
+R40101:40102 QC.TImp <> c1:347 var
+R40104:40105 QC.TImp <> c2:348 var
+R40088:40092 QC.TImp <> Gamma:345 var
+binder 40128:40132 <> Gamma:349
+binder 40134:40134 <> b:350
+binder 40136:40136 <> c:351
+R40166:40169 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40150:40154 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R40156:40160 QC.TImp <> :::x_'||-'_x_'\IN'_x not
+R40145:40149 QC.TImp <> Gamma:349 var
+R40155:40155 QC.TImp <> b:350 var
+R40161:40165 QC.TImp <> TBool constr
+R40192:40201 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40170:40183 QC.TImp <> well_typed_com:335 ind
+R40191:40191 QC.TImp <> c:351 var
+R40185:40189 QC.TImp <> Gamma:349 var
+R40202:40215 QC.TImp <> well_typed_com:335 ind
+R40224:40229 QC.TImp <> CWhile constr
+R40231:40231 QC.TImp <> b:350 var
+R40233:40233 QC.TImp <> c:351 var
+R40217:40221 QC.TImp <> Gamma:349 var
+scheme 39589:39602 <> well_typed_com_ind
+scheme 39589:39602 <> well_typed_com_sind
+prf 40449:40466 <> bind_deterministic
+binder 40468:40472 <> Gamma:352
+binder 40474:40474 <> x:353
+R40485:40486 QC.TImp <> ty ind
+binder 40477:40478 <> T1:354
+binder 40480:40481 <> T2:355
+R40512:40515 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40493:40500 QC.TImp <> bound_to ind
+R40510:40511 QC.TImp <> T1:354 var
+R40508:40508 QC.TImp <> x:353 var
+R40502:40506 QC.TImp <> Gamma:352 var
+R40535:40540 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40516:40523 QC.TImp <> bound_to ind
+R40533:40534 QC.TImp <> T2:355 var
+R40531:40531 QC.TImp <> x:353 var
+R40525:40529 QC.TImp <> Gamma:352 var
+R40543:40545 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40541:40542 QC.TImp <> T1:354 var
+R40546:40547 QC.TImp <> T2:355 var
+prf 40662:40683 <> has_type_deterministic
+binder 40685:40689 <> Gamma:356
+binder 40691:40691 <> e:357
+R40702:40703 QC.TImp <> ty ind
+binder 40694:40695 <> T1:358
+binder 40697:40698 <> T2:359
+R40729:40732 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40710:40717 QC.TImp <> has_type ind
+R40719:40719 QC.TImp <> e:357 var
+R40721:40725 QC.TImp <> Gamma:356 var
+R40727:40728 QC.TImp <> T1:358 var
+R40752:40757 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40733:40740 QC.TImp <> has_type ind
+R40742:40742 QC.TImp <> e:357 var
+R40744:40748 QC.TImp <> Gamma:356 var
+R40750:40751 QC.TImp <> T2:359 var
+R40760:40762 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40758:40759 QC.TImp <> T1:358 var
+R40763:40764 QC.TImp <> T2:359 var
+R40919:40936 QC.TImp <> bind_deterministic thm
+R40919:40936 QC.TImp <> bind_deterministic thm
+R40919:40936 QC.TImp <> bind_deterministic thm
+R40999:41006 QC.TImp <> bound_to ind
+R40999:41006 QC.TImp <> bound_to ind
+R41029:41036 QC.TImp <> bound_to ind
+R41029:41036 QC.TImp <> bound_to ind
+R41126:41133 QC.TImp <> has_type ind
+R41126:41133 QC.TImp <> has_type ind
+R41156:41163 QC.TImp <> has_type ind
+R41156:41163 QC.TImp <> has_type ind
+R41197:41199 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41215:41232 QC.TImp <> bind_deterministic thm
+R41070:41072 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41088:41105 QC.TImp <> bind_deterministic thm
+inst 41392:41409 <> dec_well_typed_com
+R41420:41426 QC.TImp <> context def
+binder 41412:41416 <> Gamma:360
+R41434:41436 QC.TImp <> com ind
+binder 41430:41430 <> c:361
+R41443:41445 QuickChick.Decidability <> Dec class
+R41448:41461 QC.TImp <> well_typed_com ind
+R41463:41467 QC.TImp <> Gamma:360 var
+R41469:41469 QC.TImp <> c:361 var
+R41513:41529 Coq.ssr.ssrbool <> decidable def
+R41572:41583 QC.TImp <> dec_bound_to inst
+R41593:41596 QC.TImp <> TNat constr
+R41628:41639 QC.TImp <> dec_has_type inst
+R41649:41652 QC.TImp <> TNat constr
+R41684:41695 QC.TImp <> dec_bound_to inst
+R41705:41709 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41572:41583 QC.TImp <> dec_bound_to inst
+R41593:41596 QC.TImp <> TNat constr
+R41628:41639 QC.TImp <> dec_has_type inst
+R41649:41652 QC.TImp <> TNat constr
+R41628:41639 QC.TImp <> dec_has_type inst
+R41649:41652 QC.TImp <> TNat constr
+R41684:41695 QC.TImp <> dec_bound_to inst
+R41705:41709 QC.TImp <> TBool constr
+R41684:41695 QC.TImp <> dec_bound_to inst
+R41705:41709 QC.TImp <> TBool constr
+R41684:41695 QC.TImp <> dec_bound_to inst
+R41705:41709 QC.TImp <> TBool constr
+R41684:41695 QC.TImp <> dec_bound_to inst
+R41705:41709 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R41741:41752 QC.TImp <> dec_has_type inst
+R41762:41766 QC.TImp <> TBool constr
+R42084:42095 QC.TImp <> dec_has_type inst
+R42105:42109 QC.TImp <> TBool constr
+R42084:42095 QC.TImp <> dec_has_type inst
+R42105:42109 QC.TImp <> TBool constr
+R42170:42181 QC.TImp <> dec_has_type inst
+R42191:42195 QC.TImp <> TBool constr
+R42170:42181 QC.TImp <> dec_has_type inst
+R42191:42195 QC.TImp <> TBool constr
+R42170:42181 QC.TImp <> dec_has_type inst
+R42191:42195 QC.TImp <> TBool constr
+ind 42866:42871 <> result
+constr 42878:42884 <> Success
+constr 42906:42909 <> Fail
+constr 42922:42929 <> OutOfGas
+R42893:42896 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R42888:42892 QC.TImp <> state def
+R42897:42902 QC.TImp <> result:362 ind
+R42913:42918 QC.TImp <> result:362 ind
+R42933:42938 QC.TImp <> result:362 ind
+scheme 42866:42871 <> result_rect
+scheme 42866:42871 <> result_ind
+scheme 42866:42871 <> result_rec
+scheme 42866:42871 <> result_sind
+def 42951:42955 <> ceval
+R42965:42967 Coq.Init.Datatypes <> nat ind
+binder 42958:42961 <> fuel:364
+R42976:42980 QC.TImp <> state def
+binder 42971:42972 <> st:365
+R42988:42990 QC.TImp <> com ind
+binder 42984:42984 <> c:366
+R42995:43000 QC.TImp <> result ind
+R43013:43016 QC.TImp <> fuel:364 var
+R43027:43027 Coq.Init.Datatypes <> O constr
+R43032:43039 QC.TImp <> OutOfGas constr
+R43045:43045 Coq.Init.Datatypes <> S constr
+R43066:43066 QC.TImp <> c:366 var
+R43079:43082 QC.TImp <> :::'SKIP' not
+R43095:43101 QC.TImp <> Success constr
+R43103:43104 QC.TImp <> st:365 var
+R43113:43117 QC.TImp <> :::x_'::='_x not
+R43137:43140 QC.TImp <> eval def
+R43142:43143 QC.TImp <> st:365 var
+R43162:43165 Coq.Init.Datatypes <> Some constr
+R43172:43178 QC.TImp <> Success constr
+R43181:43187 QC.TImp <> map_set def
+R43189:43190 QC.TImp <> st:365 var
+R43212:43215 QC.TImp <> Fail constr
+R43237:43241 QC.TImp <> :::x_';;;'_x not
+R43262:43266 QC.TImp <> ceval:367 def
+R43274:43275 QC.TImp <> st:365 var
+R43295:43301 QC.TImp <> Success constr
+R43311:43315 QC.TImp <> ceval:367 def
+R43345:43348 QC.TImp <> Fail constr
+R43368:43372 QC.TImp <> :::'TEST'_x_'THEN'_x_'ELSE'_x_'FI' not
+R43374:43379 QC.TImp <> :::'TEST'_x_'THEN'_x_'ELSE'_x_'FI' not
+R43382:43387 QC.TImp <> :::'TEST'_x_'THEN'_x_'ELSE'_x_'FI' not
+R43390:43392 QC.TImp <> :::'TEST'_x_'THEN'_x_'ELSE'_x_'FI' not
+R43409:43412 QC.TImp <> eval def
+R43414:43415 QC.TImp <> st:365 var
+R43432:43435 Coq.Init.Datatypes <> Some constr
+R43438:43442 QC.TImp <> VBool constr
+R43458:43462 QC.TImp <> ceval:367 def
+R43470:43471 QC.TImp <> st:365 var
+R43509:43512 QC.TImp <> Fail constr
+R43530:43535 QC.TImp <> :::'WHILE'_x_'DO'_x_'END' not
+R43537:43540 QC.TImp <> :::'WHILE'_x_'DO'_x_'END' not
+R43542:43545 QC.TImp <> :::'WHILE'_x_'DO'_x_'END' not
+R43562:43565 QC.TImp <> eval def
+R43567:43568 QC.TImp <> st:365 var
+R43585:43588 Coq.Init.Datatypes <> Some constr
+R43591:43595 QC.TImp <> VBool constr
+R43688:43694 QC.TImp <> Success constr
+R43696:43697 QC.TImp <> st:365 var
+R43633:43637 QC.TImp <> ceval:367 def
+R43650:43654 QC.TImp <> :::x_';;;'_x not
+R43649:43649 QC.TImp <> c:366 var
+R43655:43660 QC.TImp <> :::'WHILE'_x_'DO'_x_'END' not
+R43662:43665 QC.TImp <> :::'WHILE'_x_'DO'_x_'END' not
+R43667:43670 QC.TImp <> :::'WHILE'_x_'DO'_x_'END' not
+R43666:43666 QC.TImp <> c:366 var
+R43645:43646 QC.TImp <> st:365 var
+R43712:43715 QC.TImp <> Fail constr
+def 43754:43759 <> isFail
+binder 43761:43761 <> r:370
+R43774:43774 QC.TImp <> r:370 var
+R43785:43788 QC.TImp <> Fail constr
+R43793:43796 Coq.Init.Datatypes <> true constr
+R43807:43811 Coq.Init.Datatypes <> false constr
+ax 43890:43917 <> well_typed_state_never_stuck
+binder 43930:43934 <> Gamma:372
+binder 43936:43937 <> st:373
+R43965:43970 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43940:43955 QC.TImp <> well_typed_state ind
+R43957:43961 QC.TImp <> Gamma:372 var
+R43963:43964 QC.TImp <> st:373 var
+binder 43978:43978 <> c:374
+R44003:44008 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43981:43994 QC.TImp <> well_typed_com ind
+R43996:44000 QC.TImp <> Gamma:372 var
+R44002:44002 QC.TImp <> c:374 var
+binder 44016:44019 <> fuel:375
+R44046:44048 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44022:44027 QC.TImp <> isFail def
+R44030:44034 QC.TImp <> ceval def
+R44036:44039 QC.TImp <> fuel:375 var
+R44041:44042 QC.TImp <> st:373 var
+R44044:44044 QC.TImp <> c:374 var
+R44049:44053 Coq.Init.Datatypes <> false constr
+mod 48386:48400 <> GenSTPlayground
+rec 48450:48465 GenSTPlayground GenSizedSuchThat
+proj 48501:48515 GenSTPlayground arbitrarySizeST
+binder 48468:48468 <> A:421
+R48484:48487 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R48483:48483 QC.TImp <> A:421 var
+binder 48479:48479 <> P:422
+R48522:48525 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R48519:48521 Coq.Init.Datatypes <> nat ind
+R48526:48526 QuickChick.Generators <> G def
+R48529:48534 Coq.Init.Datatypes <> option ind
+R48536:48536 QC.TImp <> A:421 var
+rec 48583:48593 GenSTPlayground GenSuchThat
+proj 48629:48639 GenSTPlayground arbitraryST
+binder 48596:48596 <> A:425
+R48612:48615 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R48611:48611 QC.TImp <> A:425 var
+binder 48607:48607 <> P:426
+R48643:48643 QuickChick.Generators <> G def
+R48646:48651 Coq.Init.Datatypes <> option ind
+R48653:48653 QC.TImp <> A:425 var
+inst 48825:48844 GenSTPlayground GenSuchThatOfBounded
+binder 48847:48847 <> A:429
+R48863:48866 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R48862:48862 QC.TImp <> A:429 var
+binder 48858:48858 <> P:430
+R48887:48902 QC.TImp GenSTPlayground GenSizedSuchThat class
+R48904:48904 QC.TImp <> A:429 var
+R48906:48906 QC.TImp <> P:430 var
+binder 48883:48883 <> H:431
+R48913:48923 QC.TImp GenSTPlayground GenSuchThat class
+R48925:48925 QC.TImp <> A:429 var
+R48927:48927 QC.TImp <> P:430 var
+R48936:48946 QC.TImp GenSTPlayground arbitraryST meth
+R48951:48955 QuickChick.Producer <> sized meth
+R48957:48971 QC.TImp GenSTPlayground arbitrarySizeST meth
+R48981:48995 QC.TImp GenSTPlayground <> mod
+ax 49229:49252 <> conditional_prop_example
+R49272:49274 Coq.Init.Datatypes <> nat ind
+binder 49266:49266 <> x:432
+binder 49268:49268 <> y:433
+R49283:49286 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R49279:49281 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49278:49278 QC.TImp <> x:432 var
+R49282:49282 QC.TImp <> y:433 var
+R49288:49290 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R49287:49287 QC.TImp <> x:432 var
+R49291:49291 QC.TImp <> y:433 var

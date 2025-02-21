@@ -1,0 +1,1124 @@
+DIGEST 3e540b875c4d37eeace091336ffcbe05
+FQC.QC
+R45:49 Coq.Arith.Arith <> <> lib
+R51:54 Coq.Bool.Bool <> <> lib
+R56:59 Coq.Lists.List <> <> lib
+R61:66 Coq.ZArith.ZArith <> <> lib
+R76:88 Coq.Lists.List ListNotations <> mod
+R122:131 QuickChick.QuickChick <> <> lib
+R141:150 QuickChick.Checker QcNotation <> mod
+R265:288 ExtLib.Structures.Monads <> <> lib
+R298:310 ExtLib.Structures.Monad MonadNotation <> mod
+R353:358 Coq.Strings.String <> <> lib
+R1149:1157 QuickChick.Generators <> returnGen def
+R1705:1711 QuickChick.Generators <> bindGen def
+sec 2009:2017 <> GMonadDef
+inst 2030:2035 <> GMonad
+R2041:2045 ExtLib.Structures.Monad <> Monad class
+R2047:2047 QuickChick.Generators <> G def
+R2088:2091 ExtLib.Structures.Monad <> bind meth
+R2065:2067 ExtLib.Structures.Monad <> ret meth
+R2073:2081 QuickChick.Generators <> returnGen def
+R2097:2103 QuickChick.Generators <> bindGen def
+R2115:2123 QC.QC GMonadDef <> sec
+R2358:2363 QuickChick.Producer <> choose meth
+R3744:3749 QuickChick.Producer <> listOf def
+R4529:4536 QuickChick.Producer <> vectorOf def
+mod 5391:5397 <> DefineG
+ind 5411:5411 DefineG G
+constr 5434:5436 DefineG MkG
+binder 5414:5414 <> A:1
+R5440:5440 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5463:5467 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5444:5447 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5441:5443 Coq.Init.Datatypes <> nat ind
+R5458:5461 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5448:5457 QuickChick.RandomQC <> RandomSeed prfax
+R5462:5462 QC.QC <> A:1 var
+R5468:5468 QC.QC <> G:2 ind
+R5470:5470 QC.QC <> A:1 var
+scheme 5411:5411 DefineG G_rect
+scheme 5411:5411 DefineG G_ind
+scheme 5411:5411 DefineG G_rec
+scheme 5411:5411 DefineG G_sind
+R5483:5485 QC.QC DefineG MkG constr
+R5483:5485 QC.QC DefineG MkG constr
+R5497:5503 QC.QC DefineG <> mod
+ind 6170:6174 <> color
+constr 6179:6181 <> Red
+constr 6185:6189 <> Green
+constr 6193:6196 <> Blue
+constr 6200:6205 <> Yellow
+scheme 6170:6174 <> color_rect
+scheme 6170:6174 <> color_ind
+scheme 6170:6174 <> color_rec
+scheme 6170:6174 <> color_sind
+inst 6355:6364 <> show_color
+R6368:6371 QuickChick.Show <> Show class
+R6373:6377 QC.QC <> color ind
+R6387:6390 QuickChick.Show <> show meth
+R6387:6390 QuickChick.Show <> show meth
+R6387:6390 QuickChick.Show <> show meth
+binder 6392:6392 <> c:6
+R6410:6410 QC.QC <> c:6 var
+R6428:6430 QC.QC <> Red constr
+R6455:6459 QC.QC <> Green constr
+R6484:6487 QC.QC <> Blue constr
+R6512:6517 QC.QC <> Yellow constr
+R6710:6715 QuickChick.Producer <> elems_ def
+def 6779:6787 <> genColor'
+R6791:6791 QuickChick.Generators <> G def
+R6793:6797 QC.QC <> color ind
+R6804:6809 QuickChick.Producer <> elems_ def
+R6815:6816 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R6820:6822 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R6828:6830 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R6835:6837 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R6844:6845 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R6817:6819 QC.QC <> Red constr
+R6823:6827 QC.QC <> Green constr
+R6831:6834 QC.QC <> Blue constr
+R6838:6843 QC.QC <> Yellow constr
+R6811:6813 QC.QC <> Red constr
+def 7883:7890 <> genColor
+R7894:7894 QuickChick.Generators <> G def
+R7896:7900 QC.QC <> color ind
+R7907:7914 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R7918:7920 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R7926:7928 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R7933:7935 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R7942:7943 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R7915:7917 QC.QC <> Red constr
+R7915:7917 QC.QC <> Red constr
+R7921:7925 QC.QC <> Green constr
+R7929:7932 QC.QC <> Blue constr
+R7936:7941 QC.QC <> Yellow constr
+ind 8338:8341 <> Tree
+constr 8350:8353 <> Leaf
+constr 8366:8369 <> Node
+binder 8343:8343 <> A:8
+R8357:8360 QC.QC <> Tree:9 ind
+R8362:8362 QC.QC <> A:8 var
+R8374:8377 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8373:8373 QC.QC <> A:8 var
+R8384:8387 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8378:8381 QC.QC <> Tree:9 ind
+R8383:8383 QC.QC <> A:8 var
+R8394:8397 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8388:8391 QC.QC <> Tree:9 ind
+R8393:8393 QC.QC <> A:8 var
+R8398:8401 QC.QC <> Tree:9 ind
+R8403:8403 QC.QC <> A:8 var
+scheme 8338:8341 <> Tree_rect
+scheme 8338:8341 <> Tree_ind
+scheme 8338:8341 <> Tree_rec
+scheme 8338:8341 <> Tree_sind
+R8417:8420 QC.QC <> Leaf constr
+R8417:8420 QC.QC <> Leaf constr
+R8437:8440 QC.QC <> Node constr
+R8437:8440 QC.QC <> Node constr
+inst 8806:8813 <> showTree
+binder 8816:8816 <> A:11
+R8825:8828 QuickChick.Show <> Show class
+R8830:8830 QC.QC <> A:11 var
+binder 8821:8821 <> H:12
+R8835:8838 QuickChick.Show <> Show class
+R8841:8844 QC.QC <> Tree ind
+R8846:8846 QC.QC <> A:11 var
+R8857:8860 QuickChick.Show <> show meth
+R8857:8860 QuickChick.Show <> show meth
+R8857:8860 QuickChick.Show <> show meth
+binder 8877:8877 <> t:13
+R8895:8895 QC.QC <> t:13 var
+R8913:8916 QC.QC <> Leaf constr
+R8939:8942 QC.QC <> Node constr
+R8974:8977 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R8984:8987 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R8978:8981 QuickChick.Show <> show meth
+R8993:9018 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9024:9027 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9019:9021 QC.QC <> aux:14 var
+R9033:9058 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9064:9067 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9059:9061 QC.QC <> aux:14 var
+binder 8873:8875 <> aux:16
+R9091:9093 QC.QC <> aux:16 var
+R9185:9190 QuickChick.Producer <> oneOf_ def
+def 11059:11070 <> genTreeSized
+binder 11073:11073 <> A:17
+R11082:11084 Coq.Init.Datatypes <> nat ind
+binder 11077:11078 <> sz:18
+R11092:11092 QuickChick.Generators <> G def
+R11094:11094 QC.QC <> A:17 var
+binder 11088:11088 <> g:19
+R11099:11099 QuickChick.Generators <> G def
+R11102:11105 QC.QC <> Tree ind
+R11107:11107 QC.QC <> A:17 var
+R11121:11122 QC.QC <> sz:18 var
+R11135:11135 Coq.Init.Datatypes <> O constr
+R11140:11142 ExtLib.Structures.Monad <> ret meth
+R11144:11147 QC.QC <> Leaf constr
+R11155:11155 Coq.Init.Datatypes <> S constr
+R11172:11189 QuickChick.Generators QcDefaultNotation ::qc_scope:'oneOf'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R11198:11210 QuickChick.Generators QcDefaultNotation ::qc_scope:'oneOf'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R11266:11275 QuickChick.Generators QcDefaultNotation ::qc_scope:'oneOf'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R11190:11192 ExtLib.Structures.Monad <> ret meth
+R11194:11197 QC.QC <> Leaf constr
+R11190:11192 ExtLib.Structures.Monad <> ret meth
+R11194:11197 QC.QC <> Leaf constr
+R11211:11216 ExtLib.Structures.Monad <> liftM3 def
+R11247:11258 QC.QC <> genTreeSized:20 def
+R11264:11264 QC.QC <> g:19 var
+R11226:11237 QC.QC <> genTreeSized:20 def
+R11243:11243 QC.QC <> g:19 var
+R11223:11223 QC.QC <> g:19 var
+R11218:11221 QC.QC <> Node constr
+R12399:12403 QuickChick.Generators <> freq_ def
+def 12842:12854 <> genTreeSized'
+binder 12857:12857 <> A:22
+R12866:12868 Coq.Init.Datatypes <> nat ind
+binder 12861:12862 <> sz:23
+R12876:12876 QuickChick.Generators <> G def
+R12878:12878 QC.QC <> A:22 var
+binder 12872:12872 <> g:24
+R12883:12883 QuickChick.Generators <> G def
+R12886:12889 QC.QC <> Tree ind
+R12891:12891 QC.QC <> A:22 var
+R12905:12906 QC.QC <> sz:23 var
+R12919:12919 Coq.Init.Datatypes <> O constr
+R12924:12926 ExtLib.Structures.Monad <> ret meth
+R12928:12931 QC.QC <> Leaf constr
+R12939:12939 Coq.Init.Datatypes <> S constr
+R12956:12963 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R12965:12967 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R12976:12994 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R13092:13106 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R12968:12970 ExtLib.Structures.Monad <> ret meth
+R12972:12975 QC.QC <> Leaf constr
+R12968:12970 ExtLib.Structures.Monad <> ret meth
+R12972:12975 QC.QC <> Leaf constr
+R12995:12995 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12998:12999 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R13091:13091 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12996:12997 QC.QC <> sz:23 var
+R13000:13005 ExtLib.Structures.Monad <> liftM3 def
+R13071:13083 QC.QC <> genTreeSized':25 def
+R13089:13089 QC.QC <> g:24 var
+R13015:13027 QC.QC <> genTreeSized':25 def
+R13033:13033 QC.QC <> g:24 var
+R13012:13012 QC.QC <> g:24 var
+R13007:13010 QC.QC <> Node constr
+def 15600:15605 <> mirror
+binder 15608:15608 <> A:27
+R15623:15626 QC.QC <> Tree ind
+R15628:15628 QC.QC <> A:27 var
+binder 15619:15619 <> t:28
+R15633:15636 QC.QC <> Tree ind
+R15638:15638 QC.QC <> A:27 var
+R15651:15651 QC.QC <> t:28 var
+R15664:15667 QC.QC <> Leaf constr
+R15672:15675 QC.QC <> Leaf constr
+R15683:15686 QC.QC <> Node constr
+R15697:15700 QC.QC <> Node constr
+R15716:15721 QC.QC <> mirror:29 def
+R15705:15710 QC.QC <> mirror:29 def
+inst 15945:15955 <> eq_dec_tree
+R15966:15969 QC.QC <> Tree ind
+R15971:15973 Coq.Init.Datatypes <> nat ind
+binder 15958:15959 <> t1:31
+binder 15961:15962 <> t2:32
+R15978:15980 QuickChick.Decidability <> Dec class
+R15985:15987 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15983:15984 QC.QC <> t1:31 var
+R15988:15989 QC.QC <> t2:32 var
+def 16125:16131 <> mirrorP
+R16138:16141 QC.QC <> Tree ind
+R16143:16145 Coq.Init.Datatypes <> nat ind
+binder 16134:16134 <> t:33
+R16174:16174 QuickChick.Decidability <> :::x_'?' not
+R16151:16151 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16169:16172 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16152:16157 QC.QC <> mirror def
+R16160:16165 QC.QC <> mirror def
+R16167:16167 QC.QC <> t:33 var
+R16173:16173 QC.QC <> t:33 var
+mod 16592:16609 <> CheckerPlayground1
+ind 16809:16814 CheckerPlayground1 Result
+constr 16819:16825 CheckerPlayground1 Success
+constr 16829:16835 CheckerPlayground1 Failure
+scheme 16809:16814 CheckerPlayground1 Result_rect
+scheme 16809:16814 CheckerPlayground1 Result_ind
+scheme 16809:16814 CheckerPlayground1 Result_rec
+scheme 16809:16814 CheckerPlayground1 Result_sind
+inst 16858:16867 CheckerPlayground1 showResult
+R16871:16874 QuickChick.Show <> Show class
+R16876:16881 QC.QC CheckerPlayground1 Result ind
+R16894:16897 QuickChick.Show <> show meth
+binder 16899:16899 <> r:36
+R16910:16910 QC.QC <> r:36 var
+R16917:16923 QC.QC CheckerPlayground1 Success constr
+R16940:16946 QC.QC CheckerPlayground1 Failure constr
+def 17046:17052 CheckerPlayground1 Checker
+R17057:17057 QuickChick.Generators <> G def
+R17059:17064 QC.QC CheckerPlayground1 Result ind
+rec 17869:17877 CheckerPlayground1 Checkable
+proj 17892:17898 CheckerPlayground1 checker
+binder 17879:17879 <> A:38
+R17903:17906 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17902:17902 QC.QC <> A:38 var
+R17907:17913 QC.QC CheckerPlayground1 Checker def
+inst 18002:18014 CheckerPlayground1 checkableBool
+R18018:18026 QC.QC CheckerPlayground1 Checkable class
+R18028:18031 Coq.Init.Datatypes <> bool ind
+R18044:18050 QC.QC CheckerPlayground1 checker meth
+binder 18052:18052 <> b:41
+R18060:18060 QC.QC <> b:41 var
+R18084:18086 ExtLib.Structures.Monad <> ret meth
+R18088:18094 QC.QC CheckerPlayground1 Failure constr
+R18067:18069 ExtLib.Structures.Monad <> ret meth
+R18071:18077 QC.QC CheckerPlayground1 Success constr
+R18607:18624 QC.QC CheckerPlayground1 <> mod
+mod 19347:19364 <> CheckerPlayground2
+R19374:19391 QC.QC CheckerPlayground1 <> mod
+inst 19414:19425 CheckerPlayground2 checkableDec
+binder 19429:19429 <> P:42
+R19441:19443 QuickChick.Decidability <> Dec class
+R19445:19445 QC.QC <> P:42 var
+binder 19441:19445 <> H:43
+R19450:19458 QC.QC CheckerPlayground1 Checkable class
+R19460:19460 QC.QC <> P:42 var
+R19473:19479 QC.QC CheckerPlayground1 checker meth
+binder 19481:19481 <> p:44
+R19490:19490 QuickChick.Decidability <> :::x_'?' not
+R19514:19516 ExtLib.Structures.Monad <> ret meth
+R19518:19524 QC.QC CheckerPlayground1 Failure constr
+R19497:19499 ExtLib.Structures.Monad <> ret meth
+R19501:19507 QC.QC CheckerPlayground1 Success constr
+ax 19777:19778 CheckerPlayground2 c1
+R19783:19785 Coq.Init.Logic <> ::type_scope:x_'='_x not
+ax 19801:19802 CheckerPlayground2 c2
+R19812:19814 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19808:19810 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R19824:19841 QC.QC CheckerPlayground2 <> mod
+mod 20929:20946 <> CheckerPlayground3
+R20956:20973 QC.QC CheckerPlayground2 <> mod
+def 21324:21329 CheckerPlayground3 forAll
+binder 21332:21332 <> A:49
+binder 21334:21334 <> B:50
+R21346:21354 QC.QC CheckerPlayground1 Checkable class
+R21356:21356 QC.QC <> B:50 var
+binder 21346:21356 <> H:51
+R21377:21377 QuickChick.Generators <> G def
+R21379:21379 QC.QC <> A:49 var
+binder 21373:21373 <> g:52
+R21388:21391 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21387:21387 QC.QC <> A:49 var
+R21392:21392 QC.QC <> B:50 var
+binder 21383:21383 <> f:53
+R21408:21414 QC.QC CheckerPlayground1 Checker def
+R21422:21425 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R21427:21432 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R21426:21426 QC.QC <> g:52 var
+binder 21421:21421 <> a:54
+R21433:21439 QC.QC CheckerPlayground1 checker meth
+R21442:21442 QC.QC <> f:53 var
+R21444:21444 QC.QC <> a:54 var
+R21453:21470 QC.QC CheckerPlayground3 <> mod
+def 21681:21685 <> isRed
+binder 21687:21687 <> c:55
+R21700:21700 QC.QC <> c:55 var
+R21711:21713 QC.QC <> Red constr
+R21718:21721 Coq.Init.Datatypes <> true constr
+R21732:21736 Coq.Init.Datatypes <> false constr
+def 22692:22704 <> faultyMirrorP
+R22711:22714 QC.QC <> Tree ind
+R22716:22718 Coq.Init.Datatypes <> nat ind
+binder 22707:22707 <> t:57
+R22738:22739 QuickChick.Decidability <> :::x_'?' not
+R22724:22724 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22733:22736 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22725:22730 QC.QC <> mirror def
+R22732:22732 QC.QC <> t:57 var
+R22737:22737 QC.QC <> t:57 var
+mod 23394:23411 <> CheckerPlayground4
+ind 23425:23430 CheckerPlayground4 Result
+constr 23439:23445 CheckerPlayground4 Success
+constr 23460:23466 CheckerPlayground4 Failure
+R23449:23454 QC.QC <> Result:58 ind
+binder 23478:23478 <> A:60
+R23483:23486 QuickChick.Show <> Show class
+R23488:23488 QC.QC <> A:60 var
+binder 23483:23488 <> H:61
+R23493:23496 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23492:23492 QC.QC <> A:60 var
+R23497:23502 QC.QC <> Result:58 ind
+scheme 23425:23430 CheckerPlayground4 Result_rect
+scheme 23425:23430 CheckerPlayground4 Result_ind
+scheme 23425:23430 CheckerPlayground4 Result_rec
+scheme 23425:23430 CheckerPlayground4 Result_sind
+inst 23525:23534 CheckerPlayground4 showResult
+R23538:23541 QuickChick.Show <> Show class
+R23543:23548 QC.QC CheckerPlayground4 Result ind
+R23561:23564 QuickChick.Show <> show meth
+binder 23566:23566 <> r:62
+R23577:23577 QC.QC <> r:62 var
+R23600:23606 QC.QC CheckerPlayground4 Success constr
+R23637:23643 QC.QC CheckerPlayground4 Failure constr
+R23661:23664 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R23665:23668 QuickChick.Show <> show meth
+def 23707:23713 CheckerPlayground4 Checker
+R23718:23718 QuickChick.Generators <> G def
+R23720:23725 QC.QC CheckerPlayground4 Result ind
+rec 23735:23743 CheckerPlayground4 Checkable
+proj 23758:23764 CheckerPlayground4 checker
+binder 23745:23745 <> A:64
+R23769:23772 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23768:23768 QC.QC <> A:64 var
+R23773:23779 QC.QC CheckerPlayground4 Checker def
+inst 23806:23813 CheckerPlayground4 showUnit
+R23817:23820 QuickChick.Show <> Show class
+R23822:23825 Coq.Init.Datatypes <> unit ind
+R23838:23841 QuickChick.Show <> show meth
+binder 23843:23843 <> u:67
+inst 24069:24081 CheckerPlayground4 checkableBool
+R24085:24093 QC.QC CheckerPlayground4 Checkable class
+R24095:24098 Coq.Init.Datatypes <> bool ind
+R24111:24117 QC.QC CheckerPlayground4 checker meth
+binder 24119:24119 <> b:68
+R24127:24127 QC.QC <> b:68 var
+R24151:24153 ExtLib.Structures.Monad <> ret meth
+R24156:24162 QC.QC CheckerPlayground4 Failure constr
+R24164:24165 Coq.Init.Datatypes <> tt constr
+R24134:24136 ExtLib.Structures.Monad <> ret meth
+R24138:24144 QC.QC CheckerPlayground4 Success constr
+inst 24193:24204 CheckerPlayground4 checkableDec
+binder 24208:24208 <> P:69
+R24220:24222 QuickChick.Decidability <> Dec class
+R24224:24224 QC.QC <> P:69 var
+binder 24220:24224 <> H:70
+R24229:24237 QC.QC CheckerPlayground4 Checkable class
+R24239:24239 QC.QC <> P:69 var
+R24252:24258 QC.QC CheckerPlayground4 checker meth
+binder 24260:24260 <> p:71
+R24269:24269 QuickChick.Decidability <> :::x_'?' not
+R24293:24295 ExtLib.Structures.Monad <> ret meth
+R24298:24304 QC.QC CheckerPlayground4 Failure constr
+R24306:24307 Coq.Init.Datatypes <> tt constr
+R24276:24278 ExtLib.Structures.Monad <> ret meth
+R24280:24286 QC.QC CheckerPlayground4 Success constr
+def 24515:24520 CheckerPlayground4 forAll
+binder 24523:24523 <> A:72
+binder 24525:24525 <> B:73
+R24537:24540 QuickChick.Show <> Show class
+R24542:24542 QC.QC <> A:72 var
+binder 24537:24542 <> H:74
+R24547:24555 QC.QC CheckerPlayground4 Checkable class
+R24557:24557 QC.QC <> B:73 var
+binder 24547:24557 <> H0:75
+R24583:24583 QuickChick.Generators <> G def
+R24585:24585 QC.QC <> A:72 var
+binder 24579:24579 <> g:76
+R24594:24597 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24593:24593 QC.QC <> A:72 var
+R24598:24598 QC.QC <> B:73 var
+binder 24589:24589 <> f:77
+R24619:24625 QC.QC CheckerPlayground4 Checker def
+R24633:24636 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R24638:24643 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R24637:24637 QC.QC <> g:76 var
+binder 24632:24632 <> a:78
+R24645:24648 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R24662:24667 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R24649:24655 QC.QC CheckerPlayground4 checker meth
+R24658:24658 QC.QC <> f:77 var
+R24660:24660 QC.QC <> a:78 var
+binder 24644:24644 <> r:79
+R24674:24674 QC.QC <> r:79 var
+R24685:24691 QC.QC CheckerPlayground4 Success constr
+R24696:24698 ExtLib.Structures.Monad <> ret meth
+R24700:24706 QC.QC CheckerPlayground4 Success constr
+R24712:24718 QC.QC CheckerPlayground4 Failure constr
+R24725:24727 ExtLib.Structures.Monad <> ret meth
+R24730:24736 QC.QC CheckerPlayground4 Failure constr
+R24738:24738 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24740:24740 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24742:24742 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24739:24739 QC.QC <> a:78 var
+R25024:25041 QC.QC CheckerPlayground4 <> mod
+inst 28115:28125 <> shrinkColor
+R28129:28134 QuickChick.Classes <> Shrink class
+R28136:28140 QC.QC <> color ind
+R28153:28158 QuickChick.Classes <> shrink meth
+binder 28160:28160 <> c:81
+R28177:28177 QC.QC <> c:81 var
+R28192:28194 QC.QC <> Red constr
+R28199:28201 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R28211:28215 QC.QC <> Green constr
+R28220:28221 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R28225:28226 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R28222:28224 QC.QC <> Red constr
+R28236:28239 QC.QC <> Blue constr
+R28244:28245 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28249:28250 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28256:28257 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28246:28248 QC.QC <> Red constr
+R28251:28255 QC.QC <> Green constr
+R28267:28272 QC.QC <> Yellow constr
+R28277:28278 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28282:28283 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28289:28290 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28295:28296 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28279:28281 QC.QC <> Red constr
+R28284:28288 QC.QC <> Green constr
+R28291:28294 QC.QC <> Blue constr
+def 30241:30253 <> shrinkTreeAux
+binder 30256:30256 <> A:83
+R30279:30282 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30278:30278 QC.QC <> A:83 var
+R30283:30286 Coq.Init.Datatypes <> list ind
+R30288:30288 QC.QC <> A:83 var
+binder 30274:30274 <> s:84
+R30296:30299 QC.QC <> Tree ind
+R30301:30301 QC.QC <> A:83 var
+binder 30292:30292 <> t:85
+R30318:30321 Coq.Init.Datatypes <> list ind
+R30324:30327 QC.QC <> Tree ind
+R30329:30329 QC.QC <> A:83 var
+R30343:30343 QC.QC <> t:85 var
+R30356:30359 QC.QC <> Leaf constr
+R30364:30365 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R30373:30376 QC.QC <> Node constr
+R30390:30393 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30387:30387 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30389:30389 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30397:30420 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30394:30394 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30396:30396 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30454:30477 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30421:30423 Coq.Lists.List <> map def
+R30450:30450 QC.QC <> s:84 var
+binder 30430:30431 <> x':88
+R30436:30439 QC.QC <> Node constr
+R30441:30442 QC.QC <> x':88 var
+R30525:30548 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30478:30480 Coq.Lists.List <> map def
+R30507:30519 QC.QC <> shrinkTreeAux:86 def
+R30521:30521 QC.QC <> s:84 var
+binder 30487:30488 <> l':89
+R30493:30496 QC.QC <> Node constr
+R30500:30501 QC.QC <> l':89 var
+R30549:30551 Coq.Lists.List <> map def
+R30578:30590 QC.QC <> shrinkTreeAux:86 def
+R30592:30592 QC.QC <> s:84 var
+binder 30558:30559 <> r':90
+R30564:30567 QC.QC <> Node constr
+R30573:30574 QC.QC <> r':90 var
+inst 30624:30633 <> shrinkTree
+binder 30636:30636 <> A:91
+R30641:30646 QuickChick.Classes <> Shrink class
+R30648:30648 QC.QC <> A:91 var
+binder 30641:30648 <> H:92
+R30653:30658 QuickChick.Classes <> Shrink class
+R30661:30664 QC.QC <> Tree ind
+R30666:30666 QC.QC <> A:91 var
+R30677:30682 QuickChick.Classes <> shrink meth
+R30677:30682 QuickChick.Classes <> shrink meth
+R30677:30682 QuickChick.Classes <> shrink meth
+binder 30684:30684 <> x:93
+R30689:30701 QC.QC <> shrinkTreeAux def
+R30710:30710 QC.QC <> x:93 var
+R30703:30708 QuickChick.Classes <> shrink meth
+ind 31666:31676 <> TernaryTree
+constr 31685:31689 <> TLeaf
+constr 31709:31713 <> TNode
+binder 31678:31678 <> A:94
+R31693:31703 QC.QC <> TernaryTree:95 ind
+R31705:31705 QC.QC <> A:94 var
+R31722:31725 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31721:31721 QC.QC <> A:94 var
+R31739:31742 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31726:31736 QC.QC <> TernaryTree:95 ind
+R31738:31738 QC.QC <> A:94 var
+R31756:31759 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31743:31753 QC.QC <> TernaryTree:95 ind
+R31755:31755 QC.QC <> A:94 var
+R31773:31776 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31760:31770 QC.QC <> TernaryTree:95 ind
+R31772:31772 QC.QC <> A:94 var
+R31777:31787 QC.QC <> TernaryTree:95 ind
+R31789:31789 QC.QC <> A:94 var
+scheme 31666:31676 <> TernaryTree_rect
+scheme 31666:31676 <> TernaryTree_ind
+scheme 31666:31676 <> TernaryTree_rec
+scheme 31666:31676 <> TernaryTree_sind
+R31803:31807 QC.QC <> TLeaf constr
+R31803:31807 QC.QC <> TLeaf constr
+R31824:31828 QC.QC <> TNode constr
+R31824:31828 QC.QC <> TNode constr
+def 31995:32005 <> tern_mirror
+binder 32008:32008 <> A:97
+R32023:32033 QC.QC <> TernaryTree ind
+R32035:32035 QC.QC <> A:97 var
+binder 32019:32019 <> t:98
+R32040:32050 QC.QC <> TernaryTree ind
+R32052:32052 QC.QC <> A:97 var
+R32065:32065 QC.QC <> t:98 var
+R32078:32082 QC.QC <> TLeaf constr
+R32087:32091 QC.QC <> TLeaf constr
+R32099:32103 QC.QC <> TNode constr
+R32116:32120 QC.QC <> TNode constr
+R32143:32153 QC.QC <> tern_mirror:99 def
+R32125:32135 QC.QC <> tern_mirror:99 def
+ind 32838:32846 <> direction
+constr 32851:32854 <> Left
+constr 32858:32863 <> Middle
+constr 32867:32871 <> Right
+scheme 32838:32846 <> direction_rect
+scheme 32838:32846 <> direction_ind
+scheme 32838:32846 <> direction_rec
+scheme 32838:32846 <> direction_sind
+def 33040:33052 <> traverse_node
+binder 33055:33055 <> A:103
+R33061:33069 QC.QC <> direction ind
+binder 33059:33059 <> t:104
+R33080:33090 QC.QC <> TernaryTree ind
+R33092:33092 QC.QC <> A:103 var
+binder 33073:33073 <> l:105
+binder 33075:33075 <> m:106
+binder 33077:33077 <> r:107
+R33106:33106 QC.QC <> t:104 var
+R33117:33120 QC.QC <> Left constr
+R33125:33125 QC.QC <> l:105 var
+R33131:33136 QC.QC <> Middle constr
+R33141:33141 QC.QC <> m:106 var
+R33147:33151 QC.QC <> Right constr
+R33156:33156 QC.QC <> r:107 var
+def 33238:33241 <> path
+R33246:33249 Coq.Init.Datatypes <> list ind
+R33251:33259 QC.QC <> direction ind
+def 33394:33406 <> traverse_path
+binder 33409:33409 <> A:109
+R33415:33418 QC.QC <> path def
+binder 33413:33413 <> p:110
+R33425:33435 QC.QC <> TernaryTree ind
+R33437:33437 QC.QC <> A:109 var
+binder 33422:33422 <> t:111
+R33451:33451 QC.QC <> t:111 var
+R33462:33466 QC.QC <> TLeaf constr
+R33475:33479 QC.QC <> TLeaf constr
+R33485:33489 QC.QC <> TNode constr
+R33512:33512 QC.QC <> p:110 var
+R33526:33529 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R33536:33548 QC.QC <> traverse_path:112 def
+R33554:33566 QC.QC <> traverse_node def
+R33583:33584 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33589:33589 QC.QC <> t:111 var
+def 33701:33711 <> path_mirror
+R33716:33718 Coq.Lists.List <> map def
+binder 33725:33725 <> t:115
+R33736:33736 QC.QC <> t:115 var
+R33782:33785 QC.QC <> Left constr
+R33790:33794 QC.QC <> Right constr
+R33835:33839 QC.QC <> Right constr
+R33844:33847 QC.QC <> Left constr
+R33893:33893 QC.QC <> t:115 var
+inst 34106:34121 <> eq_dec_tern_tree
+R34132:34142 QC.QC <> TernaryTree ind
+R34144:34146 Coq.Init.Datatypes <> nat ind
+binder 34124:34125 <> t1:117
+binder 34127:34128 <> t2:118
+R34151:34153 QuickChick.Decidability <> Dec class
+R34158:34160 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34156:34157 QC.QC <> t1:117 var
+R34161:34162 QC.QC <> t2:118 var
+def 34376:34396 <> tern_mirror_path_flip
+R34401:34411 QC.QC <> TernaryTree ind
+R34413:34415 Coq.Init.Datatypes <> nat ind
+binder 34399:34399 <> t:119
+R34421:34424 QC.QC <> path def
+binder 34419:34419 <> p:120
+R34432:34434 QuickChick.Decidability <> :::x_'?' not
+R34517:34519 QuickChick.Decidability <> :::x_'?' not
+R34452:34457 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34435:34447 QC.QC <> traverse_path def
+R34451:34451 QC.QC <> t:119 var
+R34449:34449 QC.QC <> p:120 var
+R34458:34468 QC.QC <> tern_mirror def
+R34471:34483 QC.QC <> traverse_path def
+R34502:34512 QC.QC <> tern_mirror def
+R34514:34514 QC.QC <> t:119 var
+R34486:34496 QC.QC <> path_mirror def
+R34498:34498 QC.QC <> p:120 var
+inst 34828:34840 <> showDirection
+R34844:34847 QuickChick.Show <> Show class
+R34849:34857 QC.QC <> direction ind
+R34867:34870 QuickChick.Show <> show meth
+R34867:34870 QuickChick.Show <> show meth
+R34867:34870 QuickChick.Show <> show meth
+binder 34872:34872 <> x:121
+R34890:34890 QC.QC <> x:121 var
+R34906:34909 QC.QC <> Left constr
+R34930:34935 QC.QC <> Middle constr
+R34958:34962 QC.QC <> Right constr
+def 35002:35013 <> genDirection
+R35017:35017 QuickChick.Generators <> G def
+R35019:35027 QC.QC <> direction ind
+R35034:35040 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R35045:35046 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R35053:35054 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R35060:35060 QuickChick.Generators QcDefaultNotation ::qc_scope:'elems'_'['_x_';'_x_';'_'..'_';'_x_']' not
+R35041:35044 QC.QC <> Left constr
+R35041:35044 QC.QC <> Left constr
+R35047:35052 QC.QC <> Middle constr
+R35055:35059 QC.QC <> Right constr
+inst 35083:35097 <> shrinkDirection
+R35101:35106 QuickChick.Classes <> Shrink class
+R35108:35116 QC.QC <> direction ind
+R35126:35131 QuickChick.Classes <> shrink meth
+R35126:35131 QuickChick.Classes <> shrink meth
+R35126:35131 QuickChick.Classes <> shrink meth
+binder 35133:35133 <> d:123
+R35151:35151 QC.QC <> d:123 var
+R35167:35170 QC.QC <> Left constr
+R35175:35176 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R35187:35191 QC.QC <> Right constr
+R35195:35200 QC.QC <> Middle constr
+R35205:35205 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35210:35210 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35206:35209 QC.QC <> Left constr
+R35205:35205 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35210:35210 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R35206:35209 QC.QC <> Left constr
+inst 35509:35516 <> showPath
+R35520:35523 QuickChick.Show <> Show class
+R35525:35528 QC.QC <> path def
+R35533:35540 QuickChick.Show <> showList inst
+inst 35563:35569 <> genPath
+R35573:35575 QuickChick.Classes <> Gen class
+R35577:35580 QC.QC <> path def
+R35588:35596 QuickChick.Classes <> arbitrary meth
+R35601:35606 QuickChick.Producer <> listOf def
+R35608:35619 QC.QC <> genDirection def
+inst 35644:35653 <> shrinkPath
+R35657:35662 QuickChick.Classes <> Shrink class
+R35664:35667 QC.QC <> path def
+R35672:35681 QuickChick.Instances <> shrinkList inst
+mod 36384:36392 <> DefineGen
+rec 36402:36404 DefineGen Gen
+proj 36428:36436 DefineGen arbitrary
+binder 36407:36407 <> A:125
+R36440:36440 QuickChick.Generators <> G def
+R36442:36442 QC.QC <> A:125 var
+R36454:36462 QC.QC DefineGen <> mod
+inst 36692:36700 <> gen_color
+R36704:36706 QuickChick.Classes <> Gen class
+R36708:36712 QC.QC <> color ind
+R36725:36733 QuickChick.Classes <> arbitrary meth
+R36738:36745 QC.QC <> genColor def
+mod 36891:36905 <> DefineArbitrary
+R36915:36923 QC.QC DefineGen <> mod
+rec 36933:36941 DefineArbitrary Arbitrary
+binder 36944:36944 <> A:128
+R36956:36958 QC.QC DefineGen Gen class
+R36960:36960 QC.QC <> A:128 var
+binder 36956:36960 <> H:129
+R36965:36970 QuickChick.Classes <> Shrink class
+R36972:36972 QC.QC <> A:128 var
+binder 36965:36972 <> H0:130
+R37034:37048 QC.QC DefineArbitrary <> mod
+ax 37331:37348 <> every_color_is_red
+binder 37359:37359 <> c:132
+R37363:37365 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37362:37362 QC.QC <> c:132 var
+R37366:37368 QC.QC <> Red constr
+inst 37751:37762 <> eq_dec_color
+R37771:37775 QC.QC <> color ind
+binder 37765:37765 <> x:135
+binder 37767:37767 <> y:136
+R37780:37782 QuickChick.Decidability <> Dec class
+R37786:37788 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37785:37785 QC.QC <> x:135 var
+R37789:37789 QC.QC <> y:136 var
+mod 38555:38565 <> DefineSized
+R38575:38581 QC.QC DefineG <> mod
+def 38596:38600 DefineSized sized
+binder 38603:38603 <> A:137
+R38621:38624 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38618:38620 Coq.Init.Datatypes <> nat ind
+R38625:38625 QC.QC DefineG G ind
+R38627:38627 QC.QC <> A:137 var
+binder 38614:38614 <> f:138
+R38632:38632 QC.QC DefineG G ind
+R38634:38634 QC.QC <> A:137 var
+R38641:38643 QC.QC DefineG MkG constr
+binder 38656:38656 <> n:139
+binder 38658:38658 <> r:140
+R38678:38678 QC.QC <> f:138 var
+R38680:38680 QC.QC <> n:139 var
+R38698:38700 QC.QC DefineG MkG constr
+R38709:38709 QC.QC <> n:139 var
+R38711:38711 QC.QC <> r:140 var
+R38733:38743 QC.QC DefineSized <> mod
+mod 38906:38919 <> DefineGenSized
+rec 38929:38936 DefineGenSized GenSized
+proj 38960:38973 DefineGenSized arbitrarySized
+binder 38939:38939 <> A:141
+R38980:38983 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38977:38979 Coq.Init.Datatypes <> nat ind
+R38984:38984 QuickChick.Generators <> G def
+R38986:38986 QC.QC <> A:141 var
+inst 39127:39139 DefineGenSized GenOfGenSized
+binder 39142:39142 <> A:144
+R39147:39154 QC.QC DefineGenSized GenSized class
+R39156:39156 QC.QC <> A:144 var
+binder 39147:39156 <> H:145
+R39161:39163 QuickChick.Classes <> Gen class
+R39165:39165 QC.QC <> A:144 var
+R39178:39186 QuickChick.Classes <> arbitrary meth
+R39191:39195 QuickChick.Producer <> sized meth
+R39197:39210 QC.QC DefineGenSized arbitrarySized meth
+R39222:39235 QC.QC DefineGenSized <> mod
+inst 39370:39376 <> genTree
+binder 39379:39379 <> A:146
+R39384:39386 QuickChick.Classes <> Gen class
+R39388:39388 QC.QC <> A:146 var
+binder 39384:39388 <> H:147
+R39393:39400 QuickChick.Classes <> GenSized class
+R39403:39406 QC.QC <> Tree ind
+R39408:39408 QC.QC <> A:146 var
+R39419:39432 QuickChick.Classes <> arbitrarySized meth
+R39419:39432 QuickChick.Classes <> arbitrarySized meth
+R39419:39432 QuickChick.Classes <> arbitrarySized meth
+binder 39434:39434 <> n:148
+R39439:39451 QC.QC <> genTreeSized' def
+R39455:39463 QuickChick.Classes <> arbitrary meth
+R39453:39453 QC.QC <> n:148 var
+R41085:41091 QuickChick.Checker <> collect def
+def 41647:41650 <> size
+binder 41653:41653 <> A:178
+R41661:41664 QC.QC <> Tree ind
+R41666:41666 QC.QC <> A:178 var
+binder 41657:41657 <> t:179
+R41671:41673 Coq.Init.Datatypes <> nat ind
+R41686:41686 QC.QC <> t:179 var
+R41699:41702 QC.QC <> Leaf constr
+R41707:41707 Coq.Init.Datatypes <> O constr
+R41715:41718 QC.QC <> Node constr
+R41739:41741 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R41730:41732 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R41733:41736 QC.QC <> size:180 def
+R41742:41745 QC.QC <> size:180 def
+def 41874:41881 <> treeProp
+R41891:41894 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41888:41890 Coq.Init.Datatypes <> nat ind
+R41900:41903 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41895:41895 QuickChick.Generators <> G def
+R41897:41899 Coq.Init.Datatypes <> nat ind
+R41904:41904 QuickChick.Generators <> G def
+R41907:41910 QC.QC <> Tree ind
+R41912:41914 Coq.Init.Datatypes <> nat ind
+binder 41884:41884 <> g:182
+binder 41918:41918 <> n:183
+R41925:41930 QuickChick.Checker <> forAll def
+binder 41958:41958 <> t:184
+R41963:41969 QuickChick.Checker <> collect def
+R41980:41983 Coq.Init.Datatypes <> true constr
+R41972:41975 QC.QC <> size def
+R41977:41977 QC.QC <> t:184 var
+R41933:41933 QC.QC <> g:182 var
+R41938:41943 QuickChick.Producer <> choose meth
+R41945:41945 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41947:41947 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41949:41949 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41948:41948 QC.QC <> n:183 var
+R41935:41935 QC.QC <> n:183 var
+def 44187:44192 <> sorted
+R44199:44202 Coq.Init.Datatypes <> list ind
+R44204:44206 Coq.Init.Datatypes <> nat ind
+binder 44195:44195 <> l:185
+R44220:44220 QC.QC <> l:185 var
+R44231:44232 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R44237:44240 Coq.Init.Datatypes <> true constr
+R44247:44248 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R44284:44285 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R44290:44293 Coq.Init.Datatypes <> true constr
+R44311:44314 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R44321:44321 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R44329:44334 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R44344:44344 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R44323:44327 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R44335:44340 QC.QC <> sorted:186 def
+def 44380:44385 <> insert
+R44392:44394 Coq.Init.Datatypes <> nat ind
+binder 44388:44388 <> x:189
+R44402:44405 Coq.Init.Datatypes <> list ind
+R44407:44409 Coq.Init.Datatypes <> nat ind
+binder 44398:44398 <> l:190
+R44423:44423 QC.QC <> l:190 var
+R44434:44435 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R44440:44440 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R44442:44442 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R44441:44441 QC.QC <> x:189 var
+R44449:44450 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R44461:44465 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R44460:44460 QC.QC <> x:189 var
+R44499:44502 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R44503:44508 QC.QC <> insert:191 def
+R44510:44510 QC.QC <> x:189 var
+R44474:44477 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R44473:44473 QC.QC <> x:189 var
+R44478:44478 QC.QC <> l:190 var
+R44633:44643 QuickChick.Checker <> implication def
+def 44999:45009 <> insert_spec
+R45016:45018 Coq.Init.Datatypes <> nat ind
+binder 45012:45012 <> x:193
+R45026:45029 Coq.Init.Datatypes <> list ind
+R45031:45033 Coq.Init.Datatypes <> nat ind
+binder 45022:45022 <> l:194
+R45049:45053 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R45041:45046 QC.QC <> sorted def
+R45048:45048 QC.QC <> l:194 var
+R45054:45059 QC.QC <> sorted def
+R45062:45067 QC.QC <> insert def
+R45069:45069 QC.QC <> x:193 var
+R45071:45071 QC.QC <> l:194 var
+def 45087:45102 <> test_insert_spec
+R45109:45114 QuickChick.Checker <> forAll def
+binder 45137:45137 <> x:195
+R45144:45149 QuickChick.Checker <> forAll def
+binder 45181:45181 <> l:196
+R45188:45198 QC.QC <> insert_spec def
+R45200:45200 QC.QC <> x:195 var
+R45202:45202 QC.QC <> l:196 var
+R45152:45157 QuickChick.Producer <> listOf def
+R45160:45165 QuickChick.Producer <> choose meth
+R45167:45167 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R45169:45169 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R45172:45172 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R45117:45122 QuickChick.Producer <> choose meth
+R45124:45124 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R45126:45126 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R45129:45129 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+def 45959:45970 <> insert_spec'
+R45977:45979 Coq.Init.Datatypes <> nat ind
+binder 45973:45973 <> x:197
+R45987:45990 Coq.Init.Datatypes <> list ind
+R45992:45994 Coq.Init.Datatypes <> nat ind
+binder 45983:45983 <> l:198
+R46002:46008 QuickChick.Checker <> collect def
+R46027:46037 QC.QC <> insert_spec def
+R46039:46039 QC.QC <> x:197 var
+R46041:46041 QC.QC <> l:198 var
+R46011:46021 Coq.Lists.List <> length abbrev
+R46023:46023 QC.QC <> l:198 var
+def 46057:46073 <> test_insert_spec'
+R46080:46085 QuickChick.Checker <> forAll def
+binder 46108:46108 <> x:199
+R46115:46120 QuickChick.Checker <> forAll def
+binder 46152:46152 <> l:200
+R46159:46170 QC.QC <> insert_spec' def
+R46172:46172 QC.QC <> x:199 var
+R46174:46174 QC.QC <> l:200 var
+R46123:46128 QuickChick.Producer <> listOf def
+R46131:46136 QuickChick.Producer <> choose meth
+R46138:46138 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R46140:46140 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R46143:46143 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R46088:46093 QuickChick.Producer <> choose meth
+R46095:46095 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R46097:46097 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R46100:46100 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+def 47095:47107 <> genSortedList
+R47121:47123 Coq.Init.Datatypes <> nat ind
+binder 47110:47112 <> low:201
+binder 47114:47117 <> high:202
+R47134:47136 Coq.Init.Datatypes <> nat ind
+binder 47127:47130 <> size:203
+R47154:47154 QuickChick.Generators <> G def
+R47157:47160 Coq.Init.Datatypes <> list ind
+R47162:47164 Coq.Init.Datatypes <> nat ind
+R47178:47181 QC.QC <> size:203 var
+R47192:47192 Coq.Init.Datatypes <> O constr
+R47197:47199 ExtLib.Structures.Monad <> ret meth
+R47201:47202 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R47208:47208 Coq.Init.Datatypes <> S constr
+R47230:47233 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R47226:47229 QC.QC <> high:202 var
+R47234:47236 QC.QC <> low:201 var
+R47271:47278 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R47280:47281 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R47288:47304 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R47427:47428 QuickChick.Generators QcDefaultNotation ::qc_scope:'freq'_'['_'('_x_','_x_')'_';'_x_';'_'..'_';'_x_']' not
+R47282:47284 ExtLib.Structures.Monad <> ret meth
+R47286:47287 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R47282:47284 ExtLib.Structures.Monad <> ret meth
+R47286:47287 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R47305:47305 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R47310:47311 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R47426:47426 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R47306:47309 QC.QC <> size:203 var
+R47313:47316 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R47335:47357 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R47317:47322 QuickChick.Producer <> choose meth
+R47324:47324 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R47328:47329 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R47334:47334 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R47325:47327 QC.QC <> low:201 var
+R47330:47333 QC.QC <> high:202 var
+binder 47312:47312 <> x:206
+R47360:47363 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R47390:47412 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R47364:47376 QC.QC <> genSortedList:204 def
+R47380:47383 QC.QC <> high:202 var
+R47378:47378 QC.QC <> x:206 var
+binder 47358:47359 <> xs:207
+R47413:47415 ExtLib.Structures.Monad <> ret meth
+R47419:47422 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R47418:47418 QC.QC <> x:206 var
+R47423:47424 QC.QC <> xs:207 var
+R47249:47251 ExtLib.Structures.Monad <> ret meth
+R47253:47254 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 48065:48082 <> insert_spec_sorted
+R48089:48091 Coq.Init.Datatypes <> nat ind
+binder 48085:48085 <> x:208
+R48099:48110 QuickChick.Checker <> forAllShrink def
+binder 48160:48160 <> l:209
+R48165:48176 QC.QC <> insert_spec' def
+R48178:48178 QC.QC <> x:208 var
+R48180:48180 QC.QC <> l:209 var
+R48144:48149 QuickChick.Classes <> shrink meth
+R48117:48129 QC.QC <> genSortedList def
+R48291:48308 QC.QC <> insert_spec_sorted def
+def 49354:49358 <> isBST
+R49371:49373 Coq.Init.Datatypes <> nat ind
+binder 49361:49363 <> low:210
+binder 49365:49368 <> high:211
+R49381:49384 QC.QC <> Tree ind
+R49386:49388 Coq.Init.Datatypes <> nat ind
+binder 49377:49377 <> t:212
+R49402:49402 QC.QC <> t:212 var
+R49413:49416 QC.QC <> Leaf constr
+R49421:49424 Coq.Init.Datatypes <> true constr
+R49430:49433 QC.QC <> Node constr
+R49506:49510 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49525:49525 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49469:49491 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49505:49505 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49444:49444 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49453:49458 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49468:49468 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R49448:49451 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R49445:49447 QC.QC <> low:210 var
+R49460:49463 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R49464:49467 QC.QC <> high:211 var
+R49492:49496 QC.QC <> isBST:213 def
+R49498:49500 QC.QC <> low:210 var
+R49511:49515 QC.QC <> isBST:213 def
+R49519:49522 QC.QC <> high:211 var
+def 49616:49624 <> insertBST
+R49631:49633 Coq.Init.Datatypes <> nat ind
+binder 49627:49627 <> x:215
+R49641:49644 QC.QC <> Tree ind
+R49646:49648 Coq.Init.Datatypes <> nat ind
+binder 49637:49637 <> t:216
+R49662:49662 QC.QC <> t:216 var
+R49673:49676 QC.QC <> Leaf constr
+R49681:49684 QC.QC <> Node constr
+R49693:49696 QC.QC <> Leaf constr
+R49688:49691 QC.QC <> Leaf constr
+R49686:49686 QC.QC <> x:215 var
+R49702:49705 QC.QC <> Node constr
+R49721:49724 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R49720:49720 QC.QC <> x:215 var
+R49783:49786 QC.QC <> Node constr
+R49794:49802 QC.QC <> insertBST:217 def
+R49804:49804 QC.QC <> x:215 var
+R49733:49736 QC.QC <> Node constr
+R49742:49750 QC.QC <> insertBST:217 def
+R49752:49752 QC.QC <> x:215 var
+def 50005:50018 <> insertBST_spec
+R50032:50034 Coq.Init.Datatypes <> nat ind
+binder 50021:50023 <> low:219
+binder 50025:50028 <> high:220
+R50042:50044 Coq.Init.Datatypes <> nat ind
+binder 50038:50038 <> x:221
+R50052:50055 QC.QC <> Tree ind
+R50057:50059 Coq.Init.Datatypes <> nat ind
+binder 50048:50048 <> t:222
+R50067:50067 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50076:50083 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50071:50074 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R50068:50070 QC.QC <> low:219 var
+R50075:50075 QC.QC <> x:221 var
+R50084:50084 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50094:50101 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50086:50089 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R50085:50085 QC.QC <> x:221 var
+R50090:50093 QC.QC <> high:220 var
+R50102:50102 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50119:50126 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50103:50107 QC.QC <> isBST def
+R50109:50111 QC.QC <> low:219 var
+R50113:50116 QC.QC <> high:220 var
+R50118:50118 QC.QC <> t:222 var
+R50127:50131 QC.QC <> isBST def
+R50133:50135 QC.QC <> low:219 var
+R50137:50140 QC.QC <> high:220 var
+R50143:50151 QC.QC <> insertBST def
+R50153:50153 QC.QC <> x:221 var
+R50155:50155 QC.QC <> t:222 var
+def 50646:50655 <> insertBST'
+R50662:50664 Coq.Init.Datatypes <> nat ind
+binder 50658:50658 <> x:223
+R50672:50675 QC.QC <> Tree ind
+R50677:50679 Coq.Init.Datatypes <> nat ind
+binder 50668:50668 <> t:224
+R50693:50693 QC.QC <> t:224 var
+R50704:50707 QC.QC <> Leaf constr
+R50712:50715 QC.QC <> Node constr
+R50724:50727 QC.QC <> Leaf constr
+R50719:50722 QC.QC <> Leaf constr
+R50717:50717 QC.QC <> x:223 var
+R50733:50736 QC.QC <> Node constr
+R50752:50755 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R50751:50751 QC.QC <> x:223 var
+R50820:50823 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R50824:50824 QC.QC <> x:223 var
+R50882:50882 QC.QC <> t:224 var
+R50831:50834 QC.QC <> Node constr
+R50842:50851 QC.QC <> insertBST':225 def
+R50853:50853 QC.QC <> x:223 var
+R50764:50767 QC.QC <> Node constr
+R50773:50782 QC.QC <> insertBST':225 def
+R50784:50784 QC.QC <> x:223 var
+def 50903:50917 <> insertBST_spec'
+R50931:50933 Coq.Init.Datatypes <> nat ind
+binder 50920:50922 <> low:227
+binder 50924:50927 <> high:228
+R50941:50943 Coq.Init.Datatypes <> nat ind
+binder 50937:50937 <> x:229
+R50951:50954 QC.QC <> Tree ind
+R50956:50958 Coq.Init.Datatypes <> nat ind
+binder 50947:50947 <> t:230
+R50966:50966 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50975:50980 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50970:50973 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R50967:50969 QC.QC <> low:227 var
+R50974:50974 QC.QC <> x:229 var
+R50981:50981 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50991:50996 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50983:50986 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R50982:50982 QC.QC <> x:229 var
+R50987:50990 QC.QC <> high:228 var
+R50997:50997 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R51014:51021 QuickChick.Checker QcNotation ::Checker_scope:x_'==>'_x not
+R50998:51002 QC.QC <> isBST def
+R51004:51006 QC.QC <> low:227 var
+R51008:51011 QC.QC <> high:228 var
+R51013:51013 QC.QC <> t:230 var
+R51022:51026 QC.QC <> isBST def
+R51028:51030 QC.QC <> low:227 var
+R51032:51035 QC.QC <> high:228 var
+R51038:51047 QC.QC <> insertBST' def
+R51049:51049 QC.QC <> x:229 var
+R51051:51051 QC.QC <> t:230 var

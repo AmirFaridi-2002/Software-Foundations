@@ -1,0 +1,1012 @@
+DIGEST f6f8250cf587d43264d0c0a63cbb1b7b
+FQC.Typeclasses
+R80:83 Coq.Bool.Bool <> <> lib
+R110:123 Coq.Strings.String <> <> lib
+R150:154 Coq.Arith.Arith <> <> lib
+R181:183 Coq.micromega.Lia <> <> lib
+R201:204 Coq.Lists.List <> <> lib
+R214:226 Coq.Lists.List ListNotations <> mod
+rec 3657:3660 <> Show
+proj 3682:3685 <> show
+binder 3662:3662 <> A:1
+R3690:3693 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3689:3689 QC.Typeclasses <> A:1 var
+R3694:3699 Coq.Strings.String <> string ind
+inst 4049:4056 <> showBool
+R4060:4063 QC.Typeclasses <> Show class
+R4065:4068 Coq.Init.Datatypes <> bool ind
+R4081:4084 QC.Typeclasses <> show meth
+R4095:4098 Coq.Init.Datatypes <> bool ind
+binder 4093:4093 <> b:4
+R4106:4106 QC.Typeclasses <> b:4 var
+R4356:4359 QC.Typeclasses <> show meth
+R4361:4364 Coq.Init.Datatypes <> true constr
+ind 4502:4508 <> primary
+constr 4513:4515 <> Red
+constr 4519:4523 <> Green
+constr 4527:4530 <> Blue
+scheme 4502:4508 <> primary_rect
+scheme 4502:4508 <> primary_ind
+scheme 4502:4508 <> primary_rec
+scheme 4502:4508 <> primary_sind
+inst 4553:4563 <> showPrimary
+R4567:4570 QC.Typeclasses <> Show class
+R4572:4578 QC.Typeclasses <> primary ind
+R4591:4594 QC.Typeclasses <> show meth
+R4611:4617 QC.Typeclasses <> primary ind
+binder 4609:4609 <> c:7
+R4636:4636 QC.Typeclasses <> c:7 var
+R4653:4655 QC.Typeclasses <> Red constr
+R4676:4680 QC.Typeclasses <> Green constr
+R4703:4706 QC.Typeclasses <> Blue constr
+R4745:4748 QC.Typeclasses <> show meth
+R4750:4754 QC.Typeclasses <> Green constr
+def 5104:5120 <> string_of_nat_aux
+R5132:5134 Coq.Init.Datatypes <> nat ind
+binder 5123:5126 <> time:9
+binder 5128:5128 <> n:10
+R5144:5149 Coq.Strings.String <> string ind
+binder 5138:5140 <> acc:11
+R5154:5159 Coq.Strings.String <> string ind
+R5182:5186 Coq.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R5181:5181 QC.Typeclasses <> n:10 var
+binder 5170:5170 <> d:13
+R5360:5363 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R5359:5359 QC.Typeclasses <> d:13 var
+R5364:5366 QC.Typeclasses <> acc:11 var
+binder 5351:5354 <> acc':14
+R5379:5382 QC.Typeclasses <> time:9 var
+R5400:5403 QC.Typeclasses <> acc':14 var
+R5411:5411 Coq.Init.Datatypes <> S constr
+R5435:5437 Coq.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R5434:5434 QC.Typeclasses <> n:10 var
+R5461:5464 QC.Typeclasses <> acc':14 var
+R5482:5498 QC.Typeclasses <> string_of_nat_aux:12 def
+R5509:5512 QC.Typeclasses <> acc':14 var
+def 5543:5555 <> string_of_nat
+R5562:5564 Coq.Init.Datatypes <> nat ind
+binder 5558:5558 <> n:16
+R5569:5574 Coq.Strings.String <> string ind
+R5581:5597 QC.Typeclasses <> string_of_nat_aux def
+R5599:5599 QC.Typeclasses <> n:16 var
+R5601:5601 QC.Typeclasses <> n:16 var
+inst 5627:5633 <> showNat
+R5637:5640 QC.Typeclasses <> Show class
+R5642:5644 Coq.Init.Datatypes <> nat ind
+R5657:5660 QC.Typeclasses <> show meth
+R5665:5677 QC.Typeclasses <> string_of_nat def
+R5694:5697 QC.Typeclasses <> show meth
+def 5951:5957 <> showOne
+binder 5960:5960 <> A:17
+R5972:5975 QC.Typeclasses <> Show class
+R5977:5977 QC.Typeclasses <> A:17 var
+binder 5972:5977 <> H:18
+R5985:5985 QC.Typeclasses <> A:17 var
+binder 5981:5981 <> a:19
+R5990:5995 Coq.Strings.String <> string ind
+R6017:6020 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R6021:6024 QC.Typeclasses <> show meth
+R6026:6026 QC.Typeclasses <> a:19 var
+R6039:6045 QC.Typeclasses <> showOne def
+R6047:6050 Coq.Init.Datatypes <> true constr
+R6063:6069 QC.Typeclasses <> showOne def
+def 6640:6646 <> showTwo
+binder 6649:6649 <> A:20
+binder 6651:6651 <> B:21
+R6674:6677 QC.Typeclasses <> Show class
+R6679:6679 QC.Typeclasses <> A:20 var
+binder 6674:6679 <> H:22
+R6684:6687 QC.Typeclasses <> Show class
+R6689:6689 QC.Typeclasses <> B:21 var
+binder 6684:6689 <> H0:23
+R6697:6697 QC.Typeclasses <> A:20 var
+binder 6693:6693 <> a:24
+R6705:6705 QC.Typeclasses <> B:21 var
+binder 6701:6701 <> b:25
+R6710:6715 Coq.Strings.String <> string ind
+R6733:6736 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R6743:6746 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R6737:6740 QC.Typeclasses <> show meth
+R6742:6742 QC.Typeclasses <> a:24 var
+R6764:6767 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R6768:6771 QC.Typeclasses <> show meth
+R6773:6773 QC.Typeclasses <> b:25 var
+R6786:6792 QC.Typeclasses <> showTwo def
+R6794:6797 Coq.Init.Datatypes <> true constr
+R6813:6819 QC.Typeclasses <> showTwo def
+R6825:6829 QC.Typeclasses <> Green constr
+R6821:6823 QC.Typeclasses <> Red constr
+rec 7688:7689 <> Eq
+proj 7704:7706 <> eqb
+binder 7691:7691 <> A:26
+R7710:7713 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7709:7709 QC.Typeclasses <> A:26 var
+R7715:7718 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7714:7714 QC.Typeclasses <> A:26 var
+R7719:7722 Coq.Init.Datatypes <> bool ind
+R7753:7755 QC.Typeclasses <> eqb meth
+not 7740:7740 <> :::x_'=?'_x
+inst 7840:7845 <> eqBool
+R7849:7850 QC.Typeclasses <> Eq class
+R7852:7855 Coq.Init.Datatypes <> bool ind
+R7868:7870 QC.Typeclasses <> eqb meth
+R7886:7889 Coq.Init.Datatypes <> bool ind
+binder 7880:7880 <> b:29
+binder 7882:7882 <> c:30
+R7911:7911 QC.Typeclasses <> c:30 var
+R7908:7908 QC.Typeclasses <> b:29 var
+R7929:7932 Coq.Init.Datatypes <> true constr
+R7935:7938 Coq.Init.Datatypes <> true constr
+R7943:7946 Coq.Init.Datatypes <> true constr
+R7959:7962 Coq.Init.Datatypes <> true constr
+R7965:7969 Coq.Init.Datatypes <> false constr
+R7974:7978 Coq.Init.Datatypes <> false constr
+R7991:7995 Coq.Init.Datatypes <> false constr
+R7998:8001 Coq.Init.Datatypes <> true constr
+R8006:8010 Coq.Init.Datatypes <> false constr
+R8023:8027 Coq.Init.Datatypes <> false constr
+R8030:8034 Coq.Init.Datatypes <> false constr
+R8039:8042 Coq.Init.Datatypes <> true constr
+inst 8080:8084 <> eqNat
+R8088:8089 QC.Typeclasses <> Eq class
+R8091:8093 Coq.Init.Datatypes <> nat ind
+R8106:8108 QC.Typeclasses <> eqb meth
+R8113:8119 Coq.Arith.PeanoNat Nat eqb def
+inst 9253:9260 <> showPair
+binder 9263:9263 <> A:33
+binder 9265:9265 <> B:34
+R9277:9280 QC.Typeclasses <> Show class
+R9282:9282 QC.Typeclasses <> A:33 var
+binder 9277:9282 <> H:35
+R9287:9290 QC.Typeclasses <> Show class
+R9292:9292 QC.Typeclasses <> B:34 var
+binder 9287:9292 <> H0:36
+R9297:9300 QC.Typeclasses <> Show class
+R9304:9306 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R9303:9303 QC.Typeclasses <> A:33 var
+R9307:9307 QC.Typeclasses <> B:34 var
+R9321:9324 QC.Typeclasses <> show meth
+binder 9326:9326 <> p:37
+R9350:9350 QC.Typeclasses <> p:37 var
+binder 9342:9342 <> a:38
+binder 9344:9344 <> b:39
+R9366:9369 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9376:9379 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9370:9373 QC.Typeclasses <> show meth
+R9375:9375 QC.Typeclasses <> a:38 var
+R9383:9387 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9394:9397 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R9388:9391 QC.Typeclasses <> show meth
+R9393:9393 QC.Typeclasses <> b:39 var
+R9417:9420 QC.Typeclasses <> show meth
+R9422:9422 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9427:9427 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9430:9430 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9423:9426 Coq.Init.Datatypes <> true constr
+inst 9511:9516 <> eqPair
+binder 9519:9519 <> A:40
+binder 9521:9521 <> B:41
+R9533:9534 QC.Typeclasses <> Eq class
+R9536:9536 QC.Typeclasses <> A:40 var
+binder 9533:9536 <> H:42
+R9541:9542 QC.Typeclasses <> Eq class
+R9544:9544 QC.Typeclasses <> B:41 var
+binder 9541:9544 <> H0:43
+R9549:9550 QC.Typeclasses <> Eq class
+R9554:9556 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R9553:9553 QC.Typeclasses <> A:40 var
+R9557:9557 QC.Typeclasses <> B:41 var
+R9571:9573 QC.Typeclasses <> eqb meth
+binder 9575:9576 <> p1:44
+binder 9578:9579 <> p2:45
+R9607:9608 QC.Typeclasses <> p1:44 var
+binder 9595:9597 <> p1a:46
+binder 9599:9601 <> p1b:47
+R9636:9637 QC.Typeclasses <> p2:45 var
+binder 9624:9626 <> p2a:48
+binder 9628:9630 <> p2b:49
+R9648:9651 Coq.Init.Datatypes <> andb def
+R9670:9673 QC.Typeclasses <> :::x_'=?'_x not
+R9667:9669 QC.Typeclasses <> p1b:47 var
+R9674:9676 QC.Typeclasses <> p2b:49 var
+R9657:9660 QC.Typeclasses <> :::x_'=?'_x not
+R9654:9656 QC.Typeclasses <> p1a:46 var
+R9661:9663 QC.Typeclasses <> p2a:48 var
+def 9735:9745 <> showListAux
+binder 9748:9748 <> A:50
+R9764:9767 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9763:9763 QC.Typeclasses <> A:50 var
+R9768:9773 Coq.Strings.String <> string ind
+binder 9759:9759 <> s:51
+R9781:9784 Coq.Init.Datatypes <> list ind
+R9786:9786 QC.Typeclasses <> A:50 var
+binder 9777:9777 <> l:52
+R9791:9796 Coq.Strings.String <> string ind
+R9809:9809 QC.Typeclasses <> l:52 var
+R9822:9824 Coq.Init.Datatypes <> nil constr
+R9838:9841 Coq.Init.Datatypes <> cons constr
+R9845:9847 Coq.Init.Datatypes <> nil constr
+R9852:9852 QC.Typeclasses <> s:51 var
+R9862:9865 Coq.Init.Datatypes <> cons constr
+R9874:9879 Coq.Strings.String <> append def
+R9882:9887 Coq.Strings.String <> append def
+R9890:9890 QC.Typeclasses <> s:51 var
+R9902:9912 QC.Typeclasses <> showListAux:53 def
+R9914:9914 QC.Typeclasses <> s:51 var
+inst 9946:9953 <> showList
+binder 9956:9956 <> A:55
+R9968:9971 QC.Typeclasses <> Show class
+R9973:9973 QC.Typeclasses <> A:55 var
+binder 9968:9973 <> H:56
+R9978:9981 QC.Typeclasses <> Show class
+R9984:9987 Coq.Init.Datatypes <> list ind
+R9989:9989 QC.Typeclasses <> A:55 var
+R10003:10006 QC.Typeclasses <> show meth
+binder 10008:10008 <> l:57
+R10013:10018 Coq.Strings.String <> append def
+R10025:10030 Coq.Strings.String <> append def
+R10033:10043 QC.Typeclasses <> showListAux def
+R10050:10050 QC.Typeclasses <> l:57 var
+R10045:10048 QC.Typeclasses <> show meth
+rec 10969:10974 <> OrdBad
+proj 10989:10993 <> eqbad
+proj 11017:11021 <> lebad
+binder 10976:10976 <> A:58
+R10998:11001 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10997:10997 QC.Typeclasses <> A:58 var
+R11003:11006 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11002:11002 QC.Typeclasses <> A:58 var
+R11007:11010 Coq.Init.Datatypes <> bool ind
+R11026:11029 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11025:11025 QC.Typeclasses <> A:58 var
+R11031:11034 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11030:11030 QC.Typeclasses <> A:58 var
+R11035:11038 Coq.Init.Datatypes <> bool ind
+def 11211:11212 <> lt
+binder 11215:11215 <> A:62
+R11226:11227 QC.Typeclasses <> Eq class
+R11229:11229 QC.Typeclasses <> A:62 var
+binder 11226:11229 <> H:63
+R11234:11239 QC.Typeclasses <> OrdBad class
+R11241:11241 QC.Typeclasses <> A:62 var
+binder 11234:11241 <> H0:64
+R11251:11251 QC.Typeclasses <> A:62 var
+binder 11245:11245 <> x:65
+binder 11247:11247 <> y:66
+R11256:11259 Coq.Init.Datatypes <> bool ind
+R11266:11269 Coq.Init.Datatypes <> andb def
+R11284:11287 Coq.Init.Datatypes <> negb def
+R11290:11294 QC.Typeclasses <> eqbad meth
+R11298:11298 QC.Typeclasses <> y:66 var
+R11296:11296 QC.Typeclasses <> x:65 var
+R11272:11276 QC.Typeclasses <> lebad meth
+R11280:11280 QC.Typeclasses <> y:66 var
+R11278:11278 QC.Typeclasses <> x:65 var
+rec 11412:11414 <> Ord
+proj 11444:11445 <> le
+binder 11416:11416 <> A:67
+R11420:11421 QC.Typeclasses <> Eq class
+R11423:11423 QC.Typeclasses <> A:67 var
+binder 11420:11423 <> H:68
+R11450:11453 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11449:11449 QC.Typeclasses <> A:67 var
+R11455:11458 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11454:11454 QC.Typeclasses <> A:67 var
+R11459:11462 Coq.Init.Datatypes <> bool ind
+R11493:11494 QC.Typeclasses <> le meth
+not 11479:11479 <> :::x_'<=?'_x
+R11523:11525 QC.Typeclasses <> Ord class
+inst 11854:11859 <> natOrd
+R11863:11865 QC.Typeclasses <> Ord class
+R11867:11869 Coq.Init.Datatypes <> nat ind
+R11882:11883 QC.Typeclasses <> le meth
+R11888:11894 Coq.Arith.PeanoNat Nat leb def
+def 12105:12107 <> max
+binder 12110:12110 <> A:71
+R12121:12122 QC.Typeclasses <> Eq class
+R12124:12124 QC.Typeclasses <> A:71 var
+binder 12121:12124 <> H:72
+R12129:12131 QC.Typeclasses <> Ord class
+R12133:12133 QC.Typeclasses <> A:71 var
+binder 12129:12133 <> H1:74
+R12143:12143 QC.Typeclasses <> A:71 var
+binder 12137:12137 <> x:75
+binder 12139:12139 <> y:76
+R12148:12148 QC.Typeclasses <> A:71 var
+R12158:12159 QC.Typeclasses <> le meth
+R12163:12163 QC.Typeclasses <> y:76 var
+R12161:12161 QC.Typeclasses <> x:75 var
+R12177:12177 QC.Typeclasses <> x:75 var
+R12170:12170 QC.Typeclasses <> y:76 var
+def 14285:14292 <> showOne1
+R14296:14299 QC.Typeclasses <> Show class
+binder 14301:14301 <> A:77
+binder 14296:14301 <> H:78
+R14309:14309 QC.Typeclasses <> A:77 var
+binder 14305:14305 <> a:79
+R14314:14319 Coq.Strings.String <> string ind
+R14341:14344 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R14345:14348 QC.Typeclasses <> show meth
+R14350:14350 QC.Typeclasses <> a:79 var
+def 15712:15719 <> showOne2
+R15727:15730 QC.Typeclasses <> Show class
+binder 15732:15732 <> A:80
+binder 15723:15723 <> H:81
+R15740:15740 QC.Typeclasses <> A:80 var
+binder 15736:15736 <> a:82
+R15745:15750 Coq.Strings.String <> string ind
+R15772:15775 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R15776:15779 QC.Typeclasses <> show meth
+R15781:15781 QC.Typeclasses <> a:82 var
+def 15827:15834 <> showOne3
+R15842:15845 QC.Typeclasses <> Show class
+binder 15847:15847 <> A:83
+binder 15838:15838 <> H:84
+R15855:15855 QC.Typeclasses <> A:83 var
+binder 15851:15851 <> a:85
+R15860:15865 Coq.Strings.String <> string ind
+R15887:15890 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R15891:15894 QC.Typeclasses <> show meth
+R15896:15896 QC.Typeclasses <> a:85 var
+def 16394:16401 <> showOne4
+R16405:16408 QC.Typeclasses <> Show class
+binder 16405:16408 <> H:87
+binder 16411:16411 <> a:88
+R16415:16420 Coq.Strings.String <> string ind
+R16442:16445 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R16446:16449 QC.Typeclasses <> show meth
+R16451:16451 QC.Typeclasses <> a:88 var
+def 17303:17306 <> max1
+R17310:17312 QC.Typeclasses <> Ord class
+binder 17314:17314 <> A:89
+binder 17310:17314 <> H0:91
+R17324:17324 QC.Typeclasses <> A:89 var
+binder 17318:17318 <> x:92
+binder 17320:17320 <> y:93
+R17335:17336 QC.Typeclasses <> le meth
+R17340:17340 QC.Typeclasses <> y:93 var
+R17338:17338 QC.Typeclasses <> x:92 var
+R17354:17354 QC.Typeclasses <> x:92 var
+R17347:17347 QC.Typeclasses <> y:93 var
+R18037:18039 QC.Typeclasses <> Ord class
+prf 18505:18526 <> commutativity_property
+R18537:18539 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18533:18535 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R18541:18543 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R18580:18601 QC.Typeclasses <> commutativity_property thm
+def 18790:18801 <> implicit_fun
+R18809:18811 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R19322:19333 QC.Typeclasses <> implicit_fun def
+def 19555:19567 <> implicit_fun1
+R19575:19577 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R19612:19624 QC.Typeclasses <> implicit_fun1 def
+rec 19949:19953 <> Point
+proj 19984:19985 <> px
+proj 20000:20001 <> py
+R19989:19991 Coq.Init.Datatypes <> nat ind
+R20005:20007 Coq.Init.Datatypes <> nat ind
+R20318:20328 QC.Typeclasses <> Build_Point constr
+R20464:20465 QC.Typeclasses <> px proj
+R20464:20465 QC.Typeclasses <> px proj
+R20464:20465 QC.Typeclasses <> px proj
+R20473:20474 QC.Typeclasses <> py proj
+R20473:20474 QC.Typeclasses <> py proj
+R20494:20495 QC.Typeclasses <> py proj
+R20494:20495 QC.Typeclasses <> py proj
+R20494:20495 QC.Typeclasses <> py proj
+R20503:20504 QC.Typeclasses <> px proj
+R20503:20504 QC.Typeclasses <> px proj
+def 20651:20651 <> r
+R20655:20659 QC.Typeclasses <> Point rec
+R20667:20668 QC.Typeclasses <> px proj
+R20667:20668 QC.Typeclasses <> px proj
+R20667:20668 QC.Typeclasses <> px proj
+R20676:20677 QC.Typeclasses <> py proj
+R20676:20677 QC.Typeclasses <> py proj
+R20704:20706 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R20701:20702 QC.Typeclasses <> px proj
+R20698:20698 QC.Typeclasses <> r def
+R20710:20711 QC.Typeclasses <> py proj
+R20707:20707 QC.Typeclasses <> r def
+rec 20779:20790 <> LabeledPoint
+proj 20839:20840 <> lx
+proj 20858:20859 <> ly
+proj 20877:20881 <> label
+binder 20793:20793 <> A:103
+R20847:20849 Coq.Init.Datatypes <> nat ind
+R20866:20868 Coq.Init.Datatypes <> nat ind
+R20885:20885 QC.Typeclasses <> A:103 var
+R21069:21070 QC.Typeclasses <> lx proj
+R21069:21070 QC.Typeclasses <> lx proj
+R21069:21070 QC.Typeclasses <> lx proj
+R21076:21077 QC.Typeclasses <> ly proj
+R21076:21077 QC.Typeclasses <> ly proj
+R21083:21087 QC.Typeclasses <> label proj
+R21083:21087 QC.Typeclasses <> label proj
+def 23752:23755 <> eg42
+R23760:23763 QC.Typeclasses <> show meth
+R24824:24827 QC.Typeclasses <> show meth
+R25432:25435 QC.Typeclasses <> show meth
+R25437:25437 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R25442:25442 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R25445:25445 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R25438:25441 Coq.Init.Datatypes <> true constr
+rec 27496:27500 <> EqDec
+proj 27535:27540 <> eqb_eq
+binder 27503:27503 <> A:108
+R27518:27519 QC.Typeclasses <> Eq class
+R27521:27521 QC.Typeclasses <> A:108 var
+binder 27514:27514 <> H:109
+binder 27551:27551 <> x:111
+binder 27553:27553 <> y:112
+R27569:27573 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R27562:27564 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27557:27560 QC.Typeclasses <> :::x_'=?'_x not
+R27556:27556 QC.Typeclasses <> x:111 var
+R27561:27561 QC.Typeclasses <> y:112 var
+R27565:27568 Coq.Init.Datatypes <> true constr
+R27575:27577 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27574:27574 QC.Typeclasses <> x:111 var
+R27578:27578 QC.Typeclasses <> y:112 var
+inst 27691:27698 <> eqdecNat
+R27702:27706 QC.Typeclasses <> EqDec class
+R27708:27710 Coq.Init.Datatypes <> nat ind
+R27723:27728 QC.Typeclasses <> eqb_eq meth
+R27733:27742 Coq.Arith.PeanoNat Nat eqb_eq thm
+inst 27988:27997 <> eqdecBool'
+R28001:28005 QC.Typeclasses <> EqDec class
+R28007:28010 Coq.Init.Datatypes <> bool ind
+R28087:28089 Coq.Init.Logic <> iff def
+prf 28403:28410 <> eqb_fact
+R28414:28418 QC.Typeclasses <> EqDec class
+binder 28420:28420 <> A:114
+binder 28414:28420 <> H0:116
+R28441:28441 QC.Typeclasses <> A:114 var
+binder 28433:28433 <> x:117
+binder 28435:28435 <> y:118
+binder 28437:28437 <> z:119
+R28460:28463 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28453:28455 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28448:28451 QC.Typeclasses <> :::x_'=?'_x not
+R28447:28447 QC.Typeclasses <> x:117 var
+R28452:28452 QC.Typeclasses <> y:118 var
+R28456:28459 Coq.Init.Datatypes <> true constr
+R28477:28480 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R28470:28472 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28465:28468 QC.Typeclasses <> :::x_'=?'_x not
+R28464:28464 QC.Typeclasses <> y:118 var
+R28469:28469 QC.Typeclasses <> z:119 var
+R28473:28476 Coq.Init.Datatypes <> true constr
+R28482:28484 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28481:28481 QC.Typeclasses <> x:117 var
+R28485:28485 QC.Typeclasses <> z:119 var
+R28529:28534 QC.Typeclasses <> eqb_eq meth
+R28529:28534 QC.Typeclasses <> eqb_eq meth
+R28529:28534 QC.Typeclasses <> eqb_eq meth
+R28554:28559 QC.Typeclasses <> eqb_eq meth
+R28554:28559 QC.Typeclasses <> eqb_eq meth
+R28554:28559 QC.Typeclasses <> eqb_eq meth
+R29100:29129 Coq.Relations.Relation_Definitions <> <> lib
+rec 29139:29147 <> Reflexive
+proj 29188:29198 <> reflexivity
+binder 29150:29150 <> A:120
+R29165:29172 Coq.Relations.Relation_Definitions <> relation def
+R29174:29174 QC.Typeclasses <> A:120 var
+binder 29161:29161 <> R:121
+binder 29209:29209 <> x:123
+R29212:29212 QC.Typeclasses <> R:121 var
+R29214:29214 QC.Typeclasses <> x:123 var
+R29216:29216 QC.Typeclasses <> x:123 var
+rec 29230:29239 <> Transitive
+proj 29280:29291 <> transitivity
+binder 29242:29242 <> A:125
+R29257:29264 Coq.Relations.Relation_Definitions <> relation def
+R29266:29266 QC.Typeclasses <> A:125 var
+binder 29253:29253 <> R:126
+binder 29302:29302 <> x:128
+binder 29304:29304 <> y:129
+binder 29306:29306 <> z:130
+R29314:29317 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29309:29309 QC.Typeclasses <> R:126 var
+R29311:29311 QC.Typeclasses <> x:128 var
+R29313:29313 QC.Typeclasses <> y:129 var
+R29323:29326 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29318:29318 QC.Typeclasses <> R:126 var
+R29320:29320 QC.Typeclasses <> y:129 var
+R29322:29322 QC.Typeclasses <> z:130 var
+R29327:29327 QC.Typeclasses <> R:126 var
+R29329:29329 QC.Typeclasses <> x:128 var
+R29331:29331 QC.Typeclasses <> z:130 var
+prf 29377:29382 <> trans3
+R29395:29404 QC.Typeclasses <> Transitive class
+binder 29406:29406 <> A:132
+binder 29408:29408 <> R:133
+binder 29395:29408 <> H:134
+R29423:29426 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29418:29418 QC.Typeclasses <> R:133 var
+R29432:29435 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29427:29427 QC.Typeclasses <> R:133 var
+R29441:29444 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29436:29436 QC.Typeclasses <> R:133 var
+R29445:29445 QC.Typeclasses <> R:133 var
+R29479:29490 QC.Typeclasses <> transitivity meth
+R29479:29490 QC.Typeclasses <> transitivity meth
+R29507:29518 QC.Typeclasses <> transitivity meth
+R29507:29518 QC.Typeclasses <> transitivity meth
+rec 29582:29589 <> PreOrder
+proj 29626:29643 <> PreOrder_Reflexive
+proj 29668:29686 <> PreOrder_Transitive
+binder 29592:29592 <> A:139
+R29607:29614 Coq.Relations.Relation_Definitions <> relation def
+R29616:29616 QC.Typeclasses <> A:139 var
+binder 29603:29603 <> R:140
+R29648:29656 QC.Typeclasses <> Reflexive class
+R29658:29658 QC.Typeclasses <> A:139 var
+R29660:29660 QC.Typeclasses <> R:140 var
+R29691:29700 QC.Typeclasses <> Transitive class
+R29702:29702 QC.Typeclasses <> A:139 var
+R29704:29704 QC.Typeclasses <> R:140 var
+prf 29917:29926 <> trans3_pre
+R29939:29946 QC.Typeclasses <> PreOrder class
+binder 29948:29948 <> A:144
+binder 29950:29950 <> R:145
+binder 29939:29950 <> H:146
+R29965:29968 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29960:29960 QC.Typeclasses <> R:145 var
+R29974:29977 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29969:29969 QC.Typeclasses <> R:145 var
+R29983:29986 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29978:29978 QC.Typeclasses <> R:145 var
+R29987:29987 QC.Typeclasses <> R:145 var
+R30017:30022 QC.Typeclasses <> trans3 thm
+R30017:30022 QC.Typeclasses <> trans3 thm
+R30367:30375 Coq.ssr.ssreflect <> <> lib
+R30377:30383 Coq.ssr.ssrbool <> <> lib
+rec 30632:30634 <> Dec
+proj 30665:30667 <> dec
+binder 30637:30637 <> P:151
+R30671:30679 Coq.ssr.ssrbool <> decidable def
+R30681:30681 QC.Typeclasses <> P:151 var
+inst 30987:30996 <> EqDec__Dec
+binder 30999:30999 <> A:154
+R31008:31012 QC.Typeclasses <> EqDec class
+R31014:31014 QC.Typeclasses <> A:154 var
+binder 31004:31004 <> H:156
+R31024:31024 QC.Typeclasses <> A:154 var
+binder 31018:31018 <> x:157
+binder 31020:31020 <> y:158
+R31029:31031 QC.Typeclasses <> Dec class
+R31035:31037 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31034:31034 QC.Typeclasses <> x:157 var
+R31038:31038 QC.Typeclasses <> y:158 var
+R31073:31081 Coq.ssr.ssrbool <> decidable def
+R31097:31100 QC.Typeclasses <> :::x_'=?'_x not
+R31097:31100 QC.Typeclasses <> :::x_'=?'_x not
+R31132:31137 QC.Typeclasses <> eqb_eq meth
+R31132:31137 QC.Typeclasses <> eqb_eq meth
+R31132:31137 QC.Typeclasses <> eqb_eq meth
+R31184:31189 QC.Typeclasses <> eqb_eq meth
+R31184:31189 QC.Typeclasses <> eqb_eq meth
+R31184:31189 QC.Typeclasses <> eqb_eq meth
+inst 31347:31354 <> Dec_conj
+binder 31357:31357 <> P:159
+binder 31359:31359 <> Q:160
+R31367:31369 QC.Typeclasses <> Dec class
+R31371:31371 QC.Typeclasses <> P:159 var
+binder 31363:31363 <> H:161
+R31379:31381 QC.Typeclasses <> Dec class
+R31383:31383 QC.Typeclasses <> Q:160 var
+binder 31375:31375 <> I:162
+R31388:31390 QC.Typeclasses <> Dec class
+R31394:31397 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R31393:31393 QC.Typeclasses <> P:159 var
+R31398:31398 QC.Typeclasses <> Q:160 var
+R31431:31439 Coq.ssr.ssrbool <> decidable def
+def 31984:31986 <> All
+binder 31989:31989 <> T:163
+R32005:32008 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32004:32004 QC.Typeclasses <> T:163 var
+binder 32000:32000 <> P:164
+R32020:32023 Coq.Init.Datatypes <> list ind
+R32025:32025 QC.Typeclasses <> T:163 var
+binder 32016:32016 <> l:165
+R32046:32046 QC.Typeclasses <> l:165 var
+R32057:32058 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R32063:32066 Coq.Init.Logic <> True ind
+R32073:32076 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R32086:32089 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R32083:32083 QC.Typeclasses <> P:164 var
+R32090:32092 QC.Typeclasses <> All:166 def
+R32094:32094 QC.Typeclasses <> P:164 var
+R32590:32592 QC.Typeclasses <> dec meth
+R32609:32612 Coq.Init.Specif <> left constr
+R32619:32622 Coq.Init.Datatypes <> true constr
+R32629:32633 Coq.Init.Specif <> right constr
+R32640:32644 Coq.Init.Datatypes <> false constr
+not 32568:32568 <> :::x_'?'
+def 32822:32831 <> silly_fun1
+R32842:32844 Coq.Init.Datatypes <> nat ind
+binder 32834:32834 <> x:168
+binder 32836:32836 <> y:169
+binder 32838:32838 <> z:170
+R32852:32854 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R32893:32900 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R32912:32919 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R32855:32858 Coq.Init.Datatypes <> andb def
+R32870:32873 Coq.Init.Datatypes <> andb def
+R32886:32889 QC.Typeclasses <> :::x_'=?'_x not
+R32885:32885 QC.Typeclasses <> x:168 var
+R32890:32890 QC.Typeclasses <> z:170 var
+R32877:32880 QC.Typeclasses <> :::x_'=?'_x not
+R32876:32876 QC.Typeclasses <> y:169 var
+R32881:32881 QC.Typeclasses <> z:170 var
+R32862:32865 QC.Typeclasses <> :::x_'=?'_x not
+R32861:32861 QC.Typeclasses <> x:168 var
+R32866:32866 QC.Typeclasses <> y:169 var
+def 32985:32994 <> silly_fun2
+R33005:33007 Coq.Init.Datatypes <> nat ind
+binder 32997:32997 <> x:171
+binder 32999:32999 <> y:172
+binder 33001:33001 <> z:173
+R33015:33017 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R33044:33051 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R33063:33070 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R33018:33018 QC.Typeclasses <> :::x_'?' not
+R33042:33043 QC.Typeclasses <> :::x_'?' not
+R33024:33027 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R33020:33022 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33019:33019 QC.Typeclasses <> x:171 var
+R33023:33023 QC.Typeclasses <> y:172 var
+R33033:33036 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R33029:33031 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33028:33028 QC.Typeclasses <> y:172 var
+R33032:33032 QC.Typeclasses <> z:173 var
+R33038:33040 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33037:33037 QC.Typeclasses <> x:171 var
+R33041:33041 QC.Typeclasses <> z:173 var
+R34812:34835 ExtLib.Structures.Monads <> <> lib
+R34845:34857 ExtLib.Structures.Monad MonadNotation <> mod
+inst 35616:35626 <> optionMonad
+R35630:35634 ExtLib.Structures.Monad <> Monad class
+R35636:35641 Coq.Init.Datatypes <> option ind
+R35684:35687 ExtLib.Structures.Monad <> bind meth
+R35654:35656 ExtLib.Structures.Monad <> ret meth
+binder 35658:35658 <> T:174
+binder 35660:35660 <> x:175
+R35671:35674 Coq.Init.Datatypes <> Some constr
+R35676:35676 QC.Typeclasses <> x:175 var
+binder 35689:35689 <> T:176
+binder 35691:35691 <> U:177
+binder 35693:35693 <> m:178
+binder 35695:35695 <> f:179
+R35712:35712 QC.Typeclasses <> m:178 var
+R35727:35730 Coq.Init.Datatypes <> None constr
+R35735:35738 Coq.Init.Datatypes <> None constr
+R35748:35751 Coq.Init.Datatypes <> Some constr
+R35758:35758 QC.Typeclasses <> f:179 var
+def 36348:36354 <> nth_opt
+binder 36357:36357 <> A:181
+R36372:36374 Coq.Init.Datatypes <> nat ind
+binder 36368:36368 <> n:182
+R36382:36385 Coq.Init.Datatypes <> list ind
+R36387:36387 QC.Typeclasses <> A:181 var
+binder 36378:36378 <> l:183
+R36392:36397 Coq.Init.Datatypes <> option ind
+R36399:36399 QC.Typeclasses <> A:181 var
+R36412:36412 QC.Typeclasses <> l:183 var
+R36423:36424 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R36429:36432 Coq.Init.Datatypes <> None constr
+R36439:36440 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R36446:36448 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R36455:36460 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R36467:36472 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R36450:36453 QC.Typeclasses <> :::x_'=?'_x not
+R36449:36449 QC.Typeclasses <> n:182 var
+R36461:36464 Coq.Init.Datatypes <> Some constr
+R36473:36479 QC.Typeclasses <> nth_opt:184 def
+R36483:36483 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R36482:36482 QC.Typeclasses <> n:182 var
+def 36644:36647 <> sum3
+R36654:36657 Coq.Init.Datatypes <> list ind
+R36659:36661 Coq.Init.Datatypes <> nat ind
+binder 36650:36650 <> l:186
+R36666:36671 Coq.Init.Datatypes <> option ind
+R36673:36675 Coq.Init.Datatypes <> nat ind
+R36684:36687 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R36699:36704 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R36688:36694 QC.Typeclasses <> nth_opt def
+R36698:36698 QC.Typeclasses <> l:186 var
+binder 36682:36683 <> x0:187
+R36707:36710 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R36722:36727 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R36711:36717 QC.Typeclasses <> nth_opt def
+R36721:36721 QC.Typeclasses <> l:186 var
+binder 36705:36706 <> x1:188
+R36730:36733 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R36745:36750 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R36734:36740 QC.Typeclasses <> nth_opt def
+R36744:36744 QC.Typeclasses <> l:186 var
+binder 36728:36729 <> x2:189
+R36751:36753 ExtLib.Structures.Monad <> ret meth
+R36763:36765 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R36758:36760 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R36756:36757 QC.Typeclasses <> x0:187 var
+R36761:36762 QC.Typeclasses <> x1:188 var
+R36766:36767 QC.Typeclasses <> x2:189 var
+def 37111:37115 <> liftM
+R37138:37141 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 37130:37130 <> m:190
+R37165:37169 ExtLib.Structures.Monad <> Monad class
+R37171:37171 QC.Typeclasses <> m:190 var
+binder 37161:37161 <> M:191
+binder 37187:37187 <> T:192
+binder 37189:37189 <> U:193
+R37205:37208 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37204:37204 QC.Typeclasses <> T:192 var
+R37209:37209 QC.Typeclasses <> U:193 var
+binder 37200:37200 <> f:194
+R37227:37230 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37224:37224 QC.Typeclasses <> m:190 var
+R37226:37226 QC.Typeclasses <> T:192 var
+R37231:37231 QC.Typeclasses <> m:190 var
+R37233:37233 QC.Typeclasses <> U:193 var
+binder 37244:37244 <> x:195
+R37249:37252 ExtLib.Structures.Monad <> bind meth
+binder 37261:37261 <> x:196
+R37266:37268 ExtLib.Structures.Monad <> ret meth
+R37271:37271 QC.Typeclasses <> f:194 var
+R37273:37273 QC.Typeclasses <> x:196 var
+R37254:37254 QC.Typeclasses <> x:195 var
+def 37290:37295 <> liftM2
+R37318:37321 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 37310:37310 <> m:197
+R37345:37349 ExtLib.Structures.Monad <> Monad class
+R37351:37351 QC.Typeclasses <> m:197 var
+binder 37341:37341 <> M:198
+binder 37367:37367 <> T:199
+binder 37369:37369 <> U:200
+binder 37371:37371 <> V:201
+R37387:37390 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37386:37386 QC.Typeclasses <> T:199 var
+R37392:37395 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37391:37391 QC.Typeclasses <> U:200 var
+R37396:37396 QC.Typeclasses <> V:201 var
+binder 37382:37382 <> f:202
+R37414:37417 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37411:37411 QC.Typeclasses <> m:197 var
+R37413:37413 QC.Typeclasses <> T:199 var
+R37421:37424 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37418:37418 QC.Typeclasses <> m:197 var
+R37420:37420 QC.Typeclasses <> U:200 var
+R37425:37425 QC.Typeclasses <> m:197 var
+R37427:37427 QC.Typeclasses <> V:201 var
+binder 37440:37440 <> x:203
+binder 37442:37442 <> y:204
+R37447:37450 ExtLib.Structures.Monad <> bind meth
+binder 37459:37459 <> x:205
+R37464:37468 QC.Typeclasses <> liftM def
+R37476:37476 QC.Typeclasses <> y:204 var
+R37471:37471 QC.Typeclasses <> f:202 var
+R37473:37473 QC.Typeclasses <> x:205 var
+R37452:37452 QC.Typeclasses <> x:203 var
+def 37492:37497 <> liftM3
+R37520:37523 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 37512:37512 <> m:206
+R37547:37551 ExtLib.Structures.Monad <> Monad class
+R37553:37553 QC.Typeclasses <> m:206 var
+binder 37543:37543 <> M:207
+binder 37569:37569 <> T:208
+binder 37571:37571 <> U:209
+binder 37573:37573 <> V:210
+binder 37575:37575 <> W:211
+R37591:37594 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37590:37590 QC.Typeclasses <> T:208 var
+R37596:37599 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37595:37595 QC.Typeclasses <> U:209 var
+R37601:37604 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37600:37600 QC.Typeclasses <> V:210 var
+R37605:37605 QC.Typeclasses <> W:211 var
+binder 37586:37586 <> f:212
+R37623:37626 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37620:37620 QC.Typeclasses <> m:206 var
+R37622:37622 QC.Typeclasses <> T:208 var
+R37630:37633 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37627:37627 QC.Typeclasses <> m:206 var
+R37629:37629 QC.Typeclasses <> U:209 var
+R37637:37640 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37634:37634 QC.Typeclasses <> m:206 var
+R37636:37636 QC.Typeclasses <> V:210 var
+R37641:37641 QC.Typeclasses <> m:206 var
+R37643:37643 QC.Typeclasses <> W:211 var
+binder 37656:37656 <> x:213
+binder 37658:37658 <> y:214
+binder 37660:37660 <> z:215
+R37665:37668 ExtLib.Structures.Monad <> bind meth
+binder 37677:37677 <> x:216
+R37682:37687 QC.Typeclasses <> liftM2 def
+R37697:37697 QC.Typeclasses <> z:215 var
+R37695:37695 QC.Typeclasses <> y:214 var
+R37690:37690 QC.Typeclasses <> f:212 var
+R37692:37692 QC.Typeclasses <> x:216 var
+R37670:37670 QC.Typeclasses <> x:213 var
+def 37899:37905 <> sum3opt
+R37916:37921 Coq.Init.Datatypes <> option ind
+R37923:37925 Coq.Init.Datatypes <> nat ind
+binder 37908:37909 <> n1:217
+binder 37911:37912 <> n2:218
+R37935:37938 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R37941:37946 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R37939:37940 QC.Typeclasses <> n1:217 var
+binder 37933:37934 <> x1:219
+R37949:37952 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R37955:37960 ExtLib.Structures.Monad MonadNotation ::monad_scope:x_'<-'_x_';;'_x not
+R37953:37954 QC.Typeclasses <> n2:218 var
+binder 37947:37948 <> x2:220
+R37961:37963 ExtLib.Structures.Monad <> ret meth
+R37968:37970 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R37966:37967 QC.Typeclasses <> x1:219 var
+R37971:37972 QC.Typeclasses <> x2:220 var
+def 38047:38054 <> sum3opt'
+R38065:38070 Coq.Init.Datatypes <> option ind
+R38072:38074 Coq.Init.Datatypes <> nat ind
+binder 38057:38058 <> n1:221
+binder 38060:38061 <> n2:222
+R38082:38087 QC.Typeclasses <> liftM2 def
+R38097:38098 QC.Typeclasses <> n2:222 var
+R38094:38095 QC.Typeclasses <> n1:221 var
+R38089:38092 Coq.Init.Peano <> plus abbrev
+R39263:39265 QC.Typeclasses <> eqb meth
+def 39454:39456 <> foo
+binder 39458:39458 <> x:223
+R39463:39465 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R39472:39477 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R39489:39494 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R39467:39470 QC.Typeclasses <> :::x_'=?'_x not
+R39466:39466 QC.Typeclasses <> x:223 var
+R39471:39471 QC.Typeclasses <> x:223 var
+R39605:39607 QC.Typeclasses <> foo def
+R39609:39612 Coq.Init.Datatypes <> true constr
+ind 41121:41123 <> baz
+constr 41128:41130 <> Baz
+R41137:41140 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41134:41136 Coq.Init.Datatypes <> nat ind
+R41141:41143 QC.Typeclasses <> baz:224 ind
+scheme 41121:41123 <> baz_rect
+scheme 41121:41123 <> baz_ind
+scheme 41121:41123 <> baz_rec
+scheme 41121:41123 <> baz_sind
+inst 41166:41169 <> baz1
+R41173:41176 QC.Typeclasses <> Show class
+R41178:41180 QC.Typeclasses <> baz ind
+R41193:41196 QC.Typeclasses <> show meth
+binder 41198:41198 <> b:226
+R41215:41215 QC.Typeclasses <> b:226 var
+R41230:41232 QC.Typeclasses <> Baz constr
+R41246:41249 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R41250:41253 QC.Typeclasses <> show meth
+inst 41292:41295 <> baz2
+R41299:41302 QC.Typeclasses <> Show class
+R41304:41306 QC.Typeclasses <> baz ind
+R41319:41322 QC.Typeclasses <> show meth
+binder 41324:41324 <> b:228
+R41341:41341 QC.Typeclasses <> b:228 var
+R41356:41358 QC.Typeclasses <> Baz constr
+R41368:41371 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R41378:41381 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R41372:41375 QC.Typeclasses <> show meth
+R41420:41423 QC.Typeclasses <> show meth
+R41426:41428 QC.Typeclasses <> Baz constr
+R42600:42603 QC.Typeclasses <> baz1 inst
+R42615:42618 QC.Typeclasses <> show meth
+R42621:42623 QC.Typeclasses <> Baz constr
+inst 42881:42884 <> baz3
+R42888:42891 QC.Typeclasses <> Show class
+R42893:42895 QC.Typeclasses <> baz ind
+R42912:42915 QC.Typeclasses <> show meth
+binder 42917:42917 <> b:230
+R42934:42934 QC.Typeclasses <> b:230 var
+R42949:42951 QC.Typeclasses <> Baz constr
+R42975:42978 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R42979:42982 QC.Typeclasses <> show meth
+inst 43021:43024 <> baz4
+R43028:43031 QC.Typeclasses <> Show class
+R43033:43035 QC.Typeclasses <> baz ind
+R43052:43055 QC.Typeclasses <> show meth
+binder 43057:43057 <> b:232
+R43074:43074 QC.Typeclasses <> b:232 var
+R43089:43091 QC.Typeclasses <> Baz constr
+R43116:43119 Coq.Strings.String <> ::string_scope:x_'++'_x not
+R43120:43123 QC.Typeclasses <> show meth
+R43152:43155 QC.Typeclasses <> show meth
+R43158:43160 QC.Typeclasses <> Baz constr
+R43579:43582 QC.Typeclasses <> baz1 inst
+R43598:43601 QC.Typeclasses <> show meth
+R43604:43606 QC.Typeclasses <> Baz constr
+ind 44045:44047 <> bar
+constr 44054:44056 <> Bar
+R44063:44066 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R44060:44062 Coq.Init.Datatypes <> nat ind
+R44067:44069 QC.Typeclasses <> bar:234 ind
+scheme 44045:44047 <> bar_rect
+scheme 44045:44047 <> bar_ind
+scheme 44045:44047 <> bar_rec
+scheme 44045:44047 <> bar_sind
+def 44089:44093 <> eqBar
+R44100:44100 QC.Typeclasses <> :::x_'=?'_x not
+R44107:44112 QC.Typeclasses <> :::x_'=?'_x not
+R44119:44119 QC.Typeclasses <> :::x_'=?'_x not
+R44101:44103 QC.Typeclasses <> Bar constr
+R44113:44115 QC.Typeclasses <> Bar constr
+def 44271:44280 <> ordBarList
+R44287:44288 QC.Typeclasses <> le meth
+R44299:44299 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R44306:44306 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R44300:44302 QC.Typeclasses <> Bar constr
+R44290:44290 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R44297:44297 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R44291:44293 QC.Typeclasses <> Bar constr
+rec 46493:46497 <> MyMap
+proj 46530:46534 <> mymap
+binder 46500:46500 <> A:236
+binder 46502:46502 <> B:237
+R46539:46542 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R46538:46538 QC.Typeclasses <> A:236 var
+R46543:46543 QC.Typeclasses <> B:237 var
+inst 46632:46637 <> MyMap1
+R46641:46645 QC.Typeclasses <> MyMap class
+R46647:46650 Coq.Init.Datatypes <> bool ind
+R46652:46654 Coq.Init.Datatypes <> nat ind
+R46667:46671 QC.Typeclasses <> mymap meth
+binder 46673:46673 <> b:240
+R46678:46680 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R46682:46687 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R46689:46694 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R46681:46681 QC.Typeclasses <> b:240 var
+inst 46763:46768 <> MyMap2
+R46772:46776 QC.Typeclasses <> MyMap class
+R46778:46780 Coq.Init.Datatypes <> nat ind
+R46782:46787 Coq.Strings.String <> string ind
+R46800:46804 QC.Typeclasses <> mymap meth
+R46817:46819 Coq.Init.Datatypes <> nat ind
+binder 46813:46813 <> n:241
+R46830:46832 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R46840:46845 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R46860:46865 Coq.ssr.ssreflect <> ::boolean_if_scope:'if'_x_'then'_x_'else'_x not
+R46833:46834 QC.Typeclasses <> le meth
+R46836:46836 QC.Typeclasses <> n:241 var
+def 46896:46897 <> e1
+R46902:46906 QC.Typeclasses <> mymap meth
+R46908:46911 Coq.Init.Datatypes <> true constr
+R46922:46923 QC.Typeclasses <> e1 def
+def 46938:46939 <> e2
+R46944:46948 QC.Typeclasses <> mymap meth
+R46962:46963 QC.Typeclasses <> e2 def
+def 47079:47080 <> e3
+R47084:47089 Coq.Strings.String <> string ind
+R47094:47098 QC.Typeclasses <> mymap meth
+R47100:47104 Coq.Init.Datatypes <> false constr
+inst 47272:47282 <> MyMap_trans
+binder 47285:47285 <> A:242
+binder 47287:47287 <> B:243
+binder 47289:47289 <> C:244
+R47301:47305 QC.Typeclasses <> MyMap class
+R47307:47307 QC.Typeclasses <> A:242 var
+R47309:47309 QC.Typeclasses <> B:243 var
+binder 47301:47309 <> H:245
+R47314:47318 QC.Typeclasses <> MyMap class
+R47320:47320 QC.Typeclasses <> B:243 var
+R47322:47322 QC.Typeclasses <> C:244 var
+binder 47314:47322 <> H0:246
+R47327:47331 QC.Typeclasses <> MyMap class
+R47333:47333 QC.Typeclasses <> A:242 var
+R47335:47335 QC.Typeclasses <> C:244 var
+R47344:47348 QC.Typeclasses <> mymap meth
+binder 47350:47350 <> a:247
+R47355:47359 QC.Typeclasses <> mymap meth
+R47362:47366 QC.Typeclasses <> mymap meth
+R47368:47368 QC.Typeclasses <> a:247 var
+def 47450:47451 <> e3
+R47455:47460 Coq.Strings.String <> string ind
+R47465:47469 QC.Typeclasses <> mymap meth
+R47471:47475 Coq.Init.Datatypes <> false constr
+R47486:47487 QC.Typeclasses <> e3 def

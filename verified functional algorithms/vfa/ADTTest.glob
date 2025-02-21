@@ -1,0 +1,864 @@
+DIGEST a392eeb2e58483b46cd05a4bdb941094
+FVFA.ADTTest
+R70:75 Coq.Strings.String <> <> lib
+R102:104 VFA.ADT <> <> lib
+ax 118:124 <> MISSING
+mod 141:145 <> Check
+R211:217 VFA.ADTTest <> MISSING defax
+R211:217 VFA.ADTTest <> MISSING defax
+R410:413 Coq.Init.Datatypes <> Some constr
+R410:413 Coq.Init.Datatypes <> Some constr
+R593:596 Coq.Init.Datatypes <> None constr
+R593:596 Coq.Init.Datatypes <> None constr
+R678:682 VFA.ADTTest Check <> mod
+R710:712 VFA.ADT <> <> lib
+R722:726 VFA.ADTTest Check <> mod
+def 730:738 <> Unnamed_thm
+R735:738 Coq.Init.Logic <> True ind
+R932:990 VFA.ADT StringListsTableExamples.StringListsTable get_empty_default prfax
+R1006:1050 VFA.ADT StringListsTableExamples.StringListsTable key def
+binder 1002:1002 <> k:3
+R1055:1056 Coq.Init.Logic <> eq ind
+R1058:1100 VFA.ADT StringListsTableExamples.StringListsTable V def
+R1106:1150 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R1152:1152 VFA.ADTTest <> k:3 var
+R1160:1206 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R1212:1260 VFA.ADT StringListsTableExamples.StringListsTable default def
+R932:990 VFA.ADT StringListsTableExamples.StringListsTable get_empty_default prfax
+R1006:1050 VFA.ADT StringListsTableExamples.StringListsTable key def
+binder 1002:1002 <> k:4
+R1055:1056 Coq.Init.Logic <> eq ind
+R1058:1100 VFA.ADT StringListsTableExamples.StringListsTable V def
+R1106:1150 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R1152:1152 VFA.ADTTest <> k:4 var
+R1160:1206 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R1212:1260 VFA.ADT StringListsTableExamples.StringListsTable default def
+R1312:1370 VFA.ADT StringListsTableExamples.StringListsTable get_empty_default prfax
+def 1373:1381 <> Unnamed_thm
+R1378:1381 Coq.Init.Logic <> True ind
+R1505:1558 VFA.ADT StringListsTableExamples.StringListsTable get_set_same prfax
+R1575:1619 VFA.ADT StringListsTableExamples.StringListsTable key def
+binder 1571:1571 <> k:5
+R1630:1672 VFA.ADT StringListsTableExamples.StringListsTable V def
+binder 1626:1626 <> v:6
+R1683:1729 VFA.ADT StringListsTableExamples.StringListsTable table def
+binder 1679:1679 <> t:7
+R1735:1736 Coq.Init.Logic <> eq ind
+R1738:1780 VFA.ADT StringListsTableExamples.StringListsTable V def
+R1786:1830 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R1832:1832 VFA.ADTTest <> k:5 var
+R1841:1885 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R1887:1887 VFA.ADTTest <> k:5 var
+R1889:1889 VFA.ADTTest <> v:6 var
+R1891:1891 VFA.ADTTest <> t:7 var
+R1895:1895 VFA.ADTTest <> v:6 var
+R1505:1558 VFA.ADT StringListsTableExamples.StringListsTable get_set_same prfax
+R1575:1619 VFA.ADT StringListsTableExamples.StringListsTable key def
+binder 1571:1571 <> k:8
+R1630:1672 VFA.ADT StringListsTableExamples.StringListsTable V def
+binder 1626:1626 <> v:9
+R1683:1729 VFA.ADT StringListsTableExamples.StringListsTable table def
+binder 1679:1679 <> t:10
+R1735:1736 Coq.Init.Logic <> eq ind
+R1738:1780 VFA.ADT StringListsTableExamples.StringListsTable V def
+R1786:1830 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R1832:1832 VFA.ADTTest <> k:8 var
+R1841:1885 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R1887:1887 VFA.ADTTest <> k:8 var
+R1889:1889 VFA.ADTTest <> v:9 var
+R1891:1891 VFA.ADTTest <> t:10 var
+R1895:1895 VFA.ADTTest <> v:9 var
+R1947:2000 VFA.ADT StringListsTableExamples.StringListsTable get_set_same prfax
+def 2003:2011 <> Unnamed_thm
+R2008:2011 Coq.Init.Logic <> True ind
+R2136:2190 VFA.ADT StringListsTableExamples.StringListsTable get_set_other prfax
+R2210:2254 VFA.ADT StringListsTableExamples.StringListsTable key def
+binder 2203:2203 <> k:11
+binder 2205:2206 <> k':12
+R2265:2307 VFA.ADT StringListsTableExamples.StringListsTable V def
+binder 2261:2261 <> v:13
+R2318:2364 VFA.ADT StringListsTableExamples.StringListsTable table def
+binder 2314:2314 <> t:14
+R2375:2377 Coq.Init.Logic <> not def
+R2381:2382 Coq.Init.Logic <> eq ind
+R2384:2428 VFA.ADT StringListsTableExamples.StringListsTable key def
+R2430:2430 VFA.ADTTest <> k:11 var
+R2432:2433 VFA.ADTTest <> k':12 var
+R2440:2441 Coq.Init.Logic <> eq ind
+R2443:2485 VFA.ADT StringListsTableExamples.StringListsTable V def
+R2491:2535 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R2537:2538 VFA.ADTTest <> k':12 var
+R2547:2591 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R2593:2593 VFA.ADTTest <> k:11 var
+R2595:2595 VFA.ADTTest <> v:13 var
+R2597:2597 VFA.ADTTest <> t:14 var
+R2605:2649 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R2651:2652 VFA.ADTTest <> k':12 var
+R2654:2654 VFA.ADTTest <> t:14 var
+R2136:2190 VFA.ADT StringListsTableExamples.StringListsTable get_set_other prfax
+R2210:2254 VFA.ADT StringListsTableExamples.StringListsTable key def
+binder 2203:2203 <> k:15
+binder 2205:2206 <> k':16
+R2265:2307 VFA.ADT StringListsTableExamples.StringListsTable V def
+binder 2261:2261 <> v:17
+R2318:2364 VFA.ADT StringListsTableExamples.StringListsTable table def
+binder 2314:2314 <> t:18
+R2375:2377 Coq.Init.Logic <> not def
+R2381:2382 Coq.Init.Logic <> eq ind
+R2384:2428 VFA.ADT StringListsTableExamples.StringListsTable key def
+R2430:2430 VFA.ADTTest <> k:15 var
+R2432:2433 VFA.ADTTest <> k':16 var
+R2440:2441 Coq.Init.Logic <> eq ind
+R2443:2485 VFA.ADT StringListsTableExamples.StringListsTable V def
+R2491:2535 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R2537:2538 VFA.ADTTest <> k':16 var
+R2547:2591 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R2593:2593 VFA.ADTTest <> k:15 var
+R2595:2595 VFA.ADTTest <> v:17 var
+R2597:2597 VFA.ADTTest <> t:18 var
+R2605:2649 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R2651:2652 VFA.ADTTest <> k':16 var
+R2654:2654 VFA.ADTTest <> t:18 var
+R2707:2761 VFA.ADT StringListsTableExamples.StringListsTable get_set_other prfax
+def 2764:2772 <> Unnamed_thm
+R2769:2772 Coq.Init.Logic <> True ind
+R2870:2897 VFA.ADT StringListsTableExamples ex1 prfax
+R2903:2904 Coq.Init.Logic <> eq ind
+R2906:2948 VFA.ADT StringListsTableExamples.StringListsTable V def
+R2954:2998 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R3008:3054 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R3057:3074 Coq.Strings.String <> EmptyString constr
+R2870:2897 VFA.ADT StringListsTableExamples ex1 prfax
+R2903:2904 Coq.Init.Logic <> eq ind
+R2906:2948 VFA.ADT StringListsTableExamples.StringListsTable V def
+R2954:2998 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R3008:3054 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R3057:3074 Coq.Strings.String <> EmptyString constr
+R3126:3153 VFA.ADT StringListsTableExamples ex1 prfax
+def 3156:3164 <> Unnamed_thm
+R3161:3164 Coq.Init.Logic <> True ind
+R3262:3289 VFA.ADT StringListsTableExamples ex2 prfax
+R3295:3296 Coq.Init.Logic <> eq ind
+R3298:3340 VFA.ADT StringListsTableExamples.StringListsTable V def
+R3346:3390 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R3401:3445 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R3459:3471 Coq.Strings.String <> String constr
+R3486:3496 Coq.Strings.Ascii <> Ascii constr
+R3498:3501 Coq.Init.Datatypes <> true constr
+R3503:3507 Coq.Init.Datatypes <> false constr
+R3509:3513 Coq.Init.Datatypes <> false constr
+R3515:3519 Coq.Init.Datatypes <> false constr
+R3521:3525 Coq.Init.Datatypes <> false constr
+R3527:3531 Coq.Init.Datatypes <> false constr
+R3533:3536 Coq.Init.Datatypes <> true constr
+R3538:3542 Coq.Init.Datatypes <> false constr
+R3557:3574 Coq.Strings.String <> EmptyString constr
+R3586:3632 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R3640:3652 Coq.Strings.String <> String constr
+R3655:3665 Coq.Strings.Ascii <> Ascii constr
+R3667:3670 Coq.Init.Datatypes <> true constr
+R3672:3676 Coq.Init.Datatypes <> false constr
+R3678:3682 Coq.Init.Datatypes <> false constr
+R3684:3688 Coq.Init.Datatypes <> false constr
+R3690:3694 Coq.Init.Datatypes <> false constr
+R3696:3700 Coq.Init.Datatypes <> false constr
+R3702:3705 Coq.Init.Datatypes <> true constr
+R3707:3711 Coq.Init.Datatypes <> false constr
+R3720:3737 Coq.Strings.String <> EmptyString constr
+R3262:3289 VFA.ADT StringListsTableExamples ex2 prfax
+R3295:3296 Coq.Init.Logic <> eq ind
+R3298:3340 VFA.ADT StringListsTableExamples.StringListsTable V def
+R3346:3390 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R3401:3445 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R3459:3471 Coq.Strings.String <> String constr
+R3486:3496 Coq.Strings.Ascii <> Ascii constr
+R3498:3501 Coq.Init.Datatypes <> true constr
+R3503:3507 Coq.Init.Datatypes <> false constr
+R3509:3513 Coq.Init.Datatypes <> false constr
+R3515:3519 Coq.Init.Datatypes <> false constr
+R3521:3525 Coq.Init.Datatypes <> false constr
+R3527:3531 Coq.Init.Datatypes <> false constr
+R3533:3536 Coq.Init.Datatypes <> true constr
+R3538:3542 Coq.Init.Datatypes <> false constr
+R3557:3574 Coq.Strings.String <> EmptyString constr
+R3586:3632 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R3640:3652 Coq.Strings.String <> String constr
+R3655:3665 Coq.Strings.Ascii <> Ascii constr
+R3667:3670 Coq.Init.Datatypes <> true constr
+R3672:3676 Coq.Init.Datatypes <> false constr
+R3678:3682 Coq.Init.Datatypes <> false constr
+R3684:3688 Coq.Init.Datatypes <> false constr
+R3690:3694 Coq.Init.Datatypes <> false constr
+R3696:3700 Coq.Init.Datatypes <> false constr
+R3702:3705 Coq.Init.Datatypes <> true constr
+R3707:3711 Coq.Init.Datatypes <> false constr
+R3720:3737 Coq.Strings.String <> EmptyString constr
+R3790:3817 VFA.ADT StringListsTableExamples ex2 prfax
+def 3820:3828 <> Unnamed_thm
+R3825:3828 Coq.Init.Logic <> True ind
+R3926:3953 VFA.ADT StringListsTableExamples ex3 prfax
+R3959:3960 Coq.Init.Logic <> eq ind
+R3962:4004 VFA.ADT StringListsTableExamples.StringListsTable V def
+R4010:4054 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R4065:4109 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R4123:4135 Coq.Strings.String <> String constr
+R4150:4160 Coq.Strings.Ascii <> Ascii constr
+R4162:4165 Coq.Init.Datatypes <> true constr
+R4167:4171 Coq.Init.Datatypes <> false constr
+R4173:4177 Coq.Init.Datatypes <> false constr
+R4179:4183 Coq.Init.Datatypes <> false constr
+R4185:4189 Coq.Init.Datatypes <> false constr
+R4191:4195 Coq.Init.Datatypes <> false constr
+R4197:4200 Coq.Init.Datatypes <> true constr
+R4202:4206 Coq.Init.Datatypes <> false constr
+R4221:4238 Coq.Strings.String <> EmptyString constr
+R4250:4296 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R4300:4317 Coq.Strings.String <> EmptyString constr
+R3926:3953 VFA.ADT StringListsTableExamples ex3 prfax
+R3959:3960 Coq.Init.Logic <> eq ind
+R3962:4004 VFA.ADT StringListsTableExamples.StringListsTable V def
+R4010:4054 VFA.ADT StringListsTableExamples.StringListsTable get prfax
+R4065:4109 VFA.ADT StringListsTableExamples.StringListsTable set prfax
+R4123:4135 Coq.Strings.String <> String constr
+R4150:4160 Coq.Strings.Ascii <> Ascii constr
+R4162:4165 Coq.Init.Datatypes <> true constr
+R4167:4171 Coq.Init.Datatypes <> false constr
+R4173:4177 Coq.Init.Datatypes <> false constr
+R4179:4183 Coq.Init.Datatypes <> false constr
+R4185:4189 Coq.Init.Datatypes <> false constr
+R4191:4195 Coq.Init.Datatypes <> false constr
+R4197:4200 Coq.Init.Datatypes <> true constr
+R4202:4206 Coq.Init.Datatypes <> false constr
+R4221:4238 Coq.Strings.String <> EmptyString constr
+R4250:4296 VFA.ADT StringListsTableExamples.StringListsTable empty def
+R4300:4317 Coq.Strings.String <> EmptyString constr
+R4369:4396 VFA.ADT StringListsTableExamples ex3 prfax
+def 4399:4407 <> Unnamed_thm
+R4404:4407 Coq.Init.Logic <> True ind
+R4585:4612 VFA.ADT StringListETableAbs empty_ok prfax
+R4617:4642 VFA.ADT StringListETableAbs rep_ok prfax
+R4644:4668 VFA.ADT StringListETableAbs empty prfax
+R4585:4612 VFA.ADT StringListETableAbs empty_ok prfax
+R4617:4642 VFA.ADT StringListETableAbs rep_ok prfax
+R4644:4668 VFA.ADT StringListETableAbs empty prfax
+R4720:4747 VFA.ADT StringListETableAbs empty_ok prfax
+def 4750:4758 <> Unnamed_thm
+R4755:4758 Coq.Init.Logic <> True ind
+R4854:4879 VFA.ADT StringListETableAbs set_ok prfax
+R4896:4918 VFA.ADT StringListETableAbs key def
+binder 4892:4892 <> k:19
+R4926:4946 VFA.ADT StringListETableAbs V def
+binder 4922:4922 <> v:20
+R4957:4981 VFA.ADT StringListETableAbs table def
+binder 4953:4953 <> t:21
+R4989:5014 VFA.ADT StringListETableAbs rep_ok prfax
+R5016:5016 VFA.ADTTest <> t:21 var
+R5021:5046 VFA.ADT StringListETableAbs rep_ok prfax
+R5049:5071 VFA.ADT StringListETableAbs set prfax
+R5073:5073 VFA.ADTTest <> k:19 var
+R5075:5075 VFA.ADTTest <> v:20 var
+R5077:5077 VFA.ADTTest <> t:21 var
+R4854:4879 VFA.ADT StringListETableAbs set_ok prfax
+R4896:4918 VFA.ADT StringListETableAbs key def
+binder 4892:4892 <> k:22
+R4926:4946 VFA.ADT StringListETableAbs V def
+binder 4922:4922 <> v:23
+R4957:4981 VFA.ADT StringListETableAbs table def
+binder 4953:4953 <> t:24
+R4989:5014 VFA.ADT StringListETableAbs rep_ok prfax
+R5016:5016 VFA.ADTTest <> t:24 var
+R5021:5046 VFA.ADT StringListETableAbs rep_ok prfax
+R5049:5071 VFA.ADT StringListETableAbs set prfax
+R5073:5073 VFA.ADTTest <> k:22 var
+R5075:5075 VFA.ADTTest <> v:23 var
+R5077:5077 VFA.ADTTest <> t:24 var
+R5130:5155 VFA.ADT StringListETableAbs set_ok prfax
+def 5158:5166 <> Unnamed_thm
+R5163:5166 Coq.Init.Logic <> True ind
+R5268:5299 VFA.ADT StringListETableAbs empty_relate prfax
+R5305:5306 Coq.Init.Logic <> eq ind
+R5309:5324 VFA.Maps <> partial_map def
+R5326:5346 VFA.ADT StringListETableAbs V def
+R5353:5375 VFA.ADT StringListETableAbs Abs prfax
+R5377:5401 VFA.ADT StringListETableAbs empty prfax
+R5409:5417 VFA.ADT <> empty_map def
+R5419:5439 VFA.ADT StringListETableAbs V def
+R5268:5299 VFA.ADT StringListETableAbs empty_relate prfax
+R5305:5306 Coq.Init.Logic <> eq ind
+R5309:5324 VFA.Maps <> partial_map def
+R5326:5346 VFA.ADT StringListETableAbs V def
+R5353:5375 VFA.ADT StringListETableAbs Abs prfax
+R5377:5401 VFA.ADT StringListETableAbs empty prfax
+R5409:5417 VFA.ADT <> empty_map def
+R5419:5439 VFA.ADT StringListETableAbs V def
+R5492:5523 VFA.ADT StringListETableAbs empty_relate prfax
+def 5526:5534 <> Unnamed_thm
+R5531:5534 Coq.Init.Logic <> True ind
+R5636:5667 VFA.ADT StringListETableAbs bound_relate prfax
+R5684:5708 VFA.ADT StringListETableAbs table def
+binder 5680:5680 <> t:25
+R5716:5738 VFA.ADT StringListETableAbs key def
+binder 5712:5712 <> k:26
+R5749:5774 VFA.ADT StringListETableAbs rep_ok prfax
+R5776:5776 VFA.ADTTest <> t:25 var
+R5782:5783 Coq.Init.Logic <> eq ind
+R5785:5788 Coq.Init.Datatypes <> bool ind
+R5795:5814 VFA.SearchTree <> map_bound def
+R5816:5836 VFA.ADT StringListETableAbs V def
+R5838:5838 VFA.ADTTest <> k:26 var
+R5841:5863 VFA.ADT StringListETableAbs Abs prfax
+R5865:5865 VFA.ADTTest <> t:25 var
+R5873:5897 VFA.ADT StringListETableAbs bound prfax
+R5899:5899 VFA.ADTTest <> k:26 var
+R5901:5901 VFA.ADTTest <> t:25 var
+R5636:5667 VFA.ADT StringListETableAbs bound_relate prfax
+R5684:5708 VFA.ADT StringListETableAbs table def
+binder 5680:5680 <> t:27
+R5716:5738 VFA.ADT StringListETableAbs key def
+binder 5712:5712 <> k:28
+R5749:5774 VFA.ADT StringListETableAbs rep_ok prfax
+R5776:5776 VFA.ADTTest <> t:27 var
+R5782:5783 Coq.Init.Logic <> eq ind
+R5785:5788 Coq.Init.Datatypes <> bool ind
+R5795:5814 VFA.SearchTree <> map_bound def
+R5816:5836 VFA.ADT StringListETableAbs V def
+R5838:5838 VFA.ADTTest <> k:28 var
+R5841:5863 VFA.ADT StringListETableAbs Abs prfax
+R5865:5865 VFA.ADTTest <> t:27 var
+R5873:5897 VFA.ADT StringListETableAbs bound prfax
+R5899:5899 VFA.ADTTest <> k:28 var
+R5901:5901 VFA.ADTTest <> t:27 var
+R5954:5985 VFA.ADT StringListETableAbs bound_relate prfax
+def 5988:5996 <> Unnamed_thm
+R5993:5996 Coq.Init.Logic <> True ind
+R6099:6131 VFA.ADT StringListETableAbs lookup_relate prfax
+R6148:6172 VFA.ADT StringListETableAbs table def
+binder 6144:6144 <> t:29
+R6180:6202 VFA.ADT StringListETableAbs key def
+binder 6176:6176 <> k:30
+R6213:6238 VFA.ADT StringListETableAbs rep_ok prfax
+R6240:6240 VFA.ADTTest <> t:29 var
+R6246:6247 Coq.Init.Logic <> eq ind
+R6249:6259 VFA.ADT StringVal V def
+R6266:6273 VFA.ADT <> map_find def
+R6275:6285 VFA.ADT StringVal V def
+R6287:6313 VFA.ADT StringListETableAbs default def
+R6315:6315 VFA.ADTTest <> k:30 var
+R6324:6346 VFA.ADT StringListETableAbs Abs prfax
+R6348:6348 VFA.ADTTest <> t:29 var
+R6353:6375 VFA.ADT StringListETableAbs get prfax
+R6377:6377 VFA.ADTTest <> k:30 var
+R6379:6379 VFA.ADTTest <> t:29 var
+R6099:6131 VFA.ADT StringListETableAbs lookup_relate prfax
+R6148:6172 VFA.ADT StringListETableAbs table def
+binder 6144:6144 <> t:31
+R6180:6202 VFA.ADT StringListETableAbs key def
+binder 6176:6176 <> k:32
+R6213:6238 VFA.ADT StringListETableAbs rep_ok prfax
+R6240:6240 VFA.ADTTest <> t:31 var
+R6246:6247 Coq.Init.Logic <> eq ind
+R6249:6259 VFA.ADT StringVal V def
+R6266:6273 VFA.ADT <> map_find def
+R6275:6285 VFA.ADT StringVal V def
+R6287:6313 VFA.ADT StringListETableAbs default def
+R6315:6315 VFA.ADTTest <> k:32 var
+R6324:6346 VFA.ADT StringListETableAbs Abs prfax
+R6348:6348 VFA.ADTTest <> t:31 var
+R6353:6375 VFA.ADT StringListETableAbs get prfax
+R6377:6377 VFA.ADTTest <> k:32 var
+R6379:6379 VFA.ADTTest <> t:31 var
+R6432:6464 VFA.ADT StringListETableAbs lookup_relate prfax
+def 6467:6475 <> Unnamed_thm
+R6472:6475 Coq.Init.Logic <> True ind
+R6578:6610 VFA.ADT StringListETableAbs insert_relate prfax
+R6627:6651 VFA.ADT StringListETableAbs table def
+binder 6623:6623 <> t:33
+R6659:6681 VFA.ADT StringListETableAbs key def
+binder 6655:6655 <> k:34
+R6692:6712 VFA.ADT StringListETableAbs V def
+binder 6688:6688 <> v:35
+R6720:6745 VFA.ADT StringListETableAbs rep_ok prfax
+R6747:6747 VFA.ADTTest <> t:33 var
+R6753:6754 Coq.Init.Logic <> eq ind
+R6757:6772 VFA.Maps <> partial_map def
+R6774:6794 VFA.ADT StringListETableAbs V def
+R6802:6811 VFA.ADT <> map_update def
+R6813:6833 VFA.ADT StringListETableAbs V def
+R6835:6835 VFA.ADTTest <> k:34 var
+R6837:6837 VFA.ADTTest <> v:35 var
+R6840:6862 VFA.ADT StringListETableAbs Abs prfax
+R6864:6864 VFA.ADTTest <> t:33 var
+R6872:6894 VFA.ADT StringListETableAbs Abs prfax
+R6897:6919 VFA.ADT StringListETableAbs set prfax
+R6921:6921 VFA.ADTTest <> k:34 var
+R6923:6923 VFA.ADTTest <> v:35 var
+R6925:6925 VFA.ADTTest <> t:33 var
+R6578:6610 VFA.ADT StringListETableAbs insert_relate prfax
+R6627:6651 VFA.ADT StringListETableAbs table def
+binder 6623:6623 <> t:36
+R6659:6681 VFA.ADT StringListETableAbs key def
+binder 6655:6655 <> k:37
+R6692:6712 VFA.ADT StringListETableAbs V def
+binder 6688:6688 <> v:38
+R6720:6745 VFA.ADT StringListETableAbs rep_ok prfax
+R6747:6747 VFA.ADTTest <> t:36 var
+R6753:6754 Coq.Init.Logic <> eq ind
+R6757:6772 VFA.Maps <> partial_map def
+R6774:6794 VFA.ADT StringListETableAbs V def
+R6802:6811 VFA.ADT <> map_update def
+R6813:6833 VFA.ADT StringListETableAbs V def
+R6835:6835 VFA.ADTTest <> k:37 var
+R6837:6837 VFA.ADTTest <> v:38 var
+R6840:6862 VFA.ADT StringListETableAbs Abs prfax
+R6864:6864 VFA.ADTTest <> t:36 var
+R6872:6894 VFA.ADT StringListETableAbs Abs prfax
+R6897:6919 VFA.ADT StringListETableAbs set prfax
+R6921:6921 VFA.ADTTest <> k:37 var
+R6923:6923 VFA.ADTTest <> v:38 var
+R6925:6925 VFA.ADTTest <> t:36 var
+R6979:7011 VFA.ADT StringListETableAbs insert_relate prfax
+def 7014:7022 <> Unnamed_thm
+R7019:7022 Coq.Init.Logic <> True ind
+R7125:7159 VFA.ADT StringListETableAbs elements_relate prfax
+R7176:7200 VFA.ADT StringListETableAbs table def
+binder 7172:7172 <> t:39
+R7208:7233 VFA.ADT StringListETableAbs rep_ok prfax
+R7235:7235 VFA.ADTTest <> t:39 var
+R7241:7242 Coq.Init.Logic <> eq ind
+R7245:7260 VFA.Maps <> partial_map def
+R7262:7282 VFA.ADT StringListETableAbs V def
+R7286:7308 VFA.ADT StringListETableAbs Abs prfax
+R7310:7310 VFA.ADTTest <> t:39 var
+R7318:7339 VFA.SearchTree <> map_of_list def
+R7341:7361 VFA.ADT StringListETableAbs V def
+R7370:7397 VFA.ADT StringListETableAbs elements prfax
+R7399:7399 VFA.ADTTest <> t:39 var
+R7125:7159 VFA.ADT StringListETableAbs elements_relate prfax
+R7176:7200 VFA.ADT StringListETableAbs table def
+binder 7172:7172 <> t:40
+R7208:7233 VFA.ADT StringListETableAbs rep_ok prfax
+R7235:7235 VFA.ADTTest <> t:40 var
+R7241:7242 Coq.Init.Logic <> eq ind
+R7245:7260 VFA.Maps <> partial_map def
+R7262:7282 VFA.ADT StringListETableAbs V def
+R7286:7308 VFA.ADT StringListETableAbs Abs prfax
+R7310:7310 VFA.ADTTest <> t:40 var
+R7318:7339 VFA.SearchTree <> map_of_list def
+R7341:7361 VFA.ADT StringListETableAbs V def
+R7370:7397 VFA.ADT StringListETableAbs elements prfax
+R7399:7399 VFA.ADTTest <> t:40 var
+R7453:7487 VFA.ADT StringListETableAbs elements_relate prfax
+def 7490:7498 <> Unnamed_thm
+R7495:7498 Coq.Init.Logic <> True ind
+R7667:7690 VFA.ADT ListQueue is_empty_empty prfax
+R7696:7697 Coq.Init.Logic <> eq ind
+R7699:7702 Coq.Init.Datatypes <> bool ind
+R7705:7722 VFA.ADT ListQueue is_empty prfax
+R7724:7738 VFA.ADT ListQueue empty prfax
+R7741:7744 Coq.Init.Datatypes <> true constr
+R7667:7690 VFA.ADT ListQueue is_empty_empty prfax
+R7696:7697 Coq.Init.Logic <> eq ind
+R7699:7702 Coq.Init.Datatypes <> bool ind
+R7705:7722 VFA.ADT ListQueue is_empty prfax
+R7724:7738 VFA.ADT ListQueue empty prfax
+R7741:7744 Coq.Init.Datatypes <> true constr
+R7796:7819 VFA.ADT ListQueue is_empty_empty prfax
+def 7822:7830 <> Unnamed_thm
+R7827:7830 Coq.Init.Logic <> True ind
+R7927:7953 VFA.ADT ListQueue is_empty_nonempty prfax
+R7970:7984 VFA.ADT ListQueue queue def
+binder 7966:7966 <> q:41
+R7992:8002 VFA.ADT ListQueue V def
+binder 7988:7988 <> v:42
+R8008:8009 Coq.Init.Logic <> eq ind
+R8011:8014 Coq.Init.Datatypes <> bool ind
+R8017:8034 VFA.ADT ListQueue is_empty prfax
+R8037:8049 VFA.ADT ListQueue enq prfax
+R8051:8051 VFA.ADTTest <> q:41 var
+R8053:8053 VFA.ADTTest <> v:42 var
+R8057:8061 Coq.Init.Datatypes <> false constr
+R7927:7953 VFA.ADT ListQueue is_empty_nonempty prfax
+R7970:7984 VFA.ADT ListQueue queue def
+binder 7966:7966 <> q:43
+R7992:8002 VFA.ADT ListQueue V def
+binder 7988:7988 <> v:44
+R8008:8009 Coq.Init.Logic <> eq ind
+R8011:8014 Coq.Init.Datatypes <> bool ind
+R8017:8034 VFA.ADT ListQueue is_empty prfax
+R8037:8049 VFA.ADT ListQueue enq prfax
+R8051:8051 VFA.ADTTest <> q:43 var
+R8053:8053 VFA.ADTTest <> v:44 var
+R8057:8061 Coq.Init.Datatypes <> false constr
+R8113:8139 VFA.ADT ListQueue is_empty_nonempty prfax
+def 8142:8150 <> Unnamed_thm
+R8147:8150 Coq.Init.Logic <> True ind
+R8240:8259 VFA.ADT ListQueue peek_empty prfax
+R8275:8285 VFA.ADT ListQueue V def
+binder 8271:8271 <> d:45
+R8289:8290 Coq.Init.Logic <> eq ind
+R8292:8302 VFA.ADT ListQueue V def
+R8305:8318 VFA.ADT ListQueue peek prfax
+R8320:8320 VFA.ADTTest <> d:45 var
+R8322:8336 VFA.ADT ListQueue empty prfax
+R8339:8339 VFA.ADTTest <> d:45 var
+R8240:8259 VFA.ADT ListQueue peek_empty prfax
+R8275:8285 VFA.ADT ListQueue V def
+binder 8271:8271 <> d:46
+R8289:8290 Coq.Init.Logic <> eq ind
+R8292:8302 VFA.ADT ListQueue V def
+R8305:8318 VFA.ADT ListQueue peek prfax
+R8320:8320 VFA.ADTTest <> d:46 var
+R8322:8336 VFA.ADT ListQueue empty prfax
+R8339:8339 VFA.ADTTest <> d:46 var
+R8391:8410 VFA.ADT ListQueue peek_empty prfax
+def 8413:8421 <> Unnamed_thm
+R8418:8421 Coq.Init.Logic <> True ind
+R8514:8536 VFA.ADT ListQueue peek_nonempty prfax
+R8553:8563 VFA.ADT ListQueue V def
+binder 8549:8549 <> d:47
+R8571:8585 VFA.ADT ListQueue queue def
+binder 8567:8567 <> q:48
+R8593:8603 VFA.ADT ListQueue V def
+binder 8589:8589 <> v:49
+R8609:8610 Coq.Init.Logic <> eq ind
+R8612:8622 VFA.ADT ListQueue V def
+R8625:8638 VFA.ADT ListQueue peek prfax
+R8640:8640 VFA.ADTTest <> d:47 var
+R8643:8655 VFA.ADT ListQueue enq prfax
+R8657:8657 VFA.ADTTest <> q:48 var
+R8659:8659 VFA.ADTTest <> v:49 var
+R8664:8677 VFA.ADT ListQueue peek prfax
+R8679:8679 VFA.ADTTest <> v:49 var
+R8681:8681 VFA.ADTTest <> q:48 var
+R8514:8536 VFA.ADT ListQueue peek_nonempty prfax
+R8553:8563 VFA.ADT ListQueue V def
+binder 8549:8549 <> d:50
+R8571:8585 VFA.ADT ListQueue queue def
+binder 8567:8567 <> q:51
+R8593:8603 VFA.ADT ListQueue V def
+binder 8589:8589 <> v:52
+R8609:8610 Coq.Init.Logic <> eq ind
+R8612:8622 VFA.ADT ListQueue V def
+R8625:8638 VFA.ADT ListQueue peek prfax
+R8640:8640 VFA.ADTTest <> d:50 var
+R8643:8655 VFA.ADT ListQueue enq prfax
+R8657:8657 VFA.ADTTest <> q:51 var
+R8659:8659 VFA.ADTTest <> v:52 var
+R8664:8677 VFA.ADT ListQueue peek prfax
+R8679:8679 VFA.ADTTest <> v:52 var
+R8681:8681 VFA.ADTTest <> q:51 var
+R8734:8756 VFA.ADT ListQueue peek_nonempty prfax
+def 8759:8767 <> Unnamed_thm
+R8764:8767 Coq.Init.Logic <> True ind
+R8856:8874 VFA.ADT ListQueue deq_empty prfax
+R8880:8881 Coq.Init.Logic <> eq ind
+R8883:8897 VFA.ADT ListQueue queue def
+R8900:8912 VFA.ADT ListQueue deq prfax
+R8914:8928 VFA.ADT ListQueue empty prfax
+R8931:8945 VFA.ADT ListQueue empty prfax
+R8856:8874 VFA.ADT ListQueue deq_empty prfax
+R8880:8881 Coq.Init.Logic <> eq ind
+R8883:8897 VFA.ADT ListQueue queue def
+R8900:8912 VFA.ADT ListQueue deq prfax
+R8914:8928 VFA.ADT ListQueue empty prfax
+R8931:8945 VFA.ADT ListQueue empty prfax
+R8997:9015 VFA.ADT ListQueue deq_empty prfax
+def 9018:9026 <> Unnamed_thm
+R9023:9026 Coq.Init.Logic <> True ind
+R9118:9139 VFA.ADT ListQueue deq_nonempty prfax
+R9156:9170 VFA.ADT ListQueue queue def
+binder 9152:9152 <> q:53
+R9178:9188 VFA.ADT ListQueue V def
+binder 9174:9174 <> v:54
+R9194:9195 Coq.Init.Logic <> eq ind
+R9197:9211 VFA.ADT ListQueue queue def
+R9214:9226 VFA.ADT ListQueue deq prfax
+R9229:9241 VFA.ADT ListQueue enq prfax
+R9243:9243 VFA.ADTTest <> q:53 var
+R9245:9245 VFA.ADTTest <> v:54 var
+R9256:9273 VFA.ADT ListQueue is_empty prfax
+R9275:9275 VFA.ADTTest <> q:53 var
+R9289:9301 VFA.ADT ListQueue enq prfax
+R9304:9316 VFA.ADT ListQueue deq prfax
+R9318:9318 VFA.ADTTest <> q:53 var
+R9321:9321 VFA.ADTTest <> v:54 var
+R9282:9282 VFA.ADTTest <> q:53 var
+R9118:9139 VFA.ADT ListQueue deq_nonempty prfax
+R9156:9170 VFA.ADT ListQueue queue def
+binder 9152:9152 <> q:55
+R9178:9188 VFA.ADT ListQueue V def
+binder 9174:9174 <> v:56
+R9194:9195 Coq.Init.Logic <> eq ind
+R9197:9211 VFA.ADT ListQueue queue def
+R9214:9226 VFA.ADT ListQueue deq prfax
+R9229:9241 VFA.ADT ListQueue enq prfax
+R9243:9243 VFA.ADTTest <> q:55 var
+R9245:9245 VFA.ADTTest <> v:56 var
+R9256:9273 VFA.ADT ListQueue is_empty prfax
+R9275:9275 VFA.ADTTest <> q:55 var
+R9289:9301 VFA.ADT ListQueue enq prfax
+R9304:9316 VFA.ADT ListQueue deq prfax
+R9318:9318 VFA.ADTTest <> q:55 var
+R9321:9321 VFA.ADTTest <> v:56 var
+R9282:9282 VFA.ADTTest <> q:55 var
+R9374:9395 VFA.ADT ListQueue deq_nonempty prfax
+def 9398:9406 <> Unnamed_thm
+R9403:9406 Coq.Init.Logic <> True ind
+R9583:9610 VFA.ADT TwoListQueueAbs empty_relate prfax
+R9616:9617 Coq.Init.Logic <> eq ind
+R9620:9623 Coq.Init.Datatypes <> list ind
+R9625:9641 VFA.ADT TwoListQueueAbs V def
+R9645:9663 VFA.ADT TwoListQueueAbs Abs def
+R9665:9685 VFA.ADT TwoListQueueAbs empty def
+R9693:9695 Coq.Init.Datatypes <> nil constr
+R9697:9713 VFA.ADT TwoListQueueAbs V def
+R9583:9610 VFA.ADT TwoListQueueAbs empty_relate prfax
+R9616:9617 Coq.Init.Logic <> eq ind
+R9620:9623 Coq.Init.Datatypes <> list ind
+R9625:9641 VFA.ADT TwoListQueueAbs V def
+R9645:9663 VFA.ADT TwoListQueueAbs Abs def
+R9665:9685 VFA.ADT TwoListQueueAbs empty def
+R9693:9695 Coq.Init.Datatypes <> nil constr
+R9697:9713 VFA.ADT TwoListQueueAbs V def
+R9766:9793 VFA.ADT TwoListQueueAbs empty_relate prfax
+def 9796:9804 <> Unnamed_thm
+R9801:9804 Coq.Init.Logic <> True ind
+R9900:9925 VFA.ADT TwoListQueueAbs enq_relate prfax
+R9942:9962 VFA.ADT TwoListQueueAbs queue def
+binder 9938:9938 <> q:57
+R9970:9986 VFA.ADT TwoListQueueAbs V def
+binder 9966:9966 <> v:58
+R9992:9993 Coq.Init.Logic <> eq ind
+R9996:9999 Coq.Init.Datatypes <> list ind
+R10001:10017 VFA.ADT TwoListQueueAbs V def
+R10021:10039 VFA.ADT TwoListQueueAbs Abs def
+R10042:10060 VFA.ADT TwoListQueueAbs enq def
+R10062:10062 VFA.ADTTest <> q:57 var
+R10064:10064 VFA.ADTTest <> v:58 var
+R10073:10075 Coq.Init.Datatypes <> app def
+R10077:10093 VFA.ADT TwoListQueueAbs V def
+R10096:10114 VFA.ADT TwoListQueueAbs Abs def
+R10116:10116 VFA.ADTTest <> q:57 var
+R10127:10130 Coq.Init.Datatypes <> cons constr
+R10132:10148 VFA.ADT TwoListQueueAbs V def
+R10150:10150 VFA.ADTTest <> v:58 var
+R10154:10156 Coq.Init.Datatypes <> nil constr
+R10158:10174 VFA.ADT TwoListQueueAbs V def
+R9900:9925 VFA.ADT TwoListQueueAbs enq_relate prfax
+R9942:9962 VFA.ADT TwoListQueueAbs queue def
+binder 9938:9938 <> q:59
+R9970:9986 VFA.ADT TwoListQueueAbs V def
+binder 9966:9966 <> v:60
+R9992:9993 Coq.Init.Logic <> eq ind
+R9996:9999 Coq.Init.Datatypes <> list ind
+R10001:10017 VFA.ADT TwoListQueueAbs V def
+R10021:10039 VFA.ADT TwoListQueueAbs Abs def
+R10042:10060 VFA.ADT TwoListQueueAbs enq def
+R10062:10062 VFA.ADTTest <> q:59 var
+R10064:10064 VFA.ADTTest <> v:60 var
+R10073:10075 Coq.Init.Datatypes <> app def
+R10077:10093 VFA.ADT TwoListQueueAbs V def
+R10096:10114 VFA.ADT TwoListQueueAbs Abs def
+R10116:10116 VFA.ADTTest <> q:59 var
+R10127:10130 Coq.Init.Datatypes <> cons constr
+R10132:10148 VFA.ADT TwoListQueueAbs V def
+R10150:10150 VFA.ADTTest <> v:60 var
+R10154:10156 Coq.Init.Datatypes <> nil constr
+R10158:10174 VFA.ADT TwoListQueueAbs V def
+R10229:10254 VFA.ADT TwoListQueueAbs enq_relate prfax
+def 10257:10265 <> Unnamed_thm
+R10262:10265 Coq.Init.Logic <> True ind
+R10360:10386 VFA.ADT TwoListQueueAbs peek_relate prfax
+R10403:10419 VFA.ADT TwoListQueueAbs V def
+binder 10399:10399 <> d:61
+R10427:10447 VFA.ADT TwoListQueueAbs queue def
+binder 10423:10423 <> q:62
+R10453:10454 Coq.Init.Logic <> eq ind
+R10456:10472 VFA.ADT TwoListQueueAbs V def
+R10475:10494 VFA.ADT TwoListQueueAbs peek def
+R10496:10496 VFA.ADTTest <> d:61 var
+R10498:10498 VFA.ADTTest <> q:62 var
+R10506:10512 Coq.Lists.List <> hd def
+R10514:10530 VFA.ADT TwoListQueueAbs V def
+R10532:10532 VFA.ADTTest <> d:61 var
+R10535:10553 VFA.ADT TwoListQueueAbs Abs def
+R10555:10555 VFA.ADTTest <> q:62 var
+R10360:10386 VFA.ADT TwoListQueueAbs peek_relate prfax
+R10403:10419 VFA.ADT TwoListQueueAbs V def
+binder 10399:10399 <> d:63
+R10427:10447 VFA.ADT TwoListQueueAbs queue def
+binder 10423:10423 <> q:64
+R10453:10454 Coq.Init.Logic <> eq ind
+R10456:10472 VFA.ADT TwoListQueueAbs V def
+R10475:10494 VFA.ADT TwoListQueueAbs peek def
+R10496:10496 VFA.ADTTest <> d:63 var
+R10498:10498 VFA.ADTTest <> q:64 var
+R10506:10512 Coq.Lists.List <> hd def
+R10514:10530 VFA.ADT TwoListQueueAbs V def
+R10532:10532 VFA.ADTTest <> d:63 var
+R10535:10553 VFA.ADT TwoListQueueAbs Abs def
+R10555:10555 VFA.ADTTest <> q:64 var
+R10609:10635 VFA.ADT TwoListQueueAbs peek_relate prfax
+def 10638:10646 <> Unnamed_thm
+R10643:10646 Coq.Init.Logic <> True ind
+R10740:10765 VFA.ADT TwoListQueueAbs deq_relate prfax
+R10781:10801 VFA.ADT TwoListQueueAbs queue def
+binder 10777:10777 <> q:65
+R10806:10807 Coq.Init.Logic <> eq ind
+R10810:10813 Coq.Init.Datatypes <> list ind
+R10815:10831 VFA.ADT TwoListQueueAbs V def
+R10835:10853 VFA.ADT TwoListQueueAbs Abs def
+R10856:10874 VFA.ADT TwoListQueueAbs deq def
+R10876:10876 VFA.ADTTest <> q:65 var
+R10885:10891 Coq.Lists.List <> tl def
+R10893:10909 VFA.ADT TwoListQueueAbs V def
+R10912:10930 VFA.ADT TwoListQueueAbs Abs def
+R10932:10932 VFA.ADTTest <> q:65 var
+R10740:10765 VFA.ADT TwoListQueueAbs deq_relate prfax
+R10781:10801 VFA.ADT TwoListQueueAbs queue def
+binder 10777:10777 <> q:66
+R10806:10807 Coq.Init.Logic <> eq ind
+R10810:10813 Coq.Init.Datatypes <> list ind
+R10815:10831 VFA.ADT TwoListQueueAbs V def
+R10835:10853 VFA.ADT TwoListQueueAbs Abs def
+R10856:10874 VFA.ADT TwoListQueueAbs deq def
+R10876:10876 VFA.ADTTest <> q:66 var
+R10885:10891 Coq.Lists.List <> tl def
+R10893:10909 VFA.ADT TwoListQueueAbs V def
+R10912:10930 VFA.ADT TwoListQueueAbs Abs def
+R10932:10932 VFA.ADTTest <> q:66 var
+R10986:11011 VFA.ADT TwoListQueueAbs deq_relate prfax
+def 11014:11022 <> Unnamed_thm
+R11019:11022 Coq.Init.Logic <> True ind
+R11171:11178 VFA.ADT <> a_vector prfax
+R11182:11187 VFA.ADT <> vector def
+R11189:11191 Coq.Init.Datatypes <> nat ind
+R11171:11178 VFA.ADT <> a_vector prfax
+R11182:11187 VFA.ADT <> vector def
+R11189:11191 Coq.Init.Datatypes <> nat ind
+R11243:11250 VFA.ADT <> a_vector prfax
+def 11253:11261 <> Unnamed_thm
+R11258:11261 Coq.Init.Logic <> True ind
+R11432:11450 VFA.ADT <> vector_cons_correct prfax
+binder 11463:11463 <> X:67
+R11478:11478 VFA.ADTTest <> X:67 var
+binder 11474:11474 <> x:68
+R11486:11491 VFA.ADT <> vector def
+R11493:11493 VFA.ADTTest <> X:67 var
+binder 11482:11482 <> v:69
+R11499:11500 Coq.Init.Logic <> eq ind
+R11503:11506 Coq.Init.Datatypes <> list ind
+R11508:11508 VFA.ADTTest <> X:67 var
+R11513:11526 VFA.ADT <> list_of_vector def
+R11528:11528 VFA.ADTTest <> X:67 var
+R11532:11542 VFA.ADT <> vector_cons prfax
+R11544:11544 VFA.ADTTest <> X:67 var
+R11546:11546 VFA.ADTTest <> x:68 var
+R11548:11548 VFA.ADTTest <> v:69 var
+R11557:11560 Coq.Init.Datatypes <> cons constr
+R11562:11562 VFA.ADTTest <> X:67 var
+R11564:11564 VFA.ADTTest <> x:68 var
+R11568:11581 VFA.ADT <> list_of_vector def
+R11583:11583 VFA.ADTTest <> X:67 var
+R11585:11585 VFA.ADTTest <> v:69 var
+R11432:11450 VFA.ADT <> vector_cons_correct prfax
+binder 11463:11463 <> X:70
+R11478:11478 VFA.ADTTest <> X:70 var
+binder 11474:11474 <> x:71
+R11486:11491 VFA.ADT <> vector def
+R11493:11493 VFA.ADTTest <> X:70 var
+binder 11482:11482 <> v:72
+R11499:11500 Coq.Init.Logic <> eq ind
+R11503:11506 Coq.Init.Datatypes <> list ind
+R11508:11508 VFA.ADTTest <> X:70 var
+R11513:11526 VFA.ADT <> list_of_vector def
+R11528:11528 VFA.ADTTest <> X:70 var
+R11532:11542 VFA.ADT <> vector_cons prfax
+R11544:11544 VFA.ADTTest <> X:70 var
+R11546:11546 VFA.ADTTest <> x:71 var
+R11548:11548 VFA.ADTTest <> v:72 var
+R11557:11560 Coq.Init.Datatypes <> cons constr
+R11562:11562 VFA.ADTTest <> X:70 var
+R11564:11564 VFA.ADTTest <> x:71 var
+R11568:11581 VFA.ADT <> list_of_vector def
+R11583:11583 VFA.ADTTest <> X:70 var
+R11585:11585 VFA.ADTTest <> v:72 var
+R11639:11657 VFA.ADT <> vector_cons_correct prfax
+def 11660:11668 <> Unnamed_thm
+R11665:11668 Coq.Init.Logic <> True ind
+R11837:11854 VFA.ADT <> vector_app_correct prfax
+binder 11867:11867 <> X:73
+R11886:11891 VFA.ADT <> vector def
+R11893:11893 VFA.ADTTest <> X:73 var
+binder 11878:11879 <> v1:74
+binder 11881:11882 <> v2:75
+R11899:11900 Coq.Init.Logic <> eq ind
+R11903:11906 Coq.Init.Datatypes <> list ind
+R11908:11908 VFA.ADTTest <> X:73 var
+R11913:11926 VFA.ADT <> list_of_vector def
+R11928:11928 VFA.ADTTest <> X:73 var
+R11932:11941 VFA.ADT <> vector_app prfax
+R11943:11943 VFA.ADTTest <> X:73 var
+R11945:11946 VFA.ADTTest <> v1:74 var
+R11948:11949 VFA.ADTTest <> v2:75 var
+R11958:11960 Coq.Init.Datatypes <> app def
+R11962:11962 VFA.ADTTest <> X:73 var
+R11966:11979 VFA.ADT <> list_of_vector def
+R11981:11981 VFA.ADTTest <> X:73 var
+R11983:11984 VFA.ADTTest <> v1:74 var
+R11989:12002 VFA.ADT <> list_of_vector def
+R12004:12004 VFA.ADTTest <> X:73 var
+R12006:12007 VFA.ADTTest <> v2:75 var
+R11837:11854 VFA.ADT <> vector_app_correct prfax
+binder 11867:11867 <> X:76
+R11886:11891 VFA.ADT <> vector def
+R11893:11893 VFA.ADTTest <> X:76 var
+binder 11878:11879 <> v1:77
+binder 11881:11882 <> v2:78
+R11899:11900 Coq.Init.Logic <> eq ind
+R11903:11906 Coq.Init.Datatypes <> list ind
+R11908:11908 VFA.ADTTest <> X:76 var
+R11913:11926 VFA.ADT <> list_of_vector def
+R11928:11928 VFA.ADTTest <> X:76 var
+R11932:11941 VFA.ADT <> vector_app prfax
+R11943:11943 VFA.ADTTest <> X:76 var
+R11945:11946 VFA.ADTTest <> v1:77 var
+R11948:11949 VFA.ADTTest <> v2:78 var
+R11958:11960 Coq.Init.Datatypes <> app def
+R11962:11962 VFA.ADTTest <> X:76 var
+R11966:11979 VFA.ADT <> list_of_vector def
+R11981:11981 VFA.ADTTest <> X:76 var
+R11983:11984 VFA.ADTTest <> v1:77 var
+R11989:12002 VFA.ADT <> list_of_vector def
+R12004:12004 VFA.ADTTest <> X:76 var
+R12006:12007 VFA.ADTTest <> v2:78 var
+R12061:12078 VFA.ADT <> vector_app_correct prfax
+def 12081:12089 <> Unnamed_thm
+R12086:12089 Coq.Init.Logic <> True ind
+R12286:12313 VFA.ADT <> manual_grade_for_ListsETable def
+R13512:13570 VFA.ADT StringListsTableExamples.StringListsTable get_empty_default prfax
+R13676:13729 VFA.ADT StringListsTableExamples.StringListsTable get_set_same prfax
+R13836:13890 VFA.ADT StringListsTableExamples.StringListsTable get_set_other prfax
+R13970:13997 VFA.ADT StringListsTableExamples ex1 prfax
+R14077:14104 VFA.ADT StringListsTableExamples ex2 prfax
+R14184:14211 VFA.ADT StringListsTableExamples ex3 prfax
+R14291:14318 VFA.ADT StringListETableAbs empty_ok prfax
+R14396:14421 VFA.ADT StringListETableAbs set_ok prfax
+R14505:14536 VFA.ADT StringListETableAbs empty_relate prfax
+R14620:14651 VFA.ADT StringListETableAbs bound_relate prfax
+R14736:14768 VFA.ADT StringListETableAbs lookup_relate prfax
+R14853:14885 VFA.ADT StringListETableAbs insert_relate prfax
+R14972:15006 VFA.ADT StringListETableAbs elements_relate prfax
+R15082:15105 VFA.ADT ListQueue is_empty_empty prfax
+R15184:15210 VFA.ADT ListQueue is_empty_nonempty prfax
+R15282:15301 VFA.ADT ListQueue peek_empty prfax
+R15376:15398 VFA.ADT ListQueue peek_nonempty prfax
+R15469:15487 VFA.ADT ListQueue deq_empty prfax
+R15561:15582 VFA.ADT ListQueue deq_nonempty prfax
+R15662:15689 VFA.ADT TwoListQueueAbs empty_relate prfax
+R15767:15792 VFA.ADT TwoListQueueAbs enq_relate prfax
+R15871:15897 VFA.ADT TwoListQueueAbs peek_relate prfax
+R15975:16000 VFA.ADT TwoListQueueAbs deq_relate prfax
+R16060:16067 VFA.ADT <> a_vector prfax
+R16138:16156 VFA.ADT <> vector_cons_correct prfax
+R16226:16243 VFA.ADT <> vector_app_correct prfax

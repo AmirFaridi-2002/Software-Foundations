@@ -1,0 +1,156 @@
+DIGEST 0eee937e986ff503549d840339d65d9e
+FVFA.PermTest
+R70:75 Coq.Strings.String <> <> lib
+R102:105 VFA.Perm <> <> lib
+ax 119:125 <> MISSING
+mod 142:146 <> Check
+R212:218 VFA.PermTest <> MISSING defax
+R212:218 VFA.PermTest <> MISSING defax
+R411:414 Coq.Init.Datatypes <> Some constr
+R411:414 Coq.Init.Datatypes <> Some constr
+R594:597 Coq.Init.Datatypes <> None constr
+R594:597 Coq.Init.Datatypes <> None constr
+R679:683 VFA.PermTest Check <> mod
+R711:714 VFA.Perm <> <> lib
+R724:728 VFA.PermTest Check <> mod
+def 732:740 <> Unnamed_thm
+R737:740 Coq.Init.Logic <> True ind
+R930:968 VFA.Perm <> manual_grade_for_Permutation_properties def
+R1129:1142 VFA.Perm <> permut_example prfax
+R1160:1163 Coq.Init.Datatypes <> list ind
+R1165:1167 Coq.Init.Datatypes <> nat ind
+binder 1154:1154 <> a:3
+binder 1156:1156 <> b:4
+R1172:1182 Coq.Sorting.Permutation <> Permutation ind
+R1184:1186 Coq.Init.Datatypes <> nat ind
+R1190:1193 Coq.Init.Datatypes <> cons constr
+R1195:1197 Coq.Init.Datatypes <> nat ind
+R1203:1206 Coq.Init.Datatypes <> cons constr
+R1208:1210 Coq.Init.Datatypes <> nat ind
+R1216:1218 Coq.Init.Datatypes <> app def
+R1220:1222 Coq.Init.Datatypes <> nat ind
+R1224:1224 VFA.PermTest <> a:3 var
+R1226:1226 VFA.PermTest <> b:4 var
+R1236:1238 Coq.Init.Datatypes <> app def
+R1240:1242 Coq.Init.Datatypes <> nat ind
+R1246:1249 Coq.Init.Datatypes <> cons constr
+R1251:1253 Coq.Init.Datatypes <> nat ind
+R1257:1257 VFA.PermTest <> b:4 var
+R1262:1265 Coq.Init.Datatypes <> cons constr
+R1267:1269 Coq.Init.Datatypes <> nat ind
+R1275:1277 Coq.Init.Datatypes <> app def
+R1279:1281 Coq.Init.Datatypes <> nat ind
+R1283:1283 VFA.PermTest <> a:3 var
+R1287:1289 Coq.Init.Datatypes <> nil constr
+R1291:1293 Coq.Init.Datatypes <> nat ind
+R1129:1142 VFA.Perm <> permut_example prfax
+R1160:1163 Coq.Init.Datatypes <> list ind
+R1165:1167 Coq.Init.Datatypes <> nat ind
+binder 1154:1154 <> a:5
+binder 1156:1156 <> b:6
+R1172:1182 Coq.Sorting.Permutation <> Permutation ind
+R1184:1186 Coq.Init.Datatypes <> nat ind
+R1190:1193 Coq.Init.Datatypes <> cons constr
+R1195:1197 Coq.Init.Datatypes <> nat ind
+R1203:1206 Coq.Init.Datatypes <> cons constr
+R1208:1210 Coq.Init.Datatypes <> nat ind
+R1216:1218 Coq.Init.Datatypes <> app def
+R1220:1222 Coq.Init.Datatypes <> nat ind
+R1224:1224 VFA.PermTest <> a:5 var
+R1226:1226 VFA.PermTest <> b:6 var
+R1236:1238 Coq.Init.Datatypes <> app def
+R1240:1242 Coq.Init.Datatypes <> nat ind
+R1246:1249 Coq.Init.Datatypes <> cons constr
+R1251:1253 Coq.Init.Datatypes <> nat ind
+R1257:1257 VFA.PermTest <> b:6 var
+R1262:1265 Coq.Init.Datatypes <> cons constr
+R1267:1269 Coq.Init.Datatypes <> nat ind
+R1275:1277 Coq.Init.Datatypes <> app def
+R1279:1281 Coq.Init.Datatypes <> nat ind
+R1283:1283 VFA.PermTest <> a:5 var
+R1287:1289 Coq.Init.Datatypes <> nil constr
+R1291:1293 Coq.Init.Datatypes <> nat ind
+R1349:1362 VFA.Perm <> permut_example prfax
+def 1365:1373 <> Unnamed_thm
+R1370:1373 Coq.Init.Logic <> True ind
+R1540:1556 VFA.Perm <> not_a_permutation prfax
+R1561:1563 Coq.Init.Logic <> not def
+R1570:1580 Coq.Sorting.Permutation <> Permutation ind
+R1582:1584 Coq.Init.Datatypes <> nat ind
+R1588:1591 Coq.Init.Datatypes <> cons constr
+R1593:1595 Coq.Init.Datatypes <> nat ind
+R1601:1604 Coq.Init.Datatypes <> cons constr
+R1606:1608 Coq.Init.Datatypes <> nat ind
+R1614:1616 Coq.Init.Datatypes <> nil constr
+R1618:1620 Coq.Init.Datatypes <> nat ind
+R1633:1636 Coq.Init.Datatypes <> cons constr
+R1638:1640 Coq.Init.Datatypes <> nat ind
+R1646:1649 Coq.Init.Datatypes <> cons constr
+R1651:1653 Coq.Init.Datatypes <> nat ind
+R1659:1661 Coq.Init.Datatypes <> nil constr
+R1663:1665 Coq.Init.Datatypes <> nat ind
+R1540:1556 VFA.Perm <> not_a_permutation prfax
+R1561:1563 Coq.Init.Logic <> not def
+R1570:1580 Coq.Sorting.Permutation <> Permutation ind
+R1582:1584 Coq.Init.Datatypes <> nat ind
+R1588:1591 Coq.Init.Datatypes <> cons constr
+R1593:1595 Coq.Init.Datatypes <> nat ind
+R1601:1604 Coq.Init.Datatypes <> cons constr
+R1606:1608 Coq.Init.Datatypes <> nat ind
+R1614:1616 Coq.Init.Datatypes <> nil constr
+R1618:1620 Coq.Init.Datatypes <> nat ind
+R1633:1636 Coq.Init.Datatypes <> cons constr
+R1638:1640 Coq.Init.Datatypes <> nat ind
+R1646:1649 Coq.Init.Datatypes <> cons constr
+R1651:1653 Coq.Init.Datatypes <> nat ind
+R1659:1661 Coq.Init.Datatypes <> nil constr
+R1663:1665 Coq.Init.Datatypes <> nat ind
+R1721:1737 VFA.Perm <> not_a_permutation prfax
+def 1740:1748 <> Unnamed_thm
+R1745:1748 Coq.Init.Logic <> True ind
+R1903:1913 VFA.Perm <> Forall_perm prfax
+binder 1926:1926 <> A:7
+R1952:1952 VFA.PermTest <> A:7 var
+binder 1937:1937 <> f:8
+R1970:1973 Coq.Init.Datatypes <> list ind
+R1975:1975 VFA.PermTest <> A:7 var
+binder 1962:1963 <> al:9
+binder 1965:1966 <> bl:10
+R1987:1997 Coq.Sorting.Permutation <> Permutation ind
+R1999:1999 VFA.PermTest <> A:7 var
+R2001:2002 VFA.PermTest <> al:9 var
+R2004:2005 VFA.PermTest <> bl:10 var
+R2014:2019 Coq.Lists.List <> Forall ind
+R2021:2021 VFA.PermTest <> A:7 var
+R2023:2023 VFA.PermTest <> f:8 var
+R2025:2026 VFA.PermTest <> al:9 var
+R2032:2037 Coq.Lists.List <> Forall ind
+R2039:2039 VFA.PermTest <> A:7 var
+R2041:2041 VFA.PermTest <> f:8 var
+R2043:2044 VFA.PermTest <> bl:10 var
+R1903:1913 VFA.Perm <> Forall_perm prfax
+binder 1926:1926 <> A:11
+R1952:1952 VFA.PermTest <> A:11 var
+binder 1937:1937 <> f:12
+R1970:1973 Coq.Init.Datatypes <> list ind
+R1975:1975 VFA.PermTest <> A:11 var
+binder 1962:1963 <> al:13
+binder 1965:1966 <> bl:14
+R1987:1997 Coq.Sorting.Permutation <> Permutation ind
+R1999:1999 VFA.PermTest <> A:11 var
+R2001:2002 VFA.PermTest <> al:13 var
+R2004:2005 VFA.PermTest <> bl:14 var
+R2014:2019 Coq.Lists.List <> Forall ind
+R2021:2021 VFA.PermTest <> A:11 var
+R2023:2023 VFA.PermTest <> f:12 var
+R2025:2026 VFA.PermTest <> al:13 var
+R2032:2037 Coq.Lists.List <> Forall ind
+R2039:2039 VFA.PermTest <> A:11 var
+R2041:2041 VFA.PermTest <> f:12 var
+R2043:2044 VFA.PermTest <> bl:14 var
+R2096:2106 VFA.Perm <> Forall_perm prfax
+def 2109:2117 <> Unnamed_thm
+R2114:2117 Coq.Init.Logic <> True ind
+R3340:3353 VFA.Perm <> permut_example prfax
+R3422:3438 VFA.Perm <> not_a_permutation prfax
+R3501:3511 VFA.Perm <> Forall_perm prfax

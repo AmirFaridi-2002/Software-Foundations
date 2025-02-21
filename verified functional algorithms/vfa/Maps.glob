@@ -1,0 +1,327 @@
+DIGEST d4fb3a1ae5921b72257deda1257fa62a
+FVFA.Maps
+R385:388 Coq.Bool.Bool <> <> lib
+R415:438 Coq.Logic.FunctionalExtensionality <> <> lib
+R465:468 VFA.Perm <> <> lib
+def 1221:1229 <> total_map
+binder 1232:1232 <> A:1
+R1255:1258 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1252:1254 Coq.Init.Datatypes <> nat ind
+R1259:1259 VFA.Maps <> A:1 var
+def 1433:1439 <> t_empty
+binder 1442:1442 <> A:2
+R1457:1457 VFA.Maps <> A:2 var
+binder 1453:1453 <> v:3
+R1462:1470 VFA.Maps <> total_map def
+R1472:1472 VFA.Maps <> A:2 var
+R1489:1489 VFA.Maps <> v:3 var
+def 1722:1729 <> t_update
+binder 1732:1732 <> A:4
+R1758:1766 VFA.Maps <> total_map def
+R1768:1768 VFA.Maps <> A:4 var
+binder 1754:1754 <> m:5
+R1776:1778 Coq.Init.Datatypes <> nat ind
+binder 1772:1772 <> x:6
+R1786:1786 VFA.Maps <> A:4 var
+binder 1782:1782 <> v:7
+R1791:1799 VFA.Maps <> total_map def
+R1801:1801 VFA.Maps <> A:4 var
+binder 1812:1813 <> x':8
+R1822:1825 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R1821:1821 VFA.Maps <> x:6 var
+R1826:1827 VFA.Maps <> x':8 var
+R1841:1841 VFA.Maps <> m:5 var
+R1843:1844 VFA.Maps <> x':8 var
+R1834:1834 VFA.Maps <> v:7 var
+def 2218:2227 <> examplemap
+R2234:2241 VFA.Maps <> t_update def
+R2280:2283 Coq.Init.Datatypes <> true constr
+R2244:2251 VFA.Maps <> t_update def
+R2271:2275 Coq.Init.Datatypes <> false constr
+R2254:2260 VFA.Maps <> t_empty def
+R2262:2266 Coq.Init.Datatypes <> false constr
+def 2451:2465 <> update_example1
+R2481:2483 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2469:2478 VFA.Maps <> examplemap def
+R2484:2488 Coq.Init.Datatypes <> false constr
+def 2525:2539 <> update_example2
+R2555:2557 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2543:2552 VFA.Maps <> examplemap def
+R2558:2562 Coq.Init.Datatypes <> false constr
+def 2599:2613 <> update_example3
+R2629:2631 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2617:2626 VFA.Maps <> examplemap def
+R2632:2636 Coq.Init.Datatypes <> false constr
+def 2673:2687 <> update_example4
+R2703:2705 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2691:2700 VFA.Maps <> examplemap def
+R2706:2709 Coq.Init.Datatypes <> true constr
+prf 3207:3219 <> t_apply_empty
+binder 3230:3230 <> A:9
+binder 3232:3232 <> x:10
+binder 3234:3234 <> v:11
+R3251:3253 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3238:3244 VFA.Maps <> t_empty def
+R3246:3246 VFA.Maps <> A:9 var
+R3248:3248 VFA.Maps <> v:11 var
+R3250:3250 VFA.Maps <> x:10 var
+R3254:3254 VFA.Maps <> v:11 var
+prf 3514:3524 <> t_update_eq
+binder 3535:3535 <> A:12
+R3541:3549 VFA.Maps <> total_map def
+R3551:3551 VFA.Maps <> A:12 var
+binder 3538:3538 <> m:13
+binder 3554:3554 <> x:14
+binder 3556:3556 <> v:15
+R3579:3581 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3562:3569 VFA.Maps <> t_update def
+R3575:3575 VFA.Maps <> v:15 var
+R3573:3573 VFA.Maps <> x:14 var
+R3571:3571 VFA.Maps <> m:13 var
+R3578:3578 VFA.Maps <> x:14 var
+R3582:3582 VFA.Maps <> v:15 var
+prf 3860:3871 <> t_update_neq
+binder 3883:3883 <> X:16
+binder 3891:3891 <> v:17
+binder 3893:3894 <> x1:18
+binder 3896:3897 <> x2:19
+R3929:3937 VFA.Maps <> total_map def
+R3939:3939 VFA.Maps <> X:16 var
+binder 3925:3925 <> m:20
+R3953:3958 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3947:3950 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R3945:3946 VFA.Maps <> x1:18 var
+R3951:3952 VFA.Maps <> x2:19 var
+R3979:3981 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3960:3967 VFA.Maps <> t_update def
+R3974:3974 VFA.Maps <> v:17 var
+R3971:3972 VFA.Maps <> x1:18 var
+R3969:3969 VFA.Maps <> m:20 var
+R3977:3978 VFA.Maps <> x2:19 var
+R3982:3982 VFA.Maps <> m:20 var
+R3984:3985 VFA.Maps <> x2:19 var
+prf 4402:4416 <> t_update_shadow
+binder 4427:4427 <> A:21
+R4433:4441 VFA.Maps <> total_map def
+R4443:4443 VFA.Maps <> A:21 var
+binder 4430:4430 <> m:22
+binder 4446:4447 <> v1:23
+binder 4449:4450 <> v2:24
+binder 4452:4452 <> x:25
+R4490:4494 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4459:4466 VFA.Maps <> t_update def
+R4488:4489 VFA.Maps <> v2:24 var
+R4486:4486 VFA.Maps <> x:25 var
+R4469:4476 VFA.Maps <> t_update def
+R4482:4483 VFA.Maps <> v1:23 var
+R4480:4480 VFA.Maps <> x:25 var
+R4478:4478 VFA.Maps <> m:22 var
+R4495:4502 VFA.Maps <> t_update def
+R4508:4509 VFA.Maps <> v2:24 var
+R4506:4506 VFA.Maps <> x:25 var
+R4504:4504 VFA.Maps <> m:22 var
+prf 4745:4757 <> t_update_same
+binder 4768:4768 <> X:26
+binder 4770:4770 <> x:27
+R4777:4785 VFA.Maps <> total_map def
+R4787:4787 VFA.Maps <> X:26 var
+binder 4773:4773 <> m:28
+R4811:4813 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4793:4800 VFA.Maps <> t_update def
+R4807:4807 VFA.Maps <> m:28 var
+R4809:4809 VFA.Maps <> x:27 var
+R4804:4804 VFA.Maps <> x:27 var
+R4802:4802 VFA.Maps <> m:28 var
+R4814:4814 VFA.Maps <> m:28 var
+prf 5039:5054 <> t_update_permute
+binder 5066:5066 <> X:29
+binder 5074:5075 <> v1:30
+binder 5077:5078 <> v2:31
+binder 5080:5081 <> x1:32
+binder 5083:5084 <> x2:33
+R5120:5128 VFA.Maps <> total_map def
+R5130:5130 VFA.Maps <> X:29 var
+binder 5116:5116 <> m:34
+R5144:5151 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5138:5141 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R5136:5137 VFA.Maps <> x2:33 var
+R5142:5143 VFA.Maps <> x1:32 var
+R5152:5152 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5186:5192 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5226:5226 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5153:5160 VFA.Maps <> t_update def
+R5184:5185 VFA.Maps <> v1:30 var
+R5181:5182 VFA.Maps <> x1:32 var
+R5163:5170 VFA.Maps <> t_update def
+R5177:5178 VFA.Maps <> v2:31 var
+R5174:5175 VFA.Maps <> x2:33 var
+R5172:5172 VFA.Maps <> m:34 var
+R5193:5200 VFA.Maps <> t_update def
+R5224:5225 VFA.Maps <> v2:31 var
+R5221:5222 VFA.Maps <> x2:33 var
+R5203:5210 VFA.Maps <> t_update def
+R5217:5218 VFA.Maps <> v1:30 var
+R5214:5215 VFA.Maps <> x1:32 var
+R5212:5212 VFA.Maps <> m:34 var
+def 5519:5529 <> partial_map
+binder 5532:5532 <> A:35
+R5545:5553 VFA.Maps <> total_map def
+R5556:5561 Coq.Init.Datatypes <> option ind
+R5563:5563 VFA.Maps <> A:35 var
+def 5579:5583 <> empty
+binder 5586:5586 <> A:36
+R5598:5608 VFA.Maps <> partial_map def
+R5610:5610 VFA.Maps <> A:36 var
+R5617:5623 VFA.Maps <> t_empty def
+R5625:5628 Coq.Init.Datatypes <> None constr
+def 5643:5648 <> update
+binder 5651:5651 <> A:37
+R5677:5687 VFA.Maps <> partial_map def
+R5689:5689 VFA.Maps <> A:37 var
+binder 5673:5673 <> m:38
+R5697:5699 Coq.Init.Datatypes <> nat ind
+binder 5693:5693 <> x:39
+R5707:5707 VFA.Maps <> A:37 var
+binder 5703:5703 <> v:40
+R5712:5722 VFA.Maps <> partial_map def
+R5724:5724 VFA.Maps <> A:37 var
+R5731:5738 VFA.Maps <> t_update def
+R5745:5748 Coq.Init.Datatypes <> Some constr
+R5750:5750 VFA.Maps <> v:40 var
+R5742:5742 VFA.Maps <> x:39 var
+R5740:5740 VFA.Maps <> m:38 var
+prf 5851:5861 <> apply_empty
+binder 5872:5872 <> A:41
+binder 5874:5874 <> x:42
+R5887:5889 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5878:5882 VFA.Maps <> empty def
+R5884:5884 VFA.Maps <> A:41 var
+R5886:5886 VFA.Maps <> x:42 var
+R5890:5893 Coq.Init.Datatypes <> None constr
+R5920:5924 VFA.Maps <> empty def
+R5935:5947 VFA.Maps <> t_apply_empty prfax
+R5935:5947 VFA.Maps <> t_apply_empty prfax
+R5935:5947 VFA.Maps <> t_apply_empty prfax
+prf 5977:5985 <> update_eq
+binder 5996:5996 <> A:43
+R6002:6012 VFA.Maps <> partial_map def
+R6014:6014 VFA.Maps <> A:43 var
+binder 5999:5999 <> m:44
+binder 6017:6017 <> x:45
+binder 6019:6019 <> v:46
+R6040:6042 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6025:6030 VFA.Maps <> update def
+R6036:6036 VFA.Maps <> v:46 var
+R6034:6034 VFA.Maps <> x:45 var
+R6032:6032 VFA.Maps <> m:44 var
+R6039:6039 VFA.Maps <> x:45 var
+R6043:6046 Coq.Init.Datatypes <> Some constr
+R6048:6048 VFA.Maps <> v:46 var
+R6075:6080 VFA.Maps <> update def
+R6091:6101 VFA.Maps <> t_update_eq prfax
+R6091:6101 VFA.Maps <> t_update_eq prfax
+R6091:6101 VFA.Maps <> t_update_eq prfax
+prf 6133:6142 <> update_neq
+binder 6154:6154 <> X:47
+binder 6162:6162 <> v:48
+binder 6164:6165 <> x1:49
+binder 6167:6168 <> x2:50
+R6198:6208 VFA.Maps <> partial_map def
+R6210:6210 VFA.Maps <> X:47 var
+binder 6194:6194 <> m:51
+R6224:6229 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6218:6221 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6216:6217 VFA.Maps <> x2:50 var
+R6222:6223 VFA.Maps <> x1:49 var
+R6248:6250 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6231:6236 VFA.Maps <> update def
+R6243:6243 VFA.Maps <> v:48 var
+R6240:6241 VFA.Maps <> x2:50 var
+R6238:6238 VFA.Maps <> m:51 var
+R6246:6247 VFA.Maps <> x1:49 var
+R6251:6251 VFA.Maps <> m:51 var
+R6253:6254 VFA.Maps <> x1:49 var
+R6297:6302 VFA.Maps <> update def
+R6313:6324 VFA.Maps <> t_update_neq prfax
+R6313:6324 VFA.Maps <> t_update_neq prfax
+R6313:6324 VFA.Maps <> t_update_neq prfax
+R6313:6324 VFA.Maps <> t_update_neq prfax
+prf 6345:6357 <> update_shadow
+binder 6368:6368 <> A:52
+R6374:6384 VFA.Maps <> partial_map def
+R6386:6386 VFA.Maps <> A:52 var
+binder 6371:6371 <> m:53
+binder 6389:6390 <> v1:54
+binder 6392:6393 <> v2:55
+binder 6395:6395 <> x:56
+R6427:6429 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6400:6405 VFA.Maps <> update def
+R6425:6426 VFA.Maps <> v2:55 var
+R6423:6423 VFA.Maps <> x:56 var
+R6408:6413 VFA.Maps <> update def
+R6419:6420 VFA.Maps <> v1:54 var
+R6417:6417 VFA.Maps <> x:56 var
+R6415:6415 VFA.Maps <> m:53 var
+R6430:6435 VFA.Maps <> update def
+R6441:6442 VFA.Maps <> v2:55 var
+R6439:6439 VFA.Maps <> x:56 var
+R6437:6437 VFA.Maps <> m:53 var
+R6482:6487 VFA.Maps <> update def
+R6498:6512 VFA.Maps <> t_update_shadow prfax
+R6498:6512 VFA.Maps <> t_update_shadow prfax
+R6498:6512 VFA.Maps <> t_update_shadow prfax
+prf 6544:6554 <> update_same
+binder 6565:6565 <> X:57
+binder 6567:6567 <> v:58
+binder 6569:6569 <> x:59
+R6576:6586 VFA.Maps <> partial_map def
+R6588:6588 VFA.Maps <> X:57 var
+binder 6572:6572 <> m:60
+R6606:6611 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6597:6599 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6594:6594 VFA.Maps <> m:60 var
+R6596:6596 VFA.Maps <> x:59 var
+R6600:6603 Coq.Init.Datatypes <> Some constr
+R6605:6605 VFA.Maps <> v:58 var
+R6624:6626 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6612:6617 VFA.Maps <> update def
+R6623:6623 VFA.Maps <> v:58 var
+R6621:6621 VFA.Maps <> x:59 var
+R6619:6619 VFA.Maps <> m:60 var
+R6627:6627 VFA.Maps <> m:60 var
+R6664:6669 VFA.Maps <> update def
+R6694:6706 VFA.Maps <> t_update_same prfax
+R6694:6706 VFA.Maps <> t_update_same prfax
+prf 6723:6736 <> update_permute
+binder 6748:6748 <> X:61
+binder 6756:6757 <> v1:62
+binder 6759:6760 <> v2:63
+binder 6762:6763 <> x1:64
+binder 6765:6766 <> x2:65
+R6805:6815 VFA.Maps <> partial_map def
+R6817:6817 VFA.Maps <> X:61 var
+binder 6801:6801 <> m:66
+R6831:6838 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6825:6828 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6823:6824 VFA.Maps <> x2:65 var
+R6829:6830 VFA.Maps <> x1:64 var
+R6839:6839 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6869:6875 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6905:6905 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6840:6845 VFA.Maps <> update def
+R6867:6868 VFA.Maps <> v1:62 var
+R6864:6865 VFA.Maps <> x1:64 var
+R6848:6853 VFA.Maps <> update def
+R6860:6861 VFA.Maps <> v2:63 var
+R6857:6858 VFA.Maps <> x2:65 var
+R6855:6855 VFA.Maps <> m:66 var
+R6876:6881 VFA.Maps <> update def
+R6903:6904 VFA.Maps <> v2:63 var
+R6900:6901 VFA.Maps <> x2:65 var
+R6884:6889 VFA.Maps <> update def
+R6896:6897 VFA.Maps <> v1:62 var
+R6893:6894 VFA.Maps <> x1:64 var
+R6891:6891 VFA.Maps <> m:66 var
+R6948:6953 VFA.Maps <> update def
+R6964:6979 VFA.Maps <> t_update_permute prfax
+R6964:6979 VFA.Maps <> t_update_permute prfax

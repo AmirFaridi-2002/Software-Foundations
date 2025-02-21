@@ -1,0 +1,169 @@
+DIGEST 38c5b3a9e1eb93f47e4cbe2e3bdb3fc0
+FVFA.SortTest
+R70:75 Coq.Strings.String <> <> lib
+R102:105 VFA.Sort <> <> lib
+ax 119:125 <> MISSING
+mod 142:146 <> Check
+R212:218 VFA.SortTest <> MISSING defax
+R212:218 VFA.SortTest <> MISSING defax
+R411:414 Coq.Init.Datatypes <> Some constr
+R411:414 Coq.Init.Datatypes <> Some constr
+R594:597 Coq.Init.Datatypes <> None constr
+R594:597 Coq.Init.Datatypes <> None constr
+R679:683 VFA.SortTest Check <> mod
+R711:714 VFA.Sort <> <> lib
+R724:728 VFA.SortTest Check <> mod
+def 732:740 <> Unnamed_thm
+R737:740 Coq.Init.Logic <> True ind
+R888:900 VFA.Sort <> insert_sorted prfax
+R917:919 Coq.Init.Datatypes <> nat ind
+binder 913:913 <> a:3
+R927:930 Coq.Init.Datatypes <> list ind
+R932:934 Coq.Init.Datatypes <> nat ind
+binder 923:923 <> l:4
+R942:947 VFA.Sort <> sorted ind
+R949:949 VFA.SortTest <> l:4 var
+R953:958 VFA.Sort <> sorted ind
+R961:966 VFA.Sort <> insert def
+R968:968 VFA.SortTest <> a:3 var
+R970:970 VFA.SortTest <> l:4 var
+R888:900 VFA.Sort <> insert_sorted prfax
+R917:919 Coq.Init.Datatypes <> nat ind
+binder 913:913 <> a:5
+R927:930 Coq.Init.Datatypes <> list ind
+R932:934 Coq.Init.Datatypes <> nat ind
+binder 923:923 <> l:6
+R942:947 VFA.Sort <> sorted ind
+R949:949 VFA.SortTest <> l:6 var
+R953:958 VFA.Sort <> sorted ind
+R961:966 VFA.Sort <> insert def
+R968:968 VFA.SortTest <> a:5 var
+R970:970 VFA.SortTest <> l:6 var
+R1023:1035 VFA.Sort <> insert_sorted prfax
+def 1038:1046 <> Unnamed_thm
+R1043:1046 Coq.Init.Logic <> True ind
+R1201:1211 VFA.Sort <> sort_sorted prfax
+R1226:1229 Coq.Init.Datatypes <> list ind
+R1231:1233 Coq.Init.Datatypes <> nat ind
+binder 1222:1222 <> l:7
+R1236:1241 VFA.Sort <> sorted ind
+R1244:1247 VFA.Sort <> sort def
+R1249:1249 VFA.SortTest <> l:7 var
+R1201:1211 VFA.Sort <> sort_sorted prfax
+R1226:1229 Coq.Init.Datatypes <> list ind
+R1231:1233 Coq.Init.Datatypes <> nat ind
+binder 1222:1222 <> l:8
+R1236:1241 VFA.Sort <> sorted ind
+R1244:1247 VFA.Sort <> sort def
+R1249:1249 VFA.SortTest <> l:8 var
+R1302:1312 VFA.Sort <> sort_sorted prfax
+def 1315:1323 <> Unnamed_thm
+R1320:1323 Coq.Init.Logic <> True ind
+R1478:1488 VFA.Sort <> insert_perm prfax
+R1505:1507 Coq.Init.Datatypes <> nat ind
+binder 1501:1501 <> x:9
+R1515:1518 Coq.Init.Datatypes <> list ind
+R1520:1522 Coq.Init.Datatypes <> nat ind
+binder 1511:1511 <> l:10
+R1528:1550 Coq.Sorting.Permutation <> Permutation ind
+R1552:1554 Coq.Init.Datatypes <> nat ind
+R1558:1561 Coq.Init.Datatypes <> cons constr
+R1563:1565 Coq.Init.Datatypes <> nat ind
+R1567:1567 VFA.SortTest <> x:9 var
+R1569:1569 VFA.SortTest <> l:10 var
+R1573:1578 VFA.Sort <> insert def
+R1580:1580 VFA.SortTest <> x:9 var
+R1582:1582 VFA.SortTest <> l:10 var
+R1478:1488 VFA.Sort <> insert_perm prfax
+R1505:1507 Coq.Init.Datatypes <> nat ind
+binder 1501:1501 <> x:11
+R1515:1518 Coq.Init.Datatypes <> list ind
+R1520:1522 Coq.Init.Datatypes <> nat ind
+binder 1511:1511 <> l:12
+R1528:1550 Coq.Sorting.Permutation <> Permutation ind
+R1552:1554 Coq.Init.Datatypes <> nat ind
+R1558:1561 Coq.Init.Datatypes <> cons constr
+R1563:1565 Coq.Init.Datatypes <> nat ind
+R1567:1567 VFA.SortTest <> x:11 var
+R1569:1569 VFA.SortTest <> l:12 var
+R1573:1578 VFA.Sort <> insert def
+R1580:1580 VFA.SortTest <> x:11 var
+R1582:1582 VFA.SortTest <> l:12 var
+R1635:1645 VFA.Sort <> insert_perm prfax
+def 1648:1656 <> Unnamed_thm
+R1653:1656 Coq.Init.Logic <> True ind
+R1807:1815 VFA.Sort <> sort_perm prfax
+R1830:1833 Coq.Init.Datatypes <> list ind
+R1835:1837 Coq.Init.Datatypes <> nat ind
+binder 1826:1826 <> l:13
+R1841:1863 Coq.Sorting.Permutation <> Permutation ind
+R1865:1867 Coq.Init.Datatypes <> nat ind
+R1869:1869 VFA.SortTest <> l:13 var
+R1872:1875 VFA.Sort <> sort def
+R1877:1877 VFA.SortTest <> l:13 var
+R1807:1815 VFA.Sort <> sort_perm prfax
+R1830:1833 Coq.Init.Datatypes <> list ind
+R1835:1837 Coq.Init.Datatypes <> nat ind
+binder 1826:1826 <> l:14
+R1841:1863 Coq.Sorting.Permutation <> Permutation ind
+R1865:1867 Coq.Init.Datatypes <> nat ind
+R1869:1869 VFA.SortTest <> l:14 var
+R1872:1875 VFA.Sort <> sort def
+R1877:1877 VFA.SortTest <> l:14 var
+R1930:1938 VFA.Sort <> sort_perm prfax
+def 1941:1949 <> Unnamed_thm
+R1946:1949 Coq.Init.Logic <> True ind
+R2126:2147 VFA.Sort <> insertion_sort_correct prfax
+R2151:2172 VFA.Sort <> is_a_sorting_algorithm def
+R2174:2177 VFA.Sort <> sort def
+R2126:2147 VFA.Sort <> insertion_sort_correct prfax
+R2151:2172 VFA.Sort <> is_a_sorting_algorithm def
+R2174:2177 VFA.Sort <> sort def
+R2229:2250 VFA.Sort <> insertion_sort_correct prfax
+def 2253:2261 <> Unnamed_thm
+R2258:2261 Coq.Init.Logic <> True ind
+R2440:2453 VFA.Sort <> sorted_sorted' prfax
+R2470:2473 Coq.Init.Datatypes <> list ind
+R2475:2477 Coq.Init.Datatypes <> nat ind
+binder 2465:2466 <> al:15
+R2485:2490 VFA.Sort <> sorted ind
+R2492:2493 VFA.SortTest <> al:15 var
+R2497:2503 VFA.Sort <> sorted' def
+R2505:2506 VFA.SortTest <> al:15 var
+R2440:2453 VFA.Sort <> sorted_sorted' prfax
+R2470:2473 Coq.Init.Datatypes <> list ind
+R2475:2477 Coq.Init.Datatypes <> nat ind
+binder 2465:2466 <> al:16
+R2485:2490 VFA.Sort <> sorted ind
+R2492:2493 VFA.SortTest <> al:16 var
+R2497:2503 VFA.Sort <> sorted' def
+R2505:2506 VFA.SortTest <> al:16 var
+R2558:2571 VFA.Sort <> sorted_sorted' prfax
+def 2574:2582 <> Unnamed_thm
+R2579:2582 Coq.Init.Logic <> True ind
+R2761:2774 VFA.Sort <> sorted'_sorted prfax
+R2791:2794 Coq.Init.Datatypes <> list ind
+R2796:2798 Coq.Init.Datatypes <> nat ind
+binder 2786:2787 <> al:17
+R2806:2812 VFA.Sort <> sorted' def
+R2814:2815 VFA.SortTest <> al:17 var
+R2819:2824 VFA.Sort <> sorted ind
+R2826:2827 VFA.SortTest <> al:17 var
+R2761:2774 VFA.Sort <> sorted'_sorted prfax
+R2791:2794 Coq.Init.Datatypes <> list ind
+R2796:2798 Coq.Init.Datatypes <> nat ind
+binder 2786:2787 <> al:18
+R2806:2812 VFA.Sort <> sorted' def
+R2814:2815 VFA.SortTest <> al:18 var
+R2819:2824 VFA.Sort <> sorted ind
+R2826:2827 VFA.SortTest <> al:18 var
+R2879:2892 VFA.Sort <> sorted'_sorted prfax
+def 2895:2903 <> Unnamed_thm
+R2900:2903 Coq.Init.Logic <> True ind
+R4056:4068 VFA.Sort <> insert_sorted prfax
+R4131:4141 VFA.Sort <> sort_sorted prfax
+R4204:4214 VFA.Sort <> insert_perm prfax
+R4275:4283 VFA.Sort <> sort_perm prfax
+R4357:4378 VFA.Sort <> insertion_sort_correct prfax
+R4494:4507 VFA.Sort <> sorted_sorted' prfax
+R4573:4586 VFA.Sort <> sorted'_sorted prfax

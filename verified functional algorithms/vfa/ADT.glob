@@ -1,0 +1,2613 @@
+DIGEST 7f0773ecb65933065b03d0605501949a
+FVFA.ADT
+R1303:1308 Coq.Strings.String <> <> lib
+R1361:1364 VFA.Perm <> <> lib
+R1391:1394 VFA.Maps <> <> lib
+R1421:1430 VFA.SearchTree <> <> lib
+modtype 2134:2138 <> Table
+ax 2255:2259 Table table
+def 2318:2320 Table key
+R2325:2327 Coq.Init.Datatypes <> nat ind
+ax 2386:2386 Table V
+ax 2461:2467 Table default
+R2471:2471 VFA.ADT Table V defax
+ax 2559:2563 Table empty
+R2567:2571 VFA.ADT Table table defax
+ax 2653:2655 Table get
+R2662:2665 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2659:2661 VFA.ADT Table key def
+R2671:2674 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2666:2670 VFA.ADT Table table defax
+R2675:2675 VFA.ADT Table V defax
+ax 2797:2799 Table set
+R2806:2809 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2803:2805 VFA.ADT Table key def
+R2811:2814 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2810:2810 VFA.ADT Table V defax
+R2820:2823 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2815:2819 VFA.ADT Table table defax
+R2824:2828 VFA.ADT Table table defax
+ax 2934:2950 Table get_empty_default
+R2966:2968 VFA.ADT Table key def
+binder 2962:2962 <> k:13
+R2989:2991 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2978:2980 VFA.ADT Table get defax
+R2982:2982 VFA.ADT <> k:13 var
+R2984:2988 VFA.ADT Table empty defax
+R2992:2998 VFA.ADT Table default defax
+ax 3010:3021 Table get_set_same
+R3037:3039 VFA.ADT Table key def
+binder 3033:3033 <> k:16
+R3047:3047 VFA.ADT Table V defax
+binder 3043:3043 <> v:17
+R3055:3059 VFA.ADT Table table defax
+binder 3051:3051 <> t:18
+R3086:3088 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3069:3071 VFA.ADT Table get defax
+R3073:3073 VFA.ADT <> k:16 var
+R3076:3078 VFA.ADT Table set defax
+R3080:3080 VFA.ADT <> k:16 var
+R3082:3082 VFA.ADT <> v:17 var
+R3084:3084 VFA.ADT <> t:18 var
+R3089:3089 VFA.ADT <> v:17 var
+ax 3101:3113 Table get_set_other
+R3132:3134 VFA.ADT Table key def
+binder 3125:3125 <> k:21
+binder 3127:3128 <> k':22
+R3142:3142 VFA.ADT Table V defax
+binder 3138:3138 <> v:23
+R3150:3154 VFA.ADT Table table defax
+binder 3146:3146 <> t:24
+R3171:3174 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3165:3168 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R3164:3164 VFA.ADT <> k:21 var
+R3169:3170 VFA.ADT <> k':22 var
+R3193:3195 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3175:3177 VFA.ADT Table get defax
+R3179:3180 VFA.ADT <> k':22 var
+R3183:3185 VFA.ADT Table set defax
+R3187:3187 VFA.ADT <> k:21 var
+R3189:3189 VFA.ADT <> v:23 var
+R3191:3191 VFA.ADT <> t:24 var
+R3196:3198 VFA.ADT Table get defax
+R3200:3201 VFA.ADT <> k':22 var
+R3203:3203 VFA.ADT <> t:24 var
+R3211:3215 VFA.ADT Table <> modtype
+modtype 3680:3686 <> ValType
+ax 3701:3701 ValType V
+ax 3723:3729 ValType default
+R3733:3733 VFA.ADT ValType V defax
+R3740:3746 VFA.ADT ValType <> modtype
+R4080:4086 VFA.ADT ValType <> mod
+R4092:4096 VFA.ADT Table <> mod
+mod 4065:4072 <> FunTable
+def 4113:4113 FunTable V
+R4118:4121 VFA.ADT VT V defax
+def 4137:4143 FunTable default
+R4148:4157 VFA.ADT VT default defax
+def 4173:4175 FunTable key
+R4180:4182 Coq.Init.Datatypes <> nat ind
+def 4253:4257 FunTable table
+R4265:4268 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4262:4264 VFA.ADT FunTable key def
+R4269:4269 VFA.ADT FunTable V def
+def 4286:4290 FunTable empty
+R4294:4298 VFA.ADT FunTable table def
+R4316:4322 VFA.ADT FunTable default def
+def 4339:4341 FunTable get
+R4348:4350 VFA.ADT FunTable key def
+binder 4344:4344 <> k:31
+R4358:4362 VFA.ADT FunTable table def
+binder 4354:4354 <> t:32
+R4367:4367 VFA.ADT FunTable V def
+R4376:4376 VFA.ADT <> t:32 var
+R4378:4378 VFA.ADT <> k:31 var
+def 4395:4397 FunTable set
+R4404:4406 VFA.ADT FunTable key def
+binder 4400:4400 <> k:33
+R4414:4414 VFA.ADT FunTable V def
+binder 4410:4410 <> v:34
+R4422:4426 VFA.ADT FunTable table def
+binder 4418:4418 <> t:35
+R4431:4435 VFA.ADT FunTable table def
+binder 4448:4449 <> k':36
+R4458:4461 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R4457:4457 VFA.ADT <> k:33 var
+R4462:4463 VFA.ADT <> k':36 var
+R4477:4477 VFA.ADT <> t:35 var
+R4479:4480 VFA.ADT <> k':36 var
+R4470:4470 VFA.ADT <> v:34 var
+prf 4593:4609 FunTable get_empty_default
+R4624:4626 VFA.ADT FunTable key def
+binder 4620:4620 <> k:37
+R4647:4649 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4636:4638 VFA.ADT FunTable get def
+R4640:4640 VFA.ADT <> k:37 var
+R4642:4646 VFA.ADT FunTable empty def
+R4650:4656 VFA.ADT FunTable default def
+R4683:4685 VFA.ADT FunTable get def
+R4688:4692 VFA.ADT FunTable empty def
+prf 4724:4735 FunTable get_set_same
+R4750:4752 VFA.ADT FunTable key def
+binder 4746:4746 <> k:38
+R4760:4760 VFA.ADT FunTable V def
+binder 4756:4756 <> v:39
+R4768:4772 VFA.ADT FunTable table def
+binder 4764:4764 <> t:40
+R4799:4801 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4782:4784 VFA.ADT FunTable get def
+R4786:4786 VFA.ADT <> k:38 var
+R4789:4791 VFA.ADT FunTable set def
+R4793:4793 VFA.ADT <> k:38 var
+R4795:4795 VFA.ADT <> v:39 var
+R4797:4797 VFA.ADT <> t:40 var
+R4802:4802 VFA.ADT <> v:39 var
+R4829:4831 VFA.ADT FunTable get def
+R4834:4836 VFA.ADT FunTable set def
+prf 4862:4874 FunTable get_set_other
+R4892:4894 VFA.ADT FunTable key def
+binder 4885:4885 <> k:41
+binder 4887:4888 <> k':42
+R4902:4902 VFA.ADT FunTable V def
+binder 4898:4898 <> v:43
+R4910:4914 VFA.ADT FunTable table def
+binder 4906:4906 <> t:44
+R4931:4934 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4925:4928 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R4924:4924 VFA.ADT <> k:41 var
+R4929:4930 VFA.ADT <> k':42 var
+R4953:4955 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4935:4937 VFA.ADT FunTable get def
+R4939:4940 VFA.ADT <> k':42 var
+R4943:4945 VFA.ADT FunTable set def
+R4947:4947 VFA.ADT <> k:41 var
+R4949:4949 VFA.ADT <> v:43 var
+R4951:4951 VFA.ADT <> t:44 var
+R4956:4958 VFA.ADT FunTable get def
+R4960:4961 VFA.ADT <> k':42 var
+R4963:4963 VFA.ADT <> t:44 var
+R4990:4992 VFA.ADT FunTable get def
+R4995:4997 VFA.ADT FunTable set def
+R5016:5023 VFA.ADT FunTable <> mod
+mod 5114:5122 <> StringVal
+def 5138:5138 StringVal V
+R5143:5148 Coq.Strings.String <> string ind
+def 5164:5170 StringVal default
+R5190:5198 VFA.ADT StringVal <> mod
+mod 5209:5224 <> FunTableExamples
+R5255:5262 VFA.ADT FunTable <> modtype
+R5264:5272 VFA.ADT StringVal <> modtype
+mod 5237:5250 <> FunTableExamples.StringFunTable
+R5284:5297 VFA.ADT FunTableExamples.StringFunTable <> mod
+def 5338:5340 FunTableExamples ex1
+R5355:5357 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5344:5346 VFA.ADT FunTableExamples get def
+R5350:5354 VFA.ADT FunTableExamples empty def
+def 5400:5402 FunTableExamples ex2
+R5429:5431 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5406:5408 VFA.ADT FunTableExamples get def
+R5413:5415 VFA.ADT FunTableExamples set def
+R5423:5427 VFA.ADT FunTableExamples empty def
+def 5475:5477 FunTableExamples ex3
+R5504:5506 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5481:5483 VFA.ADT FunTableExamples get def
+R5488:5490 VFA.ADT FunTableExamples set def
+R5498:5502 VFA.ADT FunTableExamples empty def
+R5543:5558 VFA.ADT FunTableExamples <> mod
+mod 5857:5875 <> NatFunTableExamples
+R5903:5921 VFA.ADT NatFunTableExamples <> mod
+R6181:6187 VFA.ADT ValType <> mod
+R6193:6197 VFA.ADT Table <> mod
+mod 6164:6173 <> ListsTable
+def 6214:6214 ListsTable V
+R6219:6222 VFA.ADT VT V defax
+def 6238:6244 ListsTable default
+R6249:6258 VFA.ADT VT default defax
+def 6274:6276 ListsTable key
+R6281:6283 Coq.Init.Datatypes <> nat ind
+def 6299:6303 ListsTable table
+R6308:6311 Coq.Init.Datatypes <> list ind
+R6317:6319 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R6314:6316 VFA.ADT ListsTable key def
+R6320:6320 VFA.ADT ListsTable V def
+def 6338:6342 ListsTable empty
+R6346:6350 VFA.ADT ListsTable table def
+R6355:6356 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 6371:6373 ListsTable get
+R6380:6382 VFA.ADT ListsTable key def
+binder 6376:6376 <> k:45
+R6390:6394 VFA.ADT ListsTable table def
+binder 6386:6386 <> t:46
+R6399:6399 VFA.ADT ListsTable V def
+def 6484:6486 ListsTable set
+R6493:6495 VFA.ADT ListsTable key def
+binder 6489:6489 <> k:48
+R6503:6503 VFA.ADT ListsTable V def
+binder 6499:6499 <> v:49
+R6511:6515 VFA.ADT ListsTable table def
+binder 6507:6507 <> t:50
+R6520:6524 VFA.ADT ListsTable table def
+prf 6606:6622 ListsTable get_empty_default
+R6637:6639 VFA.ADT ListsTable key def
+binder 6633:6633 <> k:51
+R6660:6662 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6649:6651 VFA.ADT ListsTable get prfax
+R6653:6653 VFA.ADT <> k:51 var
+R6655:6659 VFA.ADT ListsTable empty def
+R6663:6669 VFA.ADT ListsTable default def
+prf 6725:6736 ListsTable get_set_same
+R6751:6753 VFA.ADT ListsTable key def
+binder 6747:6747 <> k:52
+R6761:6761 VFA.ADT ListsTable V def
+binder 6757:6757 <> v:53
+R6769:6773 VFA.ADT ListsTable table def
+binder 6765:6765 <> t:54
+R6800:6802 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6783:6785 VFA.ADT ListsTable get prfax
+R6787:6787 VFA.ADT <> k:52 var
+R6790:6792 VFA.ADT ListsTable set prfax
+R6794:6794 VFA.ADT <> k:52 var
+R6796:6796 VFA.ADT <> v:53 var
+R6798:6798 VFA.ADT <> t:54 var
+R6803:6803 VFA.ADT <> v:53 var
+prf 6859:6871 ListsTable get_set_other
+R6889:6891 VFA.ADT ListsTable key def
+binder 6882:6882 <> k:55
+binder 6884:6885 <> k':56
+R6899:6899 VFA.ADT ListsTable V def
+binder 6895:6895 <> v:57
+R6907:6911 VFA.ADT ListsTable table def
+binder 6903:6903 <> t:58
+R6928:6931 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6922:6925 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6921:6921 VFA.ADT <> k:55 var
+R6926:6927 VFA.ADT <> k':56 var
+R6950:6952 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6932:6934 VFA.ADT ListsTable get prfax
+R6936:6937 VFA.ADT <> k':56 var
+R6940:6942 VFA.ADT ListsTable set prfax
+R6944:6944 VFA.ADT <> k:55 var
+R6946:6946 VFA.ADT <> v:57 var
+R6948:6948 VFA.ADT <> t:58 var
+R6953:6955 VFA.ADT ListsTable get prfax
+R6957:6958 VFA.ADT <> k':56 var
+R6960:6960 VFA.ADT <> t:58 var
+R7010:7019 VFA.ADT ListsTable <> mod
+mod 7092:7115 <> StringListsTableExamples
+R7148:7157 VFA.ADT ListsTable <> modtype
+R7159:7167 VFA.ADT StringVal <> modtype
+mod 7128:7143 <> StringListsTableExamples.StringListsTable
+R7179:7194 VFA.ADT StringListsTableExamples.StringListsTable <> mod
+def 7235:7237 StringListsTableExamples ex1
+R7252:7254 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7241:7243 VFA.ADT StringListsTableExamples get prfax
+R7247:7251 VFA.ADT StringListsTableExamples empty def
+def 7312:7314 StringListsTableExamples ex2
+R7341:7343 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7318:7320 VFA.ADT StringListsTableExamples get prfax
+R7325:7327 VFA.ADT StringListsTableExamples set prfax
+R7335:7339 VFA.ADT StringListsTableExamples empty def
+def 7402:7404 StringListsTableExamples ex3
+R7431:7433 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7408:7410 VFA.ADT StringListsTableExamples get prfax
+R7415:7417 VFA.ADT StringListsTableExamples set prfax
+R7425:7429 VFA.ADT StringListsTableExamples empty def
+R7485:7508 VFA.ADT StringListsTableExamples <> mod
+R7811:7817 VFA.ADT ValType <> mod
+R7823:7827 VFA.ADT Table <> mod
+mod 7795:7803 <> TreeTable
+def 7844:7844 TreeTable V
+R7849:7852 VFA.ADT VT V defax
+def 7868:7874 TreeTable default
+R7879:7888 VFA.ADT VT default defax
+def 7904:7906 TreeTable key
+R7911:7913 Coq.Init.Datatypes <> nat ind
+def 7929:7933 TreeTable table
+R7938:7941 VFA.SearchTree <> tree ind
+R7943:7943 VFA.ADT TreeTable V def
+def 7960:7964 TreeTable empty
+R7968:7972 VFA.ADT TreeTable table def
+R7982:7991 VFA.SearchTree <> empty_tree def
+R7993:7993 VFA.ADT TreeTable V def
+def 8010:8012 TreeTable get
+R8019:8021 VFA.ADT TreeTable key def
+binder 8015:8015 <> k:59
+R8028:8032 VFA.ADT TreeTable table def
+binder 8025:8025 <> t:60
+R8037:8037 VFA.ADT TreeTable V def
+R8046:8051 VFA.SearchTree <> lookup def
+R8063:8063 VFA.ADT <> t:60 var
+R8061:8061 VFA.ADT <> k:59 var
+R8053:8059 VFA.ADT TreeTable default def
+def 8080:8082 TreeTable set
+R8089:8091 VFA.ADT TreeTable key def
+binder 8085:8085 <> k:61
+R8099:8099 VFA.ADT TreeTable V def
+binder 8095:8095 <> v:62
+R8107:8111 VFA.ADT TreeTable table def
+binder 8103:8103 <> t:63
+R8116:8120 VFA.ADT TreeTable table def
+R8129:8134 VFA.SearchTree <> insert def
+R8140:8140 VFA.ADT <> t:63 var
+R8138:8138 VFA.ADT <> v:62 var
+R8136:8136 VFA.ADT <> k:61 var
+prf 8303:8319 TreeTable get_empty_default
+R8334:8336 VFA.ADT TreeTable key def
+binder 8330:8330 <> k:64
+R8357:8359 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8346:8348 VFA.ADT TreeTable get def
+R8350:8350 VFA.ADT <> k:64 var
+R8352:8356 VFA.ADT TreeTable empty def
+R8360:8366 VFA.ADT TreeTable default def
+R8388:8399 VFA.SearchTree <> lookup_empty thm
+R8388:8399 VFA.SearchTree <> lookup_empty thm
+prf 8420:8431 TreeTable get_set_same
+R8446:8448 VFA.ADT TreeTable key def
+binder 8442:8442 <> k:65
+R8456:8456 VFA.ADT TreeTable V def
+binder 8452:8452 <> v:66
+R8464:8468 VFA.ADT TreeTable table def
+binder 8460:8460 <> t:67
+R8495:8497 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8478:8480 VFA.ADT TreeTable get def
+R8482:8482 VFA.ADT <> k:65 var
+R8485:8487 VFA.ADT TreeTable set def
+R8489:8489 VFA.ADT <> k:65 var
+R8491:8491 VFA.ADT <> v:66 var
+R8493:8493 VFA.ADT <> t:67 var
+R8498:8498 VFA.ADT <> v:66 var
+R8529:8531 VFA.ADT TreeTable get def
+R8534:8536 VFA.ADT TreeTable set def
+R8545:8560 VFA.SearchTree <> lookup_insert_eq thm
+R8545:8560 VFA.SearchTree <> lookup_insert_eq thm
+prf 8581:8593 TreeTable get_set_other
+R8611:8613 VFA.ADT TreeTable key def
+binder 8604:8604 <> k:68
+binder 8606:8607 <> k':69
+R8621:8621 VFA.ADT TreeTable V def
+binder 8617:8617 <> v:70
+R8629:8633 VFA.ADT TreeTable table def
+binder 8625:8625 <> t:71
+R8650:8653 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8644:8647 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R8643:8643 VFA.ADT <> k:68 var
+R8648:8649 VFA.ADT <> k':69 var
+R8672:8674 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8654:8656 VFA.ADT TreeTable get def
+R8658:8659 VFA.ADT <> k':69 var
+R8662:8664 VFA.ADT TreeTable set def
+R8666:8666 VFA.ADT <> k:68 var
+R8668:8668 VFA.ADT <> v:70 var
+R8670:8670 VFA.ADT <> t:71 var
+R8675:8677 VFA.ADT TreeTable get def
+R8679:8680 VFA.ADT <> k':69 var
+R8682:8682 VFA.ADT <> t:71 var
+R8713:8715 VFA.ADT TreeTable get def
+R8718:8720 VFA.ADT TreeTable set def
+R8729:8745 VFA.SearchTree <> lookup_insert_neq thm
+R8729:8745 VFA.SearchTree <> lookup_insert_neq thm
+R8772:8780 VFA.ADT TreeTable <> mod
+modtype 9142:9161 <> ETable_first_attempt
+R9436:9440 VFA.ADT Table <> mod
+ax 9456:9460 ETable_first_attempt bound
+R9467:9470 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9464:9466 VFA.ADT ETable_first_attempt key def
+R9476:9479 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9471:9475 VFA.ADT ETable_first_attempt table defax
+R9480:9483 Coq.Init.Datatypes <> bool ind
+ax 9498:9505 ETable_first_attempt elements
+R9514:9517 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9509:9513 VFA.ADT ETable_first_attempt table defax
+R9518:9521 Coq.Init.Datatypes <> list ind
+R9527:9529 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R9524:9526 VFA.ADT ETable_first_attempt key def
+R9530:9530 VFA.ADT ETable_first_attempt V defax
+ax 9543:9559 ETable_first_attempt elements_complete
+R9575:9577 VFA.ADT ETable_first_attempt key def
+binder 9571:9571 <> k:76
+R9585:9585 VFA.ADT ETable_first_attempt V defax
+binder 9581:9581 <> v:77
+R9593:9597 VFA.ADT ETable_first_attempt table defax
+binder 9589:9589 <> t:78
+R9623:9632 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9616:9618 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9607:9611 VFA.ADT ETable_first_attempt bound defax
+R9613:9613 VFA.ADT <> k:76 var
+R9615:9615 VFA.ADT <> t:78 var
+R9619:9622 Coq.Init.Datatypes <> true constr
+R9644:9653 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9640:9642 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9633:9635 VFA.ADT ETable_first_attempt get defax
+R9637:9637 VFA.ADT <> k:76 var
+R9639:9639 VFA.ADT <> t:78 var
+R9643:9643 VFA.ADT <> v:77 var
+R9654:9655 Coq.Lists.List <> In def
+R9665:9672 VFA.ADT ETable_first_attempt elements defax
+R9674:9674 VFA.ADT <> t:78 var
+R9657:9657 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9659:9660 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9662:9662 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9658:9658 VFA.ADT <> k:76 var
+R9661:9661 VFA.ADT <> v:77 var
+ax 9687:9702 ETable_first_attempt elements_correct
+R9718:9720 VFA.ADT ETable_first_attempt key def
+binder 9714:9714 <> k:81
+R9728:9728 VFA.ADT ETable_first_attempt V defax
+binder 9724:9724 <> v:82
+R9736:9740 VFA.ADT ETable_first_attempt table defax
+binder 9732:9732 <> t:83
+R9772:9781 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9750:9751 Coq.Lists.List <> In def
+R9761:9768 VFA.ADT ETable_first_attempt elements defax
+R9770:9770 VFA.ADT <> t:83 var
+R9753:9753 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9755:9756 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9758:9758 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9754:9754 VFA.ADT <> k:81 var
+R9757:9757 VFA.ADT <> v:82 var
+R9798:9801 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R9791:9793 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9782:9786 VFA.ADT ETable_first_attempt bound defax
+R9788:9788 VFA.ADT <> k:81 var
+R9790:9790 VFA.ADT <> t:83 var
+R9794:9797 Coq.Init.Datatypes <> true constr
+R9809:9811 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9802:9804 VFA.ADT ETable_first_attempt get defax
+R9806:9806 VFA.ADT <> k:81 var
+R9808:9808 VFA.ADT <> t:83 var
+R9812:9812 VFA.ADT <> v:82 var
+R9820:9839 VFA.ADT ETable_first_attempt <> modtype
+R10051:10057 VFA.ADT ValType <> mod
+R10063:10082 VFA.ADT ETable_first_attempt <> mod
+mod 10020:10043 <> TreeETable_first_attempt
+R10179:10187 VFA.ADT TreeTable <> modtype
+R10189:10190 VFA.ADT VT <> modtype
+R10336:10339 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10333:10335 VFA.ADT TreeETable_first_attempt key def
+R10345:10348 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10340:10344 VFA.ADT TreeETable_first_attempt table def
+R10349:10349 VFA.ADT TreeETable_first_attempt V def
+R10327:10329 VFA.ADT TreeETable_first_attempt get def
+def 10366:10370 TreeETable_first_attempt bound
+R10377:10379 VFA.ADT TreeETable_first_attempt key def
+binder 10373:10373 <> k:86
+R10387:10391 VFA.ADT TreeETable_first_attempt table def
+binder 10383:10383 <> t:87
+R10396:10399 Coq.Init.Datatypes <> bool ind
+R10408:10423 VFA.SearchTree <> bound def
+R10427:10427 VFA.ADT <> t:87 var
+R10425:10425 VFA.ADT <> k:86 var
+def 10444:10451 TreeETable_first_attempt elements
+R10458:10462 VFA.ADT TreeETable_first_attempt table def
+binder 10454:10454 <> t:88
+R10467:10470 Coq.Init.Datatypes <> list ind
+R10476:10478 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R10473:10475 VFA.ADT TreeETable_first_attempt key def
+R10479:10479 VFA.ADT TreeETable_first_attempt V def
+R10489:10507 VFA.SearchTree <> elements def
+R10509:10509 VFA.ADT <> t:88 var
+prf 10523:10539 TreeETable_first_attempt elements_complete
+R10555:10557 VFA.ADT TreeETable_first_attempt key def
+binder 10551:10551 <> k:89
+R10565:10565 VFA.ADT TreeETable_first_attempt V def
+binder 10561:10561 <> v:90
+R10573:10577 VFA.ADT TreeETable_first_attempt table def
+binder 10569:10569 <> t:91
+R10603:10612 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10596:10598 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10587:10591 VFA.ADT TreeETable_first_attempt bound def
+R10593:10593 VFA.ADT <> k:89 var
+R10595:10595 VFA.ADT <> t:91 var
+R10599:10602 Coq.Init.Datatypes <> true constr
+R10624:10633 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10620:10622 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10613:10615 VFA.ADT TreeETable_first_attempt get def
+R10617:10617 VFA.ADT <> k:89 var
+R10619:10619 VFA.ADT <> t:91 var
+R10623:10623 VFA.ADT <> v:90 var
+R10634:10635 Coq.Lists.List <> In def
+R10645:10652 VFA.ADT TreeETable_first_attempt elements def
+R10654:10654 VFA.ADT <> t:91 var
+R10637:10637 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10639:10640 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10642:10642 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10638:10638 VFA.ADT <> k:89 var
+R10641:10641 VFA.ADT <> v:90 var
+R10711:10738 VFA.SearchTree <> elements_complete prfax
+R10711:10738 VFA.SearchTree <> elements_complete prfax
+prf 10766:10781 TreeETable_first_attempt elements_correct
+R10797:10799 VFA.ADT TreeETable_first_attempt key def
+binder 10793:10793 <> k:92
+R10807:10807 VFA.ADT TreeETable_first_attempt V def
+binder 10803:10803 <> v:93
+R10815:10819 VFA.ADT TreeETable_first_attempt table def
+binder 10811:10811 <> t:94
+R10851:10860 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10829:10830 Coq.Lists.List <> In def
+R10840:10847 VFA.ADT TreeETable_first_attempt elements def
+R10849:10849 VFA.ADT <> t:94 var
+R10832:10832 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10834:10835 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10837:10837 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10833:10833 VFA.ADT <> k:92 var
+R10836:10836 VFA.ADT <> v:93 var
+R10877:10880 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R10870:10872 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10861:10865 VFA.ADT TreeETable_first_attempt bound def
+R10867:10867 VFA.ADT <> k:92 var
+R10869:10869 VFA.ADT <> t:94 var
+R10873:10876 Coq.Init.Datatypes <> true constr
+R10888:10890 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10881:10883 VFA.ADT TreeETable_first_attempt get def
+R10885:10885 VFA.ADT <> k:92 var
+R10887:10887 VFA.ADT <> t:94 var
+R10891:10891 VFA.ADT <> v:93 var
+R10941:10967 VFA.SearchTree <> elements_correct prfax
+R10941:10967 VFA.SearchTree <> elements_correct prfax
+R10994:11014 VFA.SearchTree <> elements_correct_spec def
+R11138:11161 VFA.ADT TreeETable_first_attempt <> mod
+modtype 11691:11696 <> ETable
+R11710:11714 VFA.ADT Table <> mod
+ax 11730:11735 ETable rep_ok
+R11744:11747 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11739:11743 VFA.ADT ETable table defax
+ax 11766:11770 ETable bound
+R11777:11780 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11774:11776 VFA.ADT ETable key def
+R11786:11789 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11781:11785 VFA.ADT ETable table defax
+R11790:11793 Coq.Init.Datatypes <> bool ind
+ax 11808:11815 ETable elements
+R11824:11827 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11819:11823 VFA.ADT ETable table defax
+R11828:11831 Coq.Init.Datatypes <> list ind
+R11837:11839 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R11834:11836 VFA.ADT ETable key def
+R11840:11840 VFA.ADT ETable V defax
+ax 11912:11919 ETable empty_ok
+R11923:11928 VFA.ADT ETable rep_ok defax
+R11930:11934 VFA.ADT ETable empty defax
+ax 11946:11951 ETable set_ok
+R11967:11969 VFA.ADT ETable key def
+binder 11963:11963 <> k:103
+R11977:11977 VFA.ADT ETable V defax
+binder 11973:11973 <> v:104
+R11985:11989 VFA.ADT ETable table defax
+binder 11981:11981 <> t:105
+R12007:12010 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11999:12004 VFA.ADT ETable rep_ok defax
+R12006:12006 VFA.ADT <> t:105 var
+R12011:12016 VFA.ADT ETable rep_ok defax
+R12019:12021 VFA.ADT ETable set defax
+R12023:12023 VFA.ADT <> k:103 var
+R12025:12025 VFA.ADT <> v:104 var
+R12027:12027 VFA.ADT <> t:105 var
+ax 12080:12090 ETable bound_empty
+R12106:12108 VFA.ADT ETable key def
+binder 12102:12102 <> k:108
+R12131:12133 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12118:12122 VFA.ADT ETable bound defax
+R12124:12124 VFA.ADT <> k:108 var
+R12126:12130 VFA.ADT ETable empty defax
+R12134:12138 Coq.Init.Datatypes <> false constr
+ax 12150:12163 ETable bound_set_same
+R12179:12181 VFA.ADT ETable key def
+binder 12175:12175 <> k:111
+R12189:12189 VFA.ADT ETable V defax
+binder 12185:12185 <> v:112
+R12197:12201 VFA.ADT ETable table defax
+binder 12193:12193 <> t:113
+R12230:12232 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12211:12215 VFA.ADT ETable bound defax
+R12217:12217 VFA.ADT <> k:111 var
+R12220:12222 VFA.ADT ETable set defax
+R12224:12224 VFA.ADT <> k:111 var
+R12226:12226 VFA.ADT <> v:112 var
+R12228:12228 VFA.ADT <> t:113 var
+R12233:12236 Coq.Init.Datatypes <> true constr
+ax 12248:12262 ETable bound_set_other
+R12281:12283 VFA.ADT ETable key def
+binder 12274:12274 <> k:116
+binder 12276:12277 <> k':117
+R12291:12291 VFA.ADT ETable V defax
+binder 12287:12287 <> v:118
+R12299:12303 VFA.ADT ETable table defax
+binder 12295:12295 <> t:119
+R12320:12323 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12314:12317 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R12313:12313 VFA.ADT <> k:116 var
+R12318:12319 VFA.ADT <> k':117 var
+R12344:12346 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12324:12328 VFA.ADT ETable bound defax
+R12330:12331 VFA.ADT <> k':117 var
+R12334:12336 VFA.ADT ETable set defax
+R12338:12338 VFA.ADT <> k:116 var
+R12340:12340 VFA.ADT <> v:118 var
+R12342:12342 VFA.ADT <> t:119 var
+R12347:12351 VFA.ADT ETable bound defax
+R12353:12354 VFA.ADT <> k':117 var
+R12356:12356 VFA.ADT <> t:119 var
+ax 12411:12427 ETable elements_complete
+R12443:12445 VFA.ADT ETable key def
+binder 12439:12439 <> k:122
+R12453:12453 VFA.ADT ETable V defax
+binder 12449:12449 <> v:123
+R12461:12465 VFA.ADT ETable table defax
+binder 12457:12457 <> t:124
+R12483:12492 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12475:12480 VFA.ADT ETable rep_ok defax
+R12482:12482 VFA.ADT <> t:124 var
+R12509:12518 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12502:12504 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12493:12497 VFA.ADT ETable bound defax
+R12499:12499 VFA.ADT <> k:122 var
+R12501:12501 VFA.ADT <> t:124 var
+R12505:12508 Coq.Init.Datatypes <> true constr
+R12530:12539 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12526:12528 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12519:12521 VFA.ADT ETable get defax
+R12523:12523 VFA.ADT <> k:122 var
+R12525:12525 VFA.ADT <> t:124 var
+R12529:12529 VFA.ADT <> v:123 var
+R12540:12541 Coq.Lists.List <> In def
+R12551:12558 VFA.ADT ETable elements defax
+R12560:12560 VFA.ADT <> t:124 var
+R12543:12543 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12545:12546 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12548:12548 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12544:12544 VFA.ADT <> k:122 var
+R12547:12547 VFA.ADT <> v:123 var
+ax 12573:12588 ETable elements_correct
+R12604:12606 VFA.ADT ETable key def
+binder 12600:12600 <> k:127
+R12614:12614 VFA.ADT ETable V defax
+binder 12610:12610 <> v:128
+R12622:12626 VFA.ADT ETable table defax
+binder 12618:12618 <> t:129
+R12644:12653 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12636:12641 VFA.ADT ETable rep_ok defax
+R12643:12643 VFA.ADT <> t:129 var
+R12676:12685 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12654:12655 Coq.Lists.List <> In def
+R12665:12672 VFA.ADT ETable elements defax
+R12674:12674 VFA.ADT <> t:129 var
+R12657:12657 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12659:12660 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12662:12662 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R12658:12658 VFA.ADT <> k:127 var
+R12661:12661 VFA.ADT <> v:128 var
+R12702:12705 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R12695:12697 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12686:12690 VFA.ADT ETable bound defax
+R12692:12692 VFA.ADT <> k:127 var
+R12694:12694 VFA.ADT <> t:129 var
+R12698:12701 Coq.Init.Datatypes <> true constr
+R12713:12715 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12706:12708 VFA.ADT ETable get defax
+R12710:12710 VFA.ADT <> k:127 var
+R12712:12712 VFA.ADT <> t:129 var
+R12716:12716 VFA.ADT <> v:128 var
+R12724:12729 VFA.ADT ETable <> modtype
+R12757:12763 VFA.ADT ValType <> mod
+R12769:12774 VFA.ADT ETable <> mod
+mod 12740:12749 <> TreeETable
+R12788:12796 VFA.ADT TreeTable <> modtype
+R12798:12799 VFA.ADT VT <> modtype
+def 12816:12821 TreeETable rep_ok
+R12828:12832 VFA.ADT TreeETable table def
+binder 12824:12824 <> t:132
+R12849:12851 VFA.SearchTree <> BST ind
+R12853:12853 VFA.ADT <> t:132 var
+def 12870:12874 TreeETable bound
+R12881:12883 VFA.ADT TreeETable key def
+binder 12877:12877 <> k:133
+R12891:12895 VFA.ADT TreeETable table def
+binder 12887:12887 <> t:134
+R12900:12903 Coq.Init.Datatypes <> bool ind
+R12912:12927 VFA.SearchTree <> bound def
+R12931:12931 VFA.ADT <> t:134 var
+R12929:12929 VFA.ADT <> k:133 var
+def 12948:12955 TreeETable elements
+R12962:12966 VFA.ADT TreeETable table def
+binder 12958:12958 <> t:135
+R12971:12974 Coq.Init.Datatypes <> list ind
+R12980:12982 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R12977:12979 VFA.ADT TreeETable key def
+R12983:12983 VFA.ADT TreeETable V def
+R12993:13011 VFA.SearchTree <> elements def
+R13013:13013 VFA.ADT <> t:135 var
+prf 13027:13034 TreeETable empty_ok
+R13038:13043 VFA.ADT TreeETable rep_ok def
+R13045:13049 VFA.ADT TreeETable empty def
+R13071:13084 VFA.SearchTree <> empty_tree_BST prfax
+R13071:13084 VFA.SearchTree <> empty_tree_BST prfax
+prf 13105:13110 TreeETable set_ok
+R13126:13128 VFA.ADT TreeETable key def
+binder 13122:13122 <> k:136
+R13136:13136 VFA.ADT TreeETable V def
+binder 13132:13132 <> v:137
+R13144:13148 VFA.ADT TreeETable table def
+binder 13140:13140 <> t:138
+R13166:13169 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13158:13163 VFA.ADT TreeETable rep_ok def
+R13165:13165 VFA.ADT <> t:138 var
+R13170:13175 VFA.ADT TreeETable rep_ok def
+R13178:13180 VFA.ADT TreeETable set def
+R13182:13182 VFA.ADT <> k:136 var
+R13184:13184 VFA.ADT <> v:137 var
+R13186:13186 VFA.ADT <> t:138 var
+R13209:13218 VFA.SearchTree <> insert_BST prfax
+R13209:13218 VFA.SearchTree <> insert_BST prfax
+prf 13239:13249 TreeETable bound_empty
+R13265:13267 VFA.ADT TreeETable key def
+binder 13261:13261 <> k:139
+R13290:13292 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13277:13281 VFA.ADT TreeETable bound def
+R13283:13283 VFA.ADT <> k:139 var
+R13285:13289 VFA.ADT TreeETable empty def
+R13293:13297 Coq.Init.Datatypes <> false constr
+prf 13344:13357 TreeETable bound_set_same
+R13373:13375 VFA.ADT TreeETable key def
+binder 13369:13369 <> k:140
+R13383:13383 VFA.ADT TreeETable V def
+binder 13379:13379 <> v:141
+R13391:13395 VFA.ADT TreeETable table def
+binder 13387:13387 <> t:142
+R13424:13426 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13405:13409 VFA.ADT TreeETable bound def
+R13411:13411 VFA.ADT <> k:140 var
+R13414:13416 VFA.ADT TreeETable set def
+R13418:13418 VFA.ADT <> k:140 var
+R13420:13420 VFA.ADT <> v:141 var
+R13422:13422 VFA.ADT <> t:142 var
+R13427:13430 Coq.Init.Datatypes <> true constr
+R13467:13471 VFA.ADT TreeETable bound def
+R13474:13476 VFA.ADT TreeETable set def
+prf 13517:13531 TreeETable bound_set_other
+R13550:13552 VFA.ADT TreeETable key def
+binder 13543:13543 <> k:143
+binder 13545:13546 <> k':144
+R13560:13560 VFA.ADT TreeETable V def
+binder 13556:13556 <> v:145
+R13568:13572 VFA.ADT TreeETable table def
+binder 13564:13564 <> t:146
+R13589:13592 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13583:13586 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R13582:13582 VFA.ADT <> k:143 var
+R13587:13588 VFA.ADT <> k':144 var
+R13613:13615 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13593:13597 VFA.ADT TreeETable bound def
+R13599:13600 VFA.ADT <> k':144 var
+R13603:13605 VFA.ADT TreeETable set def
+R13607:13607 VFA.ADT <> k:143 var
+R13609:13609 VFA.ADT <> v:145 var
+R13611:13611 VFA.ADT <> t:146 var
+R13616:13620 VFA.ADT TreeETable bound def
+R13622:13623 VFA.ADT <> k':144 var
+R13625:13625 VFA.ADT <> t:146 var
+R13670:13674 VFA.ADT TreeETable bound def
+R13677:13679 VFA.ADT TreeETable set def
+prf 13720:13736 TreeETable elements_complete
+R13752:13754 VFA.ADT TreeETable key def
+binder 13748:13748 <> k:147
+R13762:13762 VFA.ADT TreeETable V def
+binder 13758:13758 <> v:148
+R13770:13774 VFA.ADT TreeETable table def
+binder 13766:13766 <> t:149
+R13792:13801 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13784:13789 VFA.ADT TreeETable rep_ok def
+R13791:13791 VFA.ADT <> t:149 var
+R13818:13827 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13811:13813 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13802:13806 VFA.ADT TreeETable bound def
+R13808:13808 VFA.ADT <> k:147 var
+R13810:13810 VFA.ADT <> t:149 var
+R13814:13817 Coq.Init.Datatypes <> true constr
+R13839:13848 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13835:13837 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13828:13830 VFA.ADT TreeETable get def
+R13832:13832 VFA.ADT <> k:147 var
+R13834:13834 VFA.ADT <> t:149 var
+R13838:13838 VFA.ADT <> v:148 var
+R13849:13850 Coq.Lists.List <> In def
+R13860:13867 VFA.ADT TreeETable elements def
+R13869:13869 VFA.ADT <> t:149 var
+R13852:13852 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R13854:13855 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R13857:13857 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R13853:13853 VFA.ADT <> k:147 var
+R13856:13856 VFA.ADT <> v:148 var
+R13930:13957 VFA.SearchTree <> elements_complete prfax
+R13930:13957 VFA.SearchTree <> elements_complete prfax
+R13984:14005 VFA.SearchTree <> elements_complete_spec def
+prf 14072:14087 TreeETable elements_correct
+R14103:14105 VFA.ADT TreeETable key def
+binder 14099:14099 <> k:150
+R14113:14113 VFA.ADT TreeETable V def
+binder 14109:14109 <> v:151
+R14121:14125 VFA.ADT TreeETable table def
+binder 14117:14117 <> t:152
+R14143:14152 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14135:14140 VFA.ADT TreeETable rep_ok def
+R14142:14142 VFA.ADT <> t:152 var
+R14175:14184 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14153:14154 Coq.Lists.List <> In def
+R14164:14171 VFA.ADT TreeETable elements def
+R14173:14173 VFA.ADT <> t:152 var
+R14156:14156 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R14158:14159 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R14161:14161 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R14157:14157 VFA.ADT <> k:150 var
+R14160:14160 VFA.ADT <> v:151 var
+R14201:14204 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14194:14196 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14185:14189 VFA.ADT TreeETable bound def
+R14191:14191 VFA.ADT <> k:150 var
+R14193:14193 VFA.ADT <> t:152 var
+R14197:14200 Coq.Init.Datatypes <> true constr
+R14212:14214 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14205:14207 VFA.ADT TreeETable get def
+R14209:14209 VFA.ADT <> k:150 var
+R14211:14211 VFA.ADT <> t:152 var
+R14215:14215 VFA.ADT <> v:151 var
+R14279:14305 VFA.SearchTree <> elements_correct prfax
+R14279:14305 VFA.SearchTree <> elements_correct prfax
+R14331:14351 VFA.SearchTree <> elements_correct_spec def
+R14410:14419 VFA.ADT TreeETable <> mod
+mod 14464:14486 <> StringTreeETableExample
+R14519:14528 VFA.ADT TreeETable <> modtype
+R14530:14538 VFA.ADT StringVal <> modtype
+mod 14499:14514 <> StringTreeETableExample.StringTreeETable
+R14550:14565 VFA.ADT StringTreeETableExample.StringTreeETable <> mod
+def 14606:14608 StringTreeETableExample ex1
+R14616:14617 Coq.Lists.List <> In def
+R14629:14636 VFA.ADT StringTreeETableExample elements def
+R14639:14641 VFA.ADT StringTreeETableExample set def
+R14650:14652 VFA.ADT StringTreeETableExample set def
+R14660:14664 VFA.ADT StringTreeETableExample empty def
+R14619:14619 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R14621:14622 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R14626:14626 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R14689:14705 VFA.ADT StringTreeETableExample elements_complete thm
+R14725:14732 VFA.ADT StringTreeETableExample empty_ok thm
+R14735:14740 VFA.ADT StringTreeETableExample set_ok thm
+R14743:14756 VFA.ADT StringTreeETableExample bound_set_same thm
+R14759:14770 VFA.ADT StringTreeETableExample get_set_same thm
+R14689:14705 VFA.ADT StringTreeETableExample elements_complete thm
+R14725:14732 VFA.ADT StringTreeETableExample empty_ok thm
+R14725:14732 VFA.ADT StringTreeETableExample empty_ok thm
+R14725:14732 VFA.ADT StringTreeETableExample empty_ok thm
+R14735:14740 VFA.ADT StringTreeETableExample set_ok thm
+R14743:14756 VFA.ADT StringTreeETableExample bound_set_same thm
+R14759:14770 VFA.ADT StringTreeETableExample get_set_same thm
+R14735:14740 VFA.ADT StringTreeETableExample set_ok thm
+R14743:14756 VFA.ADT StringTreeETableExample bound_set_same thm
+R14759:14770 VFA.ADT StringTreeETableExample get_set_same thm
+R14735:14740 VFA.ADT StringTreeETableExample set_ok thm
+R14743:14756 VFA.ADT StringTreeETableExample bound_set_same thm
+R14759:14770 VFA.ADT StringTreeETableExample get_set_same thm
+R14785:14807 VFA.ADT StringTreeETableExample <> mod
+def 15225:15240 <> exposed_trees_ex
+R15307:15309 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15247:15290 VFA.ADT <> get def
+R15295:15295 VFA.SearchTree <> T constr
+R15305:15305 VFA.SearchTree <> E constr
+R15297:15297 VFA.SearchTree <> E constr
+R15339:15382 VFA.ADT <> get def
+R16077:16083 VFA.ADT ValType <> mod
+R16088:16093 VFA.ADT ETable <> mod
+mod 16043:16069 <> TreeETableFullyEncapsulated
+R16106:16114 VFA.ADT TreeTable <> modtype
+R16116:16117 VFA.ADT VT <> modtype
+def 16134:16139 TreeETableFullyEncapsulated rep_ok
+R16146:16150 VFA.ADT TreeETableFullyEncapsulated table def
+binder 16142:16142 <> t:153
+R16167:16169 VFA.SearchTree <> BST ind
+R16171:16171 VFA.ADT <> t:153 var
+def 16188:16192 TreeETableFullyEncapsulated bound
+R16199:16201 VFA.ADT TreeETableFullyEncapsulated key def
+binder 16195:16195 <> k:154
+R16209:16213 VFA.ADT TreeETableFullyEncapsulated table def
+binder 16205:16205 <> t:155
+R16218:16221 Coq.Init.Datatypes <> bool ind
+R16230:16245 VFA.SearchTree <> bound def
+R16249:16249 VFA.ADT <> t:155 var
+R16247:16247 VFA.ADT <> k:154 var
+def 16266:16273 TreeETableFullyEncapsulated elements
+R16280:16284 VFA.ADT TreeETableFullyEncapsulated table def
+binder 16276:16276 <> t:156
+R16289:16292 Coq.Init.Datatypes <> list ind
+R16298:16300 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R16295:16297 VFA.ADT TreeETableFullyEncapsulated key def
+R16301:16301 VFA.ADT TreeETableFullyEncapsulated V def
+R16311:16329 VFA.SearchTree <> elements def
+R16331:16331 VFA.ADT <> t:156 var
+prf 16345:16352 TreeETableFullyEncapsulated empty_ok
+R16356:16361 VFA.ADT TreeETableFullyEncapsulated rep_ok def
+R16363:16367 VFA.ADT TreeETableFullyEncapsulated empty def
+R16389:16402 VFA.SearchTree <> empty_tree_BST prfax
+R16389:16402 VFA.SearchTree <> empty_tree_BST prfax
+prf 16423:16428 TreeETableFullyEncapsulated set_ok
+R16444:16446 VFA.ADT TreeETableFullyEncapsulated key def
+binder 16440:16440 <> k:157
+R16454:16454 VFA.ADT TreeETableFullyEncapsulated V def
+binder 16450:16450 <> v:158
+R16462:16466 VFA.ADT TreeETableFullyEncapsulated table def
+binder 16458:16458 <> t:159
+R16484:16487 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16476:16481 VFA.ADT TreeETableFullyEncapsulated rep_ok def
+R16483:16483 VFA.ADT <> t:159 var
+R16488:16493 VFA.ADT TreeETableFullyEncapsulated rep_ok def
+R16496:16498 VFA.ADT TreeETableFullyEncapsulated set def
+R16500:16500 VFA.ADT <> k:157 var
+R16502:16502 VFA.ADT <> v:158 var
+R16504:16504 VFA.ADT <> t:159 var
+R16527:16536 VFA.SearchTree <> insert_BST prfax
+R16527:16536 VFA.SearchTree <> insert_BST prfax
+prf 16557:16567 TreeETableFullyEncapsulated bound_empty
+R16583:16585 VFA.ADT TreeETableFullyEncapsulated key def
+binder 16579:16579 <> k:160
+R16608:16610 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16595:16599 VFA.ADT TreeETableFullyEncapsulated bound def
+R16601:16601 VFA.ADT <> k:160 var
+R16603:16607 VFA.ADT TreeETableFullyEncapsulated empty def
+R16611:16615 Coq.Init.Datatypes <> false constr
+prf 16662:16675 TreeETableFullyEncapsulated bound_set_same
+R16691:16693 VFA.ADT TreeETableFullyEncapsulated key def
+binder 16687:16687 <> k:161
+R16701:16701 VFA.ADT TreeETableFullyEncapsulated V def
+binder 16697:16697 <> v:162
+R16709:16713 VFA.ADT TreeETableFullyEncapsulated table def
+binder 16705:16705 <> t:163
+R16742:16744 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16723:16727 VFA.ADT TreeETableFullyEncapsulated bound def
+R16729:16729 VFA.ADT <> k:161 var
+R16732:16734 VFA.ADT TreeETableFullyEncapsulated set def
+R16736:16736 VFA.ADT <> k:161 var
+R16738:16738 VFA.ADT <> v:162 var
+R16740:16740 VFA.ADT <> t:163 var
+R16745:16748 Coq.Init.Datatypes <> true constr
+R16785:16789 VFA.ADT TreeETableFullyEncapsulated bound def
+R16792:16794 VFA.ADT TreeETableFullyEncapsulated set def
+prf 16835:16849 TreeETableFullyEncapsulated bound_set_other
+R16868:16870 VFA.ADT TreeETableFullyEncapsulated key def
+binder 16861:16861 <> k:164
+binder 16863:16864 <> k':165
+R16878:16878 VFA.ADT TreeETableFullyEncapsulated V def
+binder 16874:16874 <> v:166
+R16886:16890 VFA.ADT TreeETableFullyEncapsulated table def
+binder 16882:16882 <> t:167
+R16907:16910 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16901:16904 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R16900:16900 VFA.ADT <> k:164 var
+R16905:16906 VFA.ADT <> k':165 var
+R16931:16933 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16911:16915 VFA.ADT TreeETableFullyEncapsulated bound def
+R16917:16918 VFA.ADT <> k':165 var
+R16921:16923 VFA.ADT TreeETableFullyEncapsulated set def
+R16925:16925 VFA.ADT <> k:164 var
+R16927:16927 VFA.ADT <> v:166 var
+R16929:16929 VFA.ADT <> t:167 var
+R16934:16938 VFA.ADT TreeETableFullyEncapsulated bound def
+R16940:16941 VFA.ADT <> k':165 var
+R16943:16943 VFA.ADT <> t:167 var
+R16988:16992 VFA.ADT TreeETableFullyEncapsulated bound def
+R16995:16997 VFA.ADT TreeETableFullyEncapsulated set def
+prf 17038:17054 TreeETableFullyEncapsulated elements_complete
+R17070:17072 VFA.ADT TreeETableFullyEncapsulated key def
+binder 17066:17066 <> k:168
+R17080:17080 VFA.ADT TreeETableFullyEncapsulated V def
+binder 17076:17076 <> v:169
+R17088:17092 VFA.ADT TreeETableFullyEncapsulated table def
+binder 17084:17084 <> t:170
+R17110:17119 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17102:17107 VFA.ADT TreeETableFullyEncapsulated rep_ok def
+R17109:17109 VFA.ADT <> t:170 var
+R17136:17145 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17129:17131 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17120:17124 VFA.ADT TreeETableFullyEncapsulated bound def
+R17126:17126 VFA.ADT <> k:168 var
+R17128:17128 VFA.ADT <> t:170 var
+R17132:17135 Coq.Init.Datatypes <> true constr
+R17157:17166 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17153:17155 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17146:17148 VFA.ADT TreeETableFullyEncapsulated get def
+R17150:17150 VFA.ADT <> k:168 var
+R17152:17152 VFA.ADT <> t:170 var
+R17156:17156 VFA.ADT <> v:169 var
+R17167:17168 Coq.Lists.List <> In def
+R17178:17185 VFA.ADT TreeETableFullyEncapsulated elements def
+R17187:17187 VFA.ADT <> t:170 var
+R17170:17170 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17172:17173 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17175:17175 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17171:17171 VFA.ADT <> k:168 var
+R17174:17174 VFA.ADT <> v:169 var
+R17248:17275 VFA.SearchTree <> elements_complete prfax
+R17248:17275 VFA.SearchTree <> elements_complete prfax
+R17302:17323 VFA.SearchTree <> elements_complete_spec def
+prf 17390:17405 TreeETableFullyEncapsulated elements_correct
+R17421:17423 VFA.ADT TreeETableFullyEncapsulated key def
+binder 17417:17417 <> k:171
+R17431:17431 VFA.ADT TreeETableFullyEncapsulated V def
+binder 17427:17427 <> v:172
+R17439:17443 VFA.ADT TreeETableFullyEncapsulated table def
+binder 17435:17435 <> t:173
+R17461:17470 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17453:17458 VFA.ADT TreeETableFullyEncapsulated rep_ok def
+R17460:17460 VFA.ADT <> t:173 var
+R17493:17502 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17471:17472 Coq.Lists.List <> In def
+R17482:17489 VFA.ADT TreeETableFullyEncapsulated elements def
+R17491:17491 VFA.ADT <> t:173 var
+R17474:17474 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17476:17477 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17479:17479 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17475:17475 VFA.ADT <> k:171 var
+R17478:17478 VFA.ADT <> v:172 var
+R17519:17522 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17512:17514 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17503:17507 VFA.ADT TreeETableFullyEncapsulated bound def
+R17509:17509 VFA.ADT <> k:171 var
+R17511:17511 VFA.ADT <> t:173 var
+R17515:17518 Coq.Init.Datatypes <> true constr
+R17530:17532 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17523:17525 VFA.ADT TreeETableFullyEncapsulated get def
+R17527:17527 VFA.ADT <> k:171 var
+R17529:17529 VFA.ADT <> t:173 var
+R17533:17533 VFA.ADT <> v:172 var
+R17597:17623 VFA.SearchTree <> elements_correct prfax
+R17597:17623 VFA.SearchTree <> elements_correct prfax
+R17649:17669 VFA.SearchTree <> elements_correct_spec def
+R17728:17754 VFA.ADT TreeETableFullyEncapsulated <> mod
+mod 17837:17861 <> OverlyEncapsulatedExample
+R17911:17937 VFA.ADT TreeETableFullyEncapsulated <> modtype
+R17939:17947 VFA.ADT StringVal <> modtype
+mod 17874:17906 <> OverlyEncapsulatedExample.StringTreeETableFullyEncapsulated
+R17959:17991 VFA.ADT OverlyEncapsulatedExample.StringTreeETableFullyEncapsulated <> mod
+def 18037:18039 OverlyEncapsulatedExample ex1
+R18054:18056 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18043:18045 VFA.ADT OverlyEncapsulatedExample get defax
+R18049:18053 VFA.ADT OverlyEncapsulatedExample empty defax
+R18125:18149 VFA.ADT OverlyEncapsulatedExample <> mod
+modtype 19252:19262 <> SimpleTable
+ax 19277:19279 SimpleTable key
+ax 19301:19301 SimpleTable V
+ax 19323:19329 SimpleTable default
+R19333:19333 VFA.ADT SimpleTable V defax
+ax 19348:19352 SimpleTable table
+R19428:19438 VFA.ADT SimpleTable <> modtype
+R19470:19480 VFA.ADT SimpleTable <> mod
+mod 19449:19466 <> SimpleStringTable1
+def 19496:19498 SimpleStringTable1 key
+R19503:19505 Coq.Init.Datatypes <> nat ind
+def 19521:19521 SimpleStringTable1 V
+R19526:19531 Coq.Strings.String <> string ind
+def 19547:19553 SimpleStringTable1 default
+R19557:19562 Coq.Strings.String <> string ind
+def 19584:19588 SimpleStringTable1 table
+R19593:19596 VFA.SearchTree <> tree ind
+R19598:19598 VFA.ADT SimpleStringTable1 V def
+R19605:19622 VFA.ADT SimpleStringTable1 <> mod
+R19706:19716 VFA.ADT SimpleTable <> mod
+R19739:19744 Coq.Strings.String <> string ind
+modtype 19690:19701 <> SimpleTable2
+R19776:19787 VFA.ADT SimpleTable2 <> mod
+mod 19755:19772 <> SimpleStringTable2
+def 19803:19805 SimpleStringTable2 key
+R19810:19812 Coq.Init.Datatypes <> nat ind
+def 19828:19828 SimpleStringTable2 V
+R19833:19838 Coq.Strings.String <> string ind
+def 19854:19860 SimpleStringTable2 default
+R19864:19869 Coq.Strings.String <> string ind
+def 19891:19895 SimpleStringTable2 table
+R19900:19903 VFA.SearchTree <> tree ind
+R19905:19905 VFA.ADT SimpleStringTable2 V def
+R19912:19929 VFA.ADT SimpleStringTable2 <> mod
+R20073:20083 VFA.ADT SimpleTable <> mod
+R20108:20113 Coq.Strings.String <> string ind
+modtype 20057:20068 <> SimpleTable3
+R20184:20195 VFA.ADT SimpleTable3 <> mod
+mod 20163:20180 <> SimpleStringTable3
+def 20211:20213 SimpleStringTable3 key
+R20218:20220 Coq.Init.Datatypes <> nat ind
+def 20236:20236 SimpleStringTable3 V
+R20241:20246 Coq.Strings.String <> string ind
+def 20262:20268 SimpleStringTable3 default
+R20272:20277 Coq.Strings.String <> string ind
+def 20299:20303 SimpleStringTable3 table
+R20308:20311 VFA.SearchTree <> tree ind
+R20313:20313 VFA.ADT SimpleStringTable3 V def
+R20320:20337 VFA.ADT SimpleStringTable3 <> mod
+R20605:20611 VFA.ADT ValType <> mod
+R20617:20622 VFA.ADT ETable <> mod
+R20645:20648 VFA.ADT VT V defax
+R20677:20686 VFA.ADT VT default defax
+mod 20576:20597 <> TreeETableEncapsulated
+R20701:20709 VFA.ADT TreeTable <> modtype
+R20711:20712 VFA.ADT VT <> modtype
+def 20729:20734 TreeETableEncapsulated rep_ok
+R20741:20745 VFA.ADT TreeETableEncapsulated table def
+binder 20737:20737 <> t:182
+R20762:20764 VFA.SearchTree <> BST ind
+R20766:20766 VFA.ADT <> t:182 var
+def 20783:20787 TreeETableEncapsulated bound
+R20794:20796 VFA.ADT TreeETableEncapsulated key def
+binder 20790:20790 <> k:183
+R20804:20808 VFA.ADT TreeETableEncapsulated table def
+binder 20800:20800 <> t:184
+R20813:20816 Coq.Init.Datatypes <> bool ind
+R20825:20840 VFA.SearchTree <> bound def
+R20844:20844 VFA.ADT <> t:184 var
+R20842:20842 VFA.ADT <> k:183 var
+def 20861:20868 TreeETableEncapsulated elements
+R20875:20879 VFA.ADT TreeETableEncapsulated table def
+binder 20871:20871 <> t:185
+R20884:20887 Coq.Init.Datatypes <> list ind
+R20893:20895 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R20890:20892 VFA.ADT TreeETableEncapsulated key def
+R20896:20896 VFA.ADT TreeETableEncapsulated V def
+R20906:20924 VFA.SearchTree <> elements def
+R20926:20926 VFA.ADT <> t:185 var
+prf 20940:20947 TreeETableEncapsulated empty_ok
+R20951:20956 VFA.ADT TreeETableEncapsulated rep_ok def
+R20958:20962 VFA.ADT TreeETableEncapsulated empty def
+R20984:20997 VFA.SearchTree <> empty_tree_BST prfax
+R20984:20997 VFA.SearchTree <> empty_tree_BST prfax
+prf 21018:21023 TreeETableEncapsulated set_ok
+R21039:21041 VFA.ADT TreeETableEncapsulated key def
+binder 21035:21035 <> k:186
+R21049:21049 VFA.ADT TreeETableEncapsulated V def
+binder 21045:21045 <> v:187
+R21057:21061 VFA.ADT TreeETableEncapsulated table def
+binder 21053:21053 <> t:188
+R21079:21082 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21071:21076 VFA.ADT TreeETableEncapsulated rep_ok def
+R21078:21078 VFA.ADT <> t:188 var
+R21083:21088 VFA.ADT TreeETableEncapsulated rep_ok def
+R21091:21093 VFA.ADT TreeETableEncapsulated set def
+R21095:21095 VFA.ADT <> k:186 var
+R21097:21097 VFA.ADT <> v:187 var
+R21099:21099 VFA.ADT <> t:188 var
+R21122:21131 VFA.SearchTree <> insert_BST prfax
+R21122:21131 VFA.SearchTree <> insert_BST prfax
+prf 21152:21162 TreeETableEncapsulated bound_empty
+R21178:21180 VFA.ADT TreeETableEncapsulated key def
+binder 21174:21174 <> k:189
+R21203:21205 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21190:21194 VFA.ADT TreeETableEncapsulated bound def
+R21196:21196 VFA.ADT <> k:189 var
+R21198:21202 VFA.ADT TreeETableEncapsulated empty def
+R21206:21210 Coq.Init.Datatypes <> false constr
+prf 21257:21270 TreeETableEncapsulated bound_set_same
+R21286:21288 VFA.ADT TreeETableEncapsulated key def
+binder 21282:21282 <> k:190
+R21296:21296 VFA.ADT TreeETableEncapsulated V def
+binder 21292:21292 <> v:191
+R21304:21308 VFA.ADT TreeETableEncapsulated table def
+binder 21300:21300 <> t:192
+R21337:21339 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21318:21322 VFA.ADT TreeETableEncapsulated bound def
+R21324:21324 VFA.ADT <> k:190 var
+R21327:21329 VFA.ADT TreeETableEncapsulated set def
+R21331:21331 VFA.ADT <> k:190 var
+R21333:21333 VFA.ADT <> v:191 var
+R21335:21335 VFA.ADT <> t:192 var
+R21340:21343 Coq.Init.Datatypes <> true constr
+R21380:21384 VFA.ADT TreeETableEncapsulated bound def
+R21387:21389 VFA.ADT TreeETableEncapsulated set def
+prf 21430:21444 TreeETableEncapsulated bound_set_other
+R21463:21465 VFA.ADT TreeETableEncapsulated key def
+binder 21456:21456 <> k:193
+binder 21458:21459 <> k':194
+R21473:21473 VFA.ADT TreeETableEncapsulated V def
+binder 21469:21469 <> v:195
+R21481:21485 VFA.ADT TreeETableEncapsulated table def
+binder 21477:21477 <> t:196
+R21502:21505 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21496:21499 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R21495:21495 VFA.ADT <> k:193 var
+R21500:21501 VFA.ADT <> k':194 var
+R21526:21528 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21506:21510 VFA.ADT TreeETableEncapsulated bound def
+R21512:21513 VFA.ADT <> k':194 var
+R21516:21518 VFA.ADT TreeETableEncapsulated set def
+R21520:21520 VFA.ADT <> k:193 var
+R21522:21522 VFA.ADT <> v:195 var
+R21524:21524 VFA.ADT <> t:196 var
+R21529:21533 VFA.ADT TreeETableEncapsulated bound def
+R21535:21536 VFA.ADT <> k':194 var
+R21538:21538 VFA.ADT <> t:196 var
+R21583:21587 VFA.ADT TreeETableEncapsulated bound def
+R21590:21592 VFA.ADT TreeETableEncapsulated set def
+prf 21633:21649 TreeETableEncapsulated elements_complete
+R21665:21667 VFA.ADT TreeETableEncapsulated key def
+binder 21661:21661 <> k:197
+R21675:21675 VFA.ADT TreeETableEncapsulated V def
+binder 21671:21671 <> v:198
+R21683:21687 VFA.ADT TreeETableEncapsulated table def
+binder 21679:21679 <> t:199
+R21705:21714 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21697:21702 VFA.ADT TreeETableEncapsulated rep_ok def
+R21704:21704 VFA.ADT <> t:199 var
+R21731:21740 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21724:21726 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21715:21719 VFA.ADT TreeETableEncapsulated bound def
+R21721:21721 VFA.ADT <> k:197 var
+R21723:21723 VFA.ADT <> t:199 var
+R21727:21730 Coq.Init.Datatypes <> true constr
+R21752:21761 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21748:21750 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21741:21743 VFA.ADT TreeETableEncapsulated get def
+R21745:21745 VFA.ADT <> k:197 var
+R21747:21747 VFA.ADT <> t:199 var
+R21751:21751 VFA.ADT <> v:198 var
+R21762:21763 Coq.Lists.List <> In def
+R21773:21780 VFA.ADT TreeETableEncapsulated elements def
+R21782:21782 VFA.ADT <> t:199 var
+R21765:21765 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21767:21768 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21770:21770 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21766:21766 VFA.ADT <> k:197 var
+R21769:21769 VFA.ADT <> v:198 var
+R21843:21870 VFA.SearchTree <> elements_complete prfax
+R21843:21870 VFA.SearchTree <> elements_complete prfax
+R21897:21918 VFA.SearchTree <> elements_complete_spec def
+prf 21985:22000 TreeETableEncapsulated elements_correct
+R22016:22018 VFA.ADT TreeETableEncapsulated key def
+binder 22012:22012 <> k:200
+R22026:22026 VFA.ADT TreeETableEncapsulated V def
+binder 22022:22022 <> v:201
+R22034:22038 VFA.ADT TreeETableEncapsulated table def
+binder 22030:22030 <> t:202
+R22056:22065 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22048:22053 VFA.ADT TreeETableEncapsulated rep_ok def
+R22055:22055 VFA.ADT <> t:202 var
+R22088:22097 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22066:22067 Coq.Lists.List <> In def
+R22077:22084 VFA.ADT TreeETableEncapsulated elements def
+R22086:22086 VFA.ADT <> t:202 var
+R22069:22069 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22071:22072 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22074:22074 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22070:22070 VFA.ADT <> k:200 var
+R22073:22073 VFA.ADT <> v:201 var
+R22114:22117 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22107:22109 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22098:22102 VFA.ADT TreeETableEncapsulated bound def
+R22104:22104 VFA.ADT <> k:200 var
+R22106:22106 VFA.ADT <> t:202 var
+R22110:22113 Coq.Init.Datatypes <> true constr
+R22125:22127 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22118:22120 VFA.ADT TreeETableEncapsulated get def
+R22122:22122 VFA.ADT <> k:200 var
+R22124:22124 VFA.ADT <> t:202 var
+R22128:22128 VFA.ADT <> v:201 var
+R22192:22218 VFA.SearchTree <> elements_correct prfax
+R22192:22218 VFA.SearchTree <> elements_correct prfax
+R22244:22264 VFA.SearchTree <> elements_correct_spec def
+R22323:22344 VFA.ADT TreeETableEncapsulated <> mod
+mod 22355:22379 <> NicelyEncapsulatedExample
+R22424:22445 VFA.ADT TreeETableEncapsulated <> modtype
+R22447:22455 VFA.ADT StringVal <> modtype
+mod 22392:22419 <> NicelyEncapsulatedExample.StringTreeETableEncapsulated
+R22467:22494 VFA.ADT NicelyEncapsulatedExample.StringTreeETableEncapsulated <> mod
+def 22535:22537 NicelyEncapsulatedExample ex1
+R22552:22554 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22541:22543 VFA.ADT NicelyEncapsulatedExample get defax
+R22547:22551 VFA.ADT NicelyEncapsulatedExample empty defax
+R22739:22755 VFA.ADT NicelyEncapsulatedExample get_empty_default prfax
+R22739:22755 VFA.ADT NicelyEncapsulatedExample get_empty_default prfax
+def 22877:22879 NicelyEncapsulatedExample ex2
+R22902:22904 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22883:22885 VFA.ADT NicelyEncapsulatedExample get defax
+R22890:22890 VFA.SearchTree <> T constr
+R22900:22900 VFA.SearchTree <> E constr
+R22892:22892 VFA.SearchTree <> E constr
+R22914:22938 VFA.ADT NicelyEncapsulatedExample <> mod
+def 24386:24395 <> map_update
+binder 24398:24398 <> V:203
+R24424:24426 VFA.SearchTree <> key def
+binder 24420:24420 <> k:204
+R24434:24434 VFA.ADT <> V:203 var
+binder 24430:24430 <> v:205
+R24442:24452 VFA.Maps <> partial_map def
+R24454:24454 VFA.ADT <> V:203 var
+binder 24438:24438 <> m:206
+R24459:24469 VFA.Maps <> partial_map def
+R24471:24471 VFA.ADT <> V:203 var
+R24478:24483 VFA.Maps <> update def
+R24489:24489 VFA.ADT <> v:205 var
+R24487:24487 VFA.ADT <> k:204 var
+R24485:24485 VFA.ADT <> m:206 var
+def 24504:24511 <> map_find
+binder 24514:24514 <> V:207
+R24528:24531 VFA.SearchTree <> find def
+R24533:24533 VFA.ADT <> V:207 var
+def 24548:24556 <> empty_map
+binder 24559:24559 <> V:208
+R24573:24582 VFA.Maps <> empty def
+R24584:24584 VFA.ADT <> V:208 var
+modtype 24746:24754 <> ETableAbs
+ax 24770:24774 ETableAbs table
+def 24797:24799 ETableAbs key
+R24804:24806 Coq.Init.Datatypes <> nat ind
+ax 24821:24821 ETableAbs V
+ax 24843:24849 ETableAbs default
+R24853:24853 VFA.ADT ETableAbs V defax
+ax 24869:24873 ETableAbs empty
+R24877:24881 VFA.ADT ETableAbs table defax
+ax 24896:24898 ETableAbs get
+R24905:24908 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24902:24904 VFA.ADT ETableAbs key def
+R24914:24917 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24909:24913 VFA.ADT ETableAbs table defax
+R24918:24918 VFA.ADT ETableAbs V defax
+ax 24933:24935 ETableAbs set
+R24942:24945 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24939:24941 VFA.ADT ETableAbs key def
+R24947:24950 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24946:24946 VFA.ADT ETableAbs V defax
+R24956:24959 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24951:24955 VFA.ADT ETableAbs table defax
+R24960:24964 VFA.ADT ETableAbs table defax
+ax 24979:24983 ETableAbs bound
+R24990:24993 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24987:24989 VFA.ADT ETableAbs key def
+R24999:25002 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24994:24998 VFA.ADT ETableAbs table defax
+R25003:25006 Coq.Init.Datatypes <> bool ind
+ax 25021:25028 ETableAbs elements
+R25037:25040 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25032:25036 VFA.ADT ETableAbs table defax
+R25041:25044 Coq.Init.Datatypes <> list ind
+R25050:25052 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R25047:25049 VFA.ADT ETableAbs key def
+R25053:25053 VFA.ADT ETableAbs V defax
+ax 25070:25072 ETableAbs Abs
+R25081:25084 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25076:25080 VFA.ADT ETableAbs table defax
+R25085:25095 VFA.Maps <> partial_map def
+R25097:25097 VFA.ADT ETableAbs V defax
+ax 25112:25117 ETableAbs rep_ok
+R25126:25129 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25121:25125 VFA.ADT ETableAbs table defax
+ax 25145:25152 ETableAbs empty_ok
+R25162:25167 VFA.ADT ETableAbs rep_ok defax
+R25169:25173 VFA.ADT ETableAbs empty defax
+ax 25185:25190 ETableAbs set_ok
+R25206:25208 VFA.ADT ETableAbs key def
+binder 25202:25202 <> k:231
+R25216:25216 VFA.ADT ETableAbs V defax
+binder 25212:25212 <> v:232
+R25224:25228 VFA.ADT ETableAbs table defax
+binder 25220:25220 <> t:233
+R25246:25249 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25238:25243 VFA.ADT ETableAbs rep_ok defax
+R25245:25245 VFA.ADT <> t:233 var
+R25250:25255 VFA.ADT ETableAbs rep_ok defax
+R25258:25260 VFA.ADT ETableAbs set defax
+R25262:25262 VFA.ADT <> k:231 var
+R25264:25264 VFA.ADT <> v:232 var
+R25266:25266 VFA.ADT <> t:233 var
+ax 25279:25290 ETableAbs empty_relate
+R25309:25311 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25300:25302 VFA.ADT ETableAbs Abs defax
+R25304:25308 VFA.ADT ETableAbs empty defax
+R25312:25320 VFA.ADT <> empty_map def
+ax 25332:25343 ETableAbs bound_relate
+R25359:25363 VFA.ADT ETableAbs table defax
+binder 25355:25355 <> t:238
+R25371:25373 VFA.ADT ETableAbs key def
+binder 25367:25367 <> k:239
+R25391:25400 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25383:25388 VFA.ADT ETableAbs rep_ok defax
+R25390:25390 VFA.ADT <> t:238 var
+R25420:25422 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25401:25409 VFA.SearchTree <> map_bound def
+R25414:25416 VFA.ADT ETableAbs Abs defax
+R25418:25418 VFA.ADT <> t:238 var
+R25411:25411 VFA.ADT <> k:239 var
+R25423:25427 VFA.ADT ETableAbs bound defax
+R25429:25429 VFA.ADT <> k:239 var
+R25431:25431 VFA.ADT <> t:238 var
+ax 25443:25455 ETableAbs lookup_relate
+R25471:25475 VFA.ADT ETableAbs table defax
+binder 25467:25467 <> t:242
+R25483:25485 VFA.ADT ETableAbs key def
+binder 25479:25479 <> k:243
+R25503:25512 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25495:25500 VFA.ADT ETableAbs rep_ok defax
+R25502:25502 VFA.ADT <> t:242 var
+R25539:25541 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25513:25520 VFA.ADT <> map_find def
+R25533:25535 VFA.ADT ETableAbs Abs defax
+R25537:25537 VFA.ADT <> t:242 var
+R25530:25530 VFA.ADT <> k:243 var
+R25522:25528 VFA.ADT ETableAbs default defax
+R25542:25544 VFA.ADT ETableAbs get defax
+R25546:25546 VFA.ADT <> k:243 var
+R25548:25548 VFA.ADT <> t:242 var
+ax 25560:25572 ETableAbs insert_relate
+R25588:25592 VFA.ADT ETableAbs table defax
+binder 25584:25584 <> t:246
+R25600:25602 VFA.ADT ETableAbs key def
+binder 25596:25596 <> k:247
+R25610:25610 VFA.ADT ETableAbs V defax
+binder 25606:25606 <> v:248
+R25628:25637 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25620:25625 VFA.ADT ETableAbs rep_ok defax
+R25627:25627 VFA.ADT <> t:246 var
+R25660:25662 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25638:25647 VFA.ADT <> map_update def
+R25654:25656 VFA.ADT ETableAbs Abs defax
+R25658:25658 VFA.ADT <> t:246 var
+R25651:25651 VFA.ADT <> v:248 var
+R25649:25649 VFA.ADT <> k:247 var
+R25663:25665 VFA.ADT ETableAbs Abs defax
+R25668:25670 VFA.ADT ETableAbs set defax
+R25672:25672 VFA.ADT <> k:247 var
+R25674:25674 VFA.ADT <> v:248 var
+R25676:25676 VFA.ADT <> t:246 var
+ax 25689:25703 ETableAbs elements_relate
+R25719:25723 VFA.ADT ETableAbs table defax
+binder 25715:25715 <> t:251
+R25741:25750 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25733:25738 VFA.ADT ETableAbs rep_ok defax
+R25740:25740 VFA.ADT <> t:251 var
+R25756:25758 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25751:25753 VFA.ADT ETableAbs Abs defax
+R25755:25755 VFA.ADT <> t:251 var
+R25759:25769 VFA.SearchTree <> map_of_list def
+R25772:25779 VFA.ADT ETableAbs elements defax
+R25781:25781 VFA.ADT <> t:251 var
+R25790:25798 VFA.ADT ETableAbs <> modtype
+R25974:25980 VFA.ADT ValType <> mod
+R25986:25994 VFA.ADT ETableAbs <> mod
+mod 25954:25966 <> ListETableAbs
+def 26011:26011 ListETableAbs V
+R26016:26019 VFA.ADT VT V defax
+def 26035:26041 ListETableAbs default
+R26046:26055 VFA.ADT VT default defax
+def 26071:26073 ListETableAbs key
+R26078:26080 Coq.Init.Datatypes <> nat ind
+def 26096:26100 ListETableAbs table
+R26105:26108 Coq.Init.Datatypes <> list ind
+R26114:26116 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R26111:26113 VFA.ADT ListETableAbs key def
+R26117:26117 VFA.ADT ListETableAbs V def
+def 26135:26139 ListETableAbs empty
+R26143:26147 VFA.ADT ListETableAbs table def
+def 26230:26232 ListETableAbs get
+R26239:26241 VFA.ADT ListETableAbs key def
+binder 26235:26235 <> k:254
+R26249:26253 VFA.ADT ListETableAbs table def
+binder 26245:26245 <> t:255
+R26258:26258 VFA.ADT ListETableAbs V def
+def 26343:26345 ListETableAbs set
+R26352:26354 VFA.ADT ListETableAbs key def
+binder 26348:26348 <> k:257
+R26362:26362 VFA.ADT ListETableAbs V def
+binder 26358:26358 <> v:258
+R26370:26374 VFA.ADT ListETableAbs table def
+binder 26366:26366 <> t:259
+R26379:26383 VFA.ADT ListETableAbs table def
+def 26466:26470 ListETableAbs bound
+R26477:26479 VFA.ADT ListETableAbs key def
+binder 26473:26473 <> k:260
+R26487:26491 VFA.ADT ListETableAbs table def
+binder 26483:26483 <> t:261
+R26496:26499 Coq.Init.Datatypes <> bool ind
+def 26584:26591 ListETableAbs elements
+R26598:26602 VFA.ADT ListETableAbs table def
+binder 26594:26594 <> t:263
+R26607:26610 Coq.Init.Datatypes <> list ind
+R26616:26618 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R26613:26615 VFA.ADT ListETableAbs key def
+R26619:26619 VFA.ADT ListETableAbs V def
+def 26705:26707 ListETableAbs Abs
+R26714:26718 VFA.ADT ListETableAbs table def
+binder 26710:26710 <> t:264
+R26723:26733 VFA.Maps <> partial_map def
+R26735:26735 VFA.ADT ListETableAbs V def
+def 26820:26825 ListETableAbs rep_ok
+R26832:26836 VFA.ADT ListETableAbs table def
+binder 26828:26828 <> t:265
+prf 26926:26933 ListETableAbs empty_ok
+R26937:26942 VFA.ADT ListETableAbs rep_ok prfax
+R26944:26948 VFA.ADT ListETableAbs empty prfax
+prf 27004:27009 ListETableAbs set_ok
+R27025:27027 VFA.ADT ListETableAbs key def
+binder 27021:27021 <> k:266
+R27035:27035 VFA.ADT ListETableAbs V def
+binder 27031:27031 <> v:267
+R27043:27047 VFA.ADT ListETableAbs table def
+binder 27039:27039 <> t:268
+R27065:27068 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27057:27062 VFA.ADT ListETableAbs rep_ok prfax
+R27064:27064 VFA.ADT <> t:268 var
+R27069:27074 VFA.ADT ListETableAbs rep_ok prfax
+R27077:27079 VFA.ADT ListETableAbs set prfax
+R27081:27081 VFA.ADT <> k:266 var
+R27083:27083 VFA.ADT <> v:267 var
+R27085:27085 VFA.ADT <> t:268 var
+prf 27142:27153 ListETableAbs empty_relate
+R27170:27172 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27161:27163 VFA.ADT ListETableAbs Abs prfax
+R27165:27169 VFA.ADT ListETableAbs empty prfax
+R27173:27181 VFA.ADT <> empty_map def
+prf 27237:27248 ListETableAbs bound_relate
+R27264:27268 VFA.ADT ListETableAbs table def
+binder 27260:27260 <> t:269
+R27276:27278 VFA.ADT ListETableAbs key def
+binder 27272:27272 <> k:270
+R27296:27305 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27288:27293 VFA.ADT ListETableAbs rep_ok prfax
+R27295:27295 VFA.ADT <> t:269 var
+R27325:27327 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27306:27314 VFA.SearchTree <> map_bound def
+R27319:27321 VFA.ADT ListETableAbs Abs prfax
+R27323:27323 VFA.ADT <> t:269 var
+R27316:27316 VFA.ADT <> k:270 var
+R27328:27332 VFA.ADT ListETableAbs bound prfax
+R27334:27334 VFA.ADT <> k:270 var
+R27336:27336 VFA.ADT <> t:269 var
+prf 27392:27404 ListETableAbs lookup_relate
+R27420:27424 VFA.ADT ListETableAbs table def
+binder 27416:27416 <> t:271
+R27432:27434 VFA.ADT ListETableAbs key def
+binder 27428:27428 <> k:272
+R27452:27461 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27444:27449 VFA.ADT ListETableAbs rep_ok prfax
+R27451:27451 VFA.ADT <> t:271 var
+R27488:27490 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27462:27469 VFA.ADT <> map_find def
+R27482:27484 VFA.ADT ListETableAbs Abs prfax
+R27486:27486 VFA.ADT <> t:271 var
+R27479:27479 VFA.ADT <> k:272 var
+R27471:27477 VFA.ADT ListETableAbs default def
+R27491:27493 VFA.ADT ListETableAbs get prfax
+R27495:27495 VFA.ADT <> k:272 var
+R27497:27497 VFA.ADT <> t:271 var
+prf 27553:27565 ListETableAbs insert_relate
+R27581:27585 VFA.ADT ListETableAbs table def
+binder 27577:27577 <> t:273
+R27593:27595 VFA.ADT ListETableAbs key def
+binder 27589:27589 <> k:274
+R27603:27603 VFA.ADT ListETableAbs V def
+binder 27599:27599 <> v:275
+R27621:27630 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27613:27618 VFA.ADT ListETableAbs rep_ok prfax
+R27620:27620 VFA.ADT <> t:273 var
+R27653:27655 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27631:27640 VFA.ADT <> map_update def
+R27647:27649 VFA.ADT ListETableAbs Abs prfax
+R27651:27651 VFA.ADT <> t:273 var
+R27644:27644 VFA.ADT <> v:275 var
+R27642:27642 VFA.ADT <> k:274 var
+R27656:27658 VFA.ADT ListETableAbs Abs prfax
+R27661:27663 VFA.ADT ListETableAbs set prfax
+R27665:27665 VFA.ADT <> k:274 var
+R27667:27667 VFA.ADT <> v:275 var
+R27669:27669 VFA.ADT <> t:273 var
+prf 27726:27740 ListETableAbs elements_relate
+R27756:27760 VFA.ADT ListETableAbs table def
+binder 27752:27752 <> t:276
+R27778:27787 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27770:27775 VFA.ADT ListETableAbs rep_ok prfax
+R27777:27777 VFA.ADT <> t:276 var
+R27793:27795 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27788:27790 VFA.ADT ListETableAbs Abs prfax
+R27792:27792 VFA.ADT <> t:276 var
+R27796:27806 VFA.SearchTree <> map_of_list def
+R27809:27816 VFA.ADT ListETableAbs elements prfax
+R27818:27818 VFA.ADT <> t:276 var
+R27869:27881 VFA.ADT ListETableAbs <> mod
+R27966:27978 VFA.ADT ListETableAbs <> modtype
+R27980:27988 VFA.ADT StringVal <> modtype
+mod 27943:27961 <> StringListETableAbs
+def 28360:28390 <> manual_grade_for_TreeTableModel
+R28394:28399 Coq.Init.Datatypes <> option ind
+R28405:28405 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R28402:28404 Coq.Init.Datatypes <> nat ind
+R28406:28411 Coq.Strings.String <> string ind
+R28417:28420 Coq.Init.Datatypes <> None constr
+modtype 29817:29821 <> Queue
+ax 29836:29836 Queue V
+ax 29858:29862 Queue queue
+ax 29884:29888 Queue empty
+R29891:29895 VFA.ADT Queue queue defax
+ax 29910:29917 Queue is_empty
+R29926:29929 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29921:29925 VFA.ADT Queue queue defax
+R29930:29933 Coq.Init.Datatypes <> bool ind
+ax 29948:29950 Queue enq
+R29959:29962 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29954:29958 VFA.ADT Queue queue defax
+R29964:29967 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29963:29963 VFA.ADT Queue V defax
+R29968:29972 VFA.ADT Queue queue defax
+ax 29987:29989 Queue deq
+R29998:30001 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29993:29997 VFA.ADT Queue queue defax
+R30002:30006 VFA.ADT Queue queue defax
+ax 30021:30024 Queue peek
+R30029:30032 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30028:30028 VFA.ADT Queue V defax
+R30038:30041 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30033:30037 VFA.ADT Queue queue defax
+R30042:30042 VFA.ADT Queue V defax
+ax 30053:30066 Queue is_empty_empty
+R30084:30086 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30070:30077 VFA.ADT Queue is_empty defax
+R30079:30083 VFA.ADT Queue empty defax
+R30087:30090 Coq.Init.Datatypes <> true constr
+ax 30101:30117 Queue is_empty_nonempty
+binder 30128:30128 <> q:293
+binder 30130:30130 <> v:294
+R30151:30153 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30133:30140 VFA.ADT Queue is_empty defax
+R30143:30145 VFA.ADT Queue enq defax
+R30147:30147 VFA.ADT <> q:293 var
+R30149:30149 VFA.ADT <> v:294 var
+R30154:30158 Coq.Init.Datatypes <> false constr
+ax 30169:30178 Queue peek_empty
+binder 30189:30189 <> d:297
+R30204:30206 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30192:30195 VFA.ADT Queue peek defax
+R30197:30197 VFA.ADT <> d:297 var
+R30199:30203 VFA.ADT Queue empty defax
+R30207:30207 VFA.ADT <> d:297 var
+ax 30218:30230 Queue peek_nonempty
+binder 30241:30241 <> d:300
+binder 30243:30243 <> q:301
+binder 30245:30245 <> v:302
+R30264:30266 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30248:30251 VFA.ADT Queue peek defax
+R30253:30253 VFA.ADT <> d:300 var
+R30256:30258 VFA.ADT Queue enq defax
+R30260:30260 VFA.ADT <> q:301 var
+R30262:30262 VFA.ADT <> v:302 var
+R30267:30270 VFA.ADT Queue peek defax
+R30272:30272 VFA.ADT <> v:302 var
+R30274:30274 VFA.ADT <> q:301 var
+ax 30285:30293 Queue deq_empty
+R30306:30308 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30297:30299 VFA.ADT Queue deq defax
+R30301:30305 VFA.ADT Queue empty defax
+R30309:30313 VFA.ADT Queue empty defax
+ax 30324:30335 Queue deq_nonempty
+binder 30346:30346 <> q:307
+binder 30348:30348 <> v:308
+R30364:30366 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30351:30353 VFA.ADT Queue deq defax
+R30356:30358 VFA.ADT Queue enq defax
+R30360:30360 VFA.ADT <> q:307 var
+R30362:30362 VFA.ADT <> v:308 var
+R30370:30377 VFA.ADT Queue is_empty defax
+R30379:30379 VFA.ADT <> q:307 var
+R30393:30395 VFA.ADT Queue enq defax
+R30398:30400 VFA.ADT Queue deq defax
+R30402:30402 VFA.ADT <> q:307 var
+R30405:30405 VFA.ADT <> v:308 var
+R30386:30386 VFA.ADT <> q:307 var
+R30412:30416 VFA.ADT Queue <> modtype
+R30735:30739 VFA.ADT Queue <> mod
+mod 30722:30730 <> ListQueue
+def 30755:30755 ListQueue V
+R30760:30762 Coq.Init.Datatypes <> nat ind
+def 30799:30803 ListQueue queue
+R30808:30811 Coq.Init.Datatypes <> list ind
+R30813:30813 VFA.ADT ListQueue V def
+def 30830:30834 ListQueue empty
+R30838:30842 VFA.ADT ListQueue queue def
+def 30927:30934 ListQueue is_empty
+R30941:30945 VFA.ADT ListQueue queue def
+binder 30937:30937 <> q:311
+R30950:30953 Coq.Init.Datatypes <> bool ind
+def 31038:31040 ListQueue enq
+R31047:31051 VFA.ADT ListQueue queue def
+binder 31043:31043 <> q:312
+R31059:31059 VFA.ADT ListQueue V def
+binder 31055:31055 <> v:313
+R31064:31068 VFA.ADT ListQueue queue def
+def 31153:31155 ListQueue deq
+R31162:31166 VFA.ADT ListQueue queue def
+binder 31158:31158 <> q:314
+R31171:31175 VFA.ADT ListQueue queue def
+def 31260:31263 ListQueue peek
+R31276:31276 VFA.ADT ListQueue V def
+binder 31266:31272 <> default:315
+R31284:31288 VFA.ADT ListQueue queue def
+binder 31280:31280 <> q:316
+R31293:31293 VFA.ADT ListQueue V def
+prf 31375:31388 ListQueue is_empty_empty
+R31406:31408 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31392:31399 VFA.ADT ListQueue is_empty prfax
+R31401:31405 VFA.ADT ListQueue empty prfax
+R31409:31412 Coq.Init.Datatypes <> true constr
+prf 31468:31484 ListQueue is_empty_nonempty
+binder 31495:31495 <> q:317
+binder 31497:31497 <> v:318
+R31524:31526 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31506:31513 VFA.ADT ListQueue is_empty prfax
+R31516:31518 VFA.ADT ListQueue enq prfax
+R31520:31520 VFA.ADT <> q:317 var
+R31522:31522 VFA.ADT <> v:318 var
+R31527:31531 Coq.Init.Datatypes <> false constr
+prf 31587:31596 ListQueue peek_empty
+binder 31607:31607 <> d:319
+R31628:31630 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31616:31619 VFA.ADT ListQueue peek prfax
+R31621:31621 VFA.ADT <> d:319 var
+R31623:31627 VFA.ADT ListQueue empty prfax
+R31631:31631 VFA.ADT <> d:319 var
+prf 31687:31699 ListQueue peek_nonempty
+binder 31710:31710 <> d:320
+binder 31712:31712 <> q:321
+binder 31714:31714 <> v:322
+R31739:31741 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31723:31726 VFA.ADT ListQueue peek prfax
+R31728:31728 VFA.ADT <> d:320 var
+R31731:31733 VFA.ADT ListQueue enq prfax
+R31735:31735 VFA.ADT <> q:321 var
+R31737:31737 VFA.ADT <> v:322 var
+R31742:31745 VFA.ADT ListQueue peek prfax
+R31747:31747 VFA.ADT <> v:322 var
+R31749:31749 VFA.ADT <> q:321 var
+prf 31805:31813 ListQueue deq_empty
+R31830:31832 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31821:31823 VFA.ADT ListQueue deq prfax
+R31825:31829 VFA.ADT ListQueue empty prfax
+R31833:31837 VFA.ADT ListQueue empty prfax
+prf 31893:31904 ListQueue deq_nonempty
+binder 31915:31915 <> q:323
+binder 31917:31917 <> v:324
+R31939:31941 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31926:31928 VFA.ADT ListQueue deq prfax
+R31931:31933 VFA.ADT ListQueue enq prfax
+R31935:31935 VFA.ADT <> q:323 var
+R31937:31937 VFA.ADT <> v:324 var
+R31945:31952 VFA.ADT ListQueue is_empty prfax
+R31954:31954 VFA.ADT <> q:323 var
+R31968:31970 VFA.ADT ListQueue enq prfax
+R31973:31975 VFA.ADT ListQueue deq prfax
+R31977:31977 VFA.ADT <> q:323 var
+R31980:31980 VFA.ADT <> v:324 var
+R31961:31961 VFA.ADT <> q:323 var
+R32030:32038 VFA.ADT ListQueue <> mod
+modtype 32257:32264 <> QueueAbs
+ax 32279:32279 QueueAbs V
+ax 32301:32305 QueueAbs queue
+ax 32327:32331 QueueAbs empty
+R32335:32339 VFA.ADT QueueAbs queue defax
+ax 32354:32361 QueueAbs is_empty
+R32370:32373 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32365:32369 VFA.ADT QueueAbs queue defax
+R32374:32377 Coq.Init.Datatypes <> bool ind
+ax 32392:32394 QueueAbs enq
+R32403:32406 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32398:32402 VFA.ADT QueueAbs queue defax
+R32408:32411 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32407:32407 VFA.ADT QueueAbs V defax
+R32412:32416 VFA.ADT QueueAbs queue defax
+ax 32431:32433 QueueAbs deq
+R32442:32445 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32437:32441 VFA.ADT QueueAbs queue defax
+R32446:32450 VFA.ADT QueueAbs queue defax
+ax 32465:32468 QueueAbs peek
+R32473:32476 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32472:32472 VFA.ADT QueueAbs V defax
+R32482:32485 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32477:32481 VFA.ADT QueueAbs queue defax
+R32486:32486 VFA.ADT QueueAbs V defax
+ax 32501:32503 QueueAbs Abs
+R32512:32515 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32507:32511 VFA.ADT QueueAbs queue defax
+R32516:32519 Coq.Init.Datatypes <> list ind
+R32521:32521 VFA.ADT QueueAbs V defax
+ax 32532:32543 QueueAbs empty_relate
+R32556:32558 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32547:32549 VFA.ADT QueueAbs Abs defax
+R32551:32555 VFA.ADT QueueAbs empty defax
+R32559:32560 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+ax 32571:32580 QueueAbs enq_relate
+binder 32591:32591 <> q:343
+binder 32593:32593 <> v:344
+R32610:32612 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32597:32599 VFA.ADT QueueAbs Abs defax
+R32602:32604 VFA.ADT QueueAbs enq defax
+R32606:32606 VFA.ADT <> q:343 var
+R32608:32608 VFA.ADT <> v:344 var
+R32613:32613 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R32619:32623 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R32614:32616 VFA.ADT QueueAbs Abs defax
+R32618:32618 VFA.ADT <> q:343 var
+R32624:32624 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R32626:32626 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R32625:32625 VFA.ADT <> v:344 var
+ax 32637:32647 QueueAbs peek_relate
+binder 32658:32658 <> d:347
+binder 32660:32660 <> q:348
+R32671:32673 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32663:32666 VFA.ADT QueueAbs peek defax
+R32668:32668 VFA.ADT <> d:347 var
+R32670:32670 VFA.ADT <> q:348 var
+R32674:32675 Coq.Lists.List <> hd def
+R32680:32682 VFA.ADT QueueAbs Abs defax
+R32684:32684 VFA.ADT <> q:348 var
+R32677:32677 VFA.ADT <> d:347 var
+ax 32696:32705 QueueAbs deq_relate
+binder 32716:32716 <> q:351
+R32730:32732 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32719:32721 VFA.ADT QueueAbs Abs defax
+R32724:32726 VFA.ADT QueueAbs deq defax
+R32728:32728 VFA.ADT <> q:351 var
+R32733:32734 Coq.Lists.List <> tl def
+R32737:32739 VFA.ADT QueueAbs Abs defax
+R32741:32741 VFA.ADT <> q:351 var
+R32749:32756 VFA.ADT QueueAbs <> modtype
+R33041:33048 VFA.ADT QueueAbs <> mod
+mod 33022:33036 <> TwoListQueueAbs
+def 33064:33064 TwoListQueueAbs V
+R33069:33071 Coq.Init.Datatypes <> nat ind
+def 33109:33113 TwoListQueueAbs queue
+R33131:33133 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R33125:33128 Coq.Init.Datatypes <> list ind
+R33130:33130 VFA.ADT TwoListQueueAbs V def
+R33134:33137 Coq.Init.Datatypes <> list ind
+R33139:33139 VFA.ADT TwoListQueueAbs V def
+def 33288:33290 TwoListQueueAbs Abs
+R33303:33307 VFA.ADT TwoListQueueAbs queue def
+R33294:33294 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33296:33297 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33299:33299 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 33298:33298 <> b:354
+binder 33295:33295 <> f:355
+R33303:33307 VFA.ADT TwoListQueueAbs queue def
+binder 33294:33307 <> pat:356
+R33312:33315 Coq.Init.Datatypes <> list ind
+R33317:33317 VFA.ADT TwoListQueueAbs V def
+R33327:33331 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R33337:33337 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R33326:33326 VFA.ADT <> f:355 var
+R33332:33334 Coq.Lists.List <> rev def
+R33336:33336 VFA.ADT <> b:354 var
+def 33354:33358 TwoListQueueAbs empty
+R33362:33366 VFA.ADT TwoListQueueAbs queue def
+R33375:33375 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33378:33379 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33382:33382 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33376:33377 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33380:33381 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 33399:33406 TwoListQueueAbs is_empty
+R33412:33416 VFA.ADT TwoListQueueAbs queue def
+binder 33409:33409 <> q:357
+R33432:33432 VFA.ADT <> q:357 var
+R33445:33445 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33448:33449 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33452:33452 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33446:33447 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33450:33451 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33457:33460 Coq.Init.Datatypes <> true constr
+R33473:33477 Coq.Init.Datatypes <> false constr
+def 33502:33504 TwoListQueueAbs enq
+R33517:33521 VFA.ADT TwoListQueueAbs queue def
+R33508:33508 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33510:33511 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33513:33513 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 33512:33512 <> b:359
+binder 33509:33509 <> f:360
+R33517:33521 VFA.ADT TwoListQueueAbs queue def
+binder 33508:33521 <> pat:361
+R33529:33529 VFA.ADT TwoListQueueAbs V def
+binder 33525:33525 <> v:362
+R33539:33539 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33541:33542 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33549:33549 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33540:33540 VFA.ADT <> f:360 var
+R33544:33547 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R33543:33543 VFA.ADT <> v:362 var
+R33548:33548 VFA.ADT <> b:359 var
+def 33566:33568 TwoListQueueAbs deq
+R33575:33579 VFA.ADT TwoListQueueAbs queue def
+binder 33571:33571 <> q:363
+R33595:33595 VFA.ADT <> q:363 var
+R33608:33608 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33611:33612 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33615:33615 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33609:33610 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33613:33614 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33620:33620 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33623:33624 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33627:33627 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33621:33622 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33625:33626 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33635:33635 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33638:33639 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33641:33641 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33636:33637 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33658:33660 Coq.Lists.List <> rev def
+R33677:33678 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33683:33683 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33686:33687 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33690:33690 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33684:33685 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33688:33689 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33701:33704 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R33710:33710 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33712:33713 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33716:33716 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33714:33715 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33734:33734 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33741:33742 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33744:33744 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33736:33739 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R33749:33749 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33751:33752 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33754:33754 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+def 33779:33782 TwoListQueueAbs peek
+R33789:33789 VFA.ADT TwoListQueueAbs V def
+binder 33785:33785 <> d:365
+R33797:33801 VFA.ADT TwoListQueueAbs queue def
+binder 33793:33793 <> q:366
+R33817:33817 VFA.ADT <> q:366 var
+R33830:33830 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33833:33834 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33837:33837 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33831:33832 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33835:33836 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33842:33842 VFA.ADT <> d:365 var
+R33850:33850 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33853:33854 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33856:33856 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33851:33852 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33873:33875 Coq.Lists.List <> rev def
+R33892:33893 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33898:33898 VFA.ADT <> d:365 var
+R33909:33912 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R33936:33936 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33943:33944 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33946:33946 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33938:33941 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+prf 33973:33984 TwoListQueueAbs empty_relate
+R33997:33999 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R33988:33990 VFA.ADT TwoListQueueAbs Abs def
+R33992:33996 VFA.ADT TwoListQueueAbs empty def
+R34000:34001 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+prf 34057:34066 TwoListQueueAbs enq_relate
+binder 34077:34077 <> q:368
+binder 34079:34079 <> v:369
+R34101:34103 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34088:34090 VFA.ADT TwoListQueueAbs Abs def
+R34093:34095 VFA.ADT TwoListQueueAbs enq def
+R34097:34097 VFA.ADT <> q:368 var
+R34099:34099 VFA.ADT <> v:369 var
+R34104:34104 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34110:34114 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R34105:34107 VFA.ADT TwoListQueueAbs Abs def
+R34109:34109 VFA.ADT <> q:368 var
+R34115:34115 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R34117:34117 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R34116:34116 VFA.ADT <> v:369 var
+prf 34173:34183 TwoListQueueAbs peek_relate
+binder 34194:34194 <> d:370
+binder 34196:34196 <> q:371
+R34213:34215 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34205:34208 VFA.ADT TwoListQueueAbs peek def
+R34210:34210 VFA.ADT <> d:370 var
+R34212:34212 VFA.ADT <> q:371 var
+R34216:34217 Coq.Lists.List <> hd def
+R34222:34224 VFA.ADT TwoListQueueAbs Abs def
+R34226:34226 VFA.ADT <> q:371 var
+R34219:34219 VFA.ADT <> d:370 var
+prf 34283:34292 TwoListQueueAbs deq_relate
+binder 34303:34303 <> q:372
+R34323:34325 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34312:34314 VFA.ADT TwoListQueueAbs Abs def
+R34317:34319 VFA.ADT TwoListQueueAbs deq def
+R34321:34321 VFA.ADT <> q:372 var
+R34326:34327 Coq.Lists.List <> tl def
+R34330:34332 VFA.ADT TwoListQueueAbs Abs def
+R34334:34334 VFA.ADT <> q:372 var
+R34385:34399 VFA.ADT TwoListQueueAbs <> mod
+def 35699:35706 <> even_nat
+R35711:35711 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R35713:35715 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R35719:35721 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R35732:35732 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R35716:35718 Coq.Init.Datatypes <> nat ind
+binder 35712:35712 <> x:373
+R35722:35729 Coq.Arith.PeanoNat Nat Even def
+R35731:35731 VFA.ADT <> x:373 var
+def 35842:35844 <> two
+R35848:35855 VFA.ADT <> even_nat def
+prf 35973:35977 <> Even2
+R35981:35988 Coq.Arith.PeanoNat Nat Even def
+binder 36241:36241 <> A:374
+R36257:36260 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36256:36256 VFA.ADT <> A:374 var
+binder 36252:36252 <> P:375
+R36272:36272 VFA.ADT <> A:374 var
+binder 36268:36268 <> x:376
+R36279:36282 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36276:36276 VFA.ADT <> P:375 var
+R36278:36278 VFA.ADT <> x:376 var
+R36283:36283 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R36285:36287 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R36289:36291 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R36295:36295 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R36288:36288 VFA.ADT <> A:374 var
+binder 36284:36284 <> x:377
+R36292:36292 VFA.ADT <> P:375 var
+R36294:36294 VFA.ADT <> x:377 var
+R36225:36229 Coq.Init.Specif <> exist constr
+def 36310:36312 <> two
+R36316:36323 VFA.ADT <> even_nat def
+R36328:36332 Coq.Init.Specif <> exist constr
+R36345:36349 VFA.ADT <> Even2 thm
+R36334:36341 Coq.Arith.PeanoNat Nat Even def
+def 36506:36509 <> two'
+R36513:36520 VFA.ADT <> even_nat def
+R36538:36542 Coq.Init.Specif <> exist constr
+R36538:36542 Coq.Init.Specif <> exist constr
+def 36966:36973 <> plus_two
+R36984:36986 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36978:36980 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R36981:36983 VFA.ADT <> two def
+binder 37017:37017 <> A:378
+R37033:37036 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37032:37032 VFA.ADT <> A:378 var
+binder 37028:37028 <> P:379
+R37048:37048 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37050:37052 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37054:37056 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37060:37060 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37053:37053 VFA.ADT <> A:378 var
+binder 37049:37049 <> x:380
+R37057:37057 VFA.ADT <> P:379 var
+R37059:37059 VFA.ADT <> x:380 var
+binder 37044:37044 <> e:381
+R37064:37064 VFA.ADT <> A:378 var
+R36997:37005 Coq.Init.Specif <> proj1_sig def
+def 37076:37083 <> plus_two
+R37104:37106 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R37088:37090 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R37091:37099 Coq.Init.Specif <> proj1_sig def
+R37101:37103 VFA.ADT <> two def
+binder 37162:37162 <> A:382
+R37178:37181 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37177:37177 VFA.ADT <> A:382 var
+binder 37173:37173 <> P:383
+R37193:37193 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37195:37197 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37199:37201 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37205:37205 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R37198:37198 VFA.ADT <> A:382 var
+binder 37194:37194 <> x:384
+R37202:37202 VFA.ADT <> P:383 var
+R37204:37204 VFA.ADT <> x:384 var
+binder 37189:37189 <> e:385
+R37209:37209 VFA.ADT <> P:383 var
+R37212:37220 Coq.Init.Specif <> proj1_sig def
+R37222:37222 VFA.ADT <> e:385 var
+R37142:37150 Coq.Init.Specif <> proj2_sig def
+def 37235:37240 <> Even2'
+R37244:37251 Coq.Arith.PeanoNat Nat Even def
+R37258:37266 Coq.Init.Specif <> proj2_sig def
+R37268:37270 VFA.ADT <> two def
+mod 37559:37568 <> SigSandbox
+ind 37648:37650 SigSandbox sig
+constr 37693:37697 SigSandbox exist
+binder 37653:37653 <> A:386
+R37669:37672 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37668:37668 VFA.ADT <> A:386 var
+binder 37664:37664 <> P:387
+R37704:37704 VFA.ADT <> A:386 var
+binder 37700:37700 <> x:390
+R37712:37715 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R37709:37709 VFA.ADT <> P:387 var
+R37711:37711 VFA.ADT <> x:390 var
+R37716:37718 VFA.ADT <> sig:388 ind
+R37720:37720 VFA.ADT <> P:387 var
+scheme 37648:37650 SigSandbox sig_rect
+scheme 37648:37650 SigSandbox sig_ind
+scheme 37648:37650 SigSandbox sig_rec
+scheme 37648:37650 SigSandbox sig_sind
+R37755:37757 VFA.ADT SigSandbox sig ind
+binder 37766:37766 <> x:391
+not 37735:37735 SigSandbox :::'{'_x_':'_x_'|'_x_'}'
+ind 38091:38092 SigSandbox ex
+constr 38135:38142 SigSandbox ex_intro
+binder 38095:38095 <> A:392
+R38111:38114 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38110:38110 VFA.ADT <> A:392 var
+binder 38106:38106 <> P:393
+R38149:38149 VFA.ADT <> A:392 var
+binder 38145:38145 <> x:396
+R38157:38160 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38154:38154 VFA.ADT <> P:393 var
+R38156:38156 VFA.ADT <> x:396 var
+R38161:38162 VFA.ADT <> ex:394 ind
+R38164:38164 VFA.ADT <> P:393 var
+scheme 38091:38092 SigSandbox ex_ind
+scheme 38091:38092 SigSandbox ex_sind
+def 38487:38495 SigSandbox proj1_sig
+binder 38498:38498 <> A:397
+R38514:38517 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38513:38513 VFA.ADT <> A:397 var
+binder 38509:38509 <> P:398
+R38529:38531 VFA.ADT SigSandbox sig ind
+R38533:38533 VFA.ADT <> P:398 var
+binder 38525:38525 <> e:399
+R38538:38538 VFA.ADT <> A:397 var
+R38553:38553 VFA.ADT <> e:399 var
+R38566:38570 VFA.ADT SigSandbox exist constr
+def 38606:38614 SigSandbox proj2_sig
+binder 38617:38617 <> A:401
+R38633:38636 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38632:38632 VFA.ADT <> A:401 var
+binder 38628:38628 <> P:402
+R38648:38650 VFA.ADT SigSandbox sig ind
+R38652:38652 VFA.ADT <> P:402 var
+binder 38644:38644 <> e:403
+R38657:38657 VFA.ADT <> P:402 var
+R38660:38668 VFA.ADT SigSandbox proj1_sig def
+R38670:38670 VFA.ADT <> e:403 var
+R38686:38686 VFA.ADT <> e:403 var
+R38699:38703 VFA.ADT SigSandbox exist constr
+def 38744:38751 SigSandbox proj1_ex
+binder 38754:38754 <> A:405
+R38770:38773 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38769:38769 VFA.ADT <> A:405 var
+binder 38765:38765 <> P:406
+R38785:38786 VFA.ADT SigSandbox ex ind
+R38788:38788 VFA.ADT <> P:406 var
+binder 38781:38781 <> e:407
+R38793:38793 VFA.ADT <> A:405 var
+R38808:38808 VFA.ADT <> e:407 var
+R38821:38828 VFA.ADT SigSandbox ex_intro constr
+R38855:38864 VFA.ADT SigSandbox <> mod
+def 39154:39159 <> vector
+binder 39162:39162 <> X:409
+R39177:39179 Coq.Init.Specif <> ::type_scope:'{'_''''_x_':'_x_'|'_x_'}' not
+R39187:39189 Coq.Init.Specif <> ::type_scope:'{'_''''_x_':'_x_'|'_x_'}' not
+R39202:39204 Coq.Init.Specif <> ::type_scope:'{'_''''_x_':'_x_'|'_x_'}' not
+R39218:39219 Coq.Init.Specif <> ::type_scope:'{'_''''_x_':'_x_'|'_x_'}' not
+R39196:39198 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R39190:39193 Coq.Init.Datatypes <> list ind
+R39195:39195 VFA.ADT <> X:409 var
+R39199:39201 Coq.Init.Datatypes <> nat ind
+R39180:39180 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39183:39184 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39186:39186 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 39185:39185 <> n:410
+binder 39181:39182 <> xs:411
+binder 39180:39186 <> pat:412
+R39214:39216 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39205:39210 Coq.Lists.List <> length abbrev
+R39212:39213 VFA.ADT <> xs:411 var
+R39217:39217 VFA.ADT <> n:410 var
+def 39503:39510 <> a_vector
+R39514:39519 VFA.ADT <> vector def
+R39521:39523 Coq.Init.Datatypes <> nat ind
+def 39748:39758 <> vector_cons
+binder 39761:39761 <> X:413
+R39776:39776 VFA.ADT <> X:413 var
+binder 39772:39772 <> x:414
+R39784:39789 VFA.ADT <> vector def
+R39791:39791 VFA.ADT <> X:413 var
+binder 39780:39780 <> v:415
+R39796:39801 VFA.ADT <> vector def
+R39803:39803 VFA.ADT <> X:413 var
+def 39910:39923 <> list_of_vector
+binder 39926:39926 <> X:416
+R39941:39946 VFA.ADT <> vector def
+R39948:39948 VFA.ADT <> X:416 var
+binder 39937:39937 <> v:417
+R39953:39956 Coq.Init.Datatypes <> list ind
+R39958:39958 VFA.ADT <> X:416 var
+R39965:39967 Coq.Init.Datatypes <> fst def
+R39970:39978 Coq.Init.Specif <> proj1_sig def
+R39980:39980 VFA.ADT <> v:417 var
+prf 39993:40011 <> vector_cons_correct
+binder 40023:40023 <> X:418
+R40038:40038 VFA.ADT <> X:418 var
+binder 40034:40034 <> x:419
+R40046:40051 VFA.ADT <> vector def
+R40053:40053 VFA.ADT <> X:418 var
+binder 40042:40042 <> v:420
+R40093:40095 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40061:40074 VFA.ADT <> list_of_vector def
+R40077:40087 VFA.ADT <> vector_cons prfax
+R40091:40091 VFA.ADT <> v:420 var
+R40089:40089 VFA.ADT <> x:419 var
+R40097:40101 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R40118:40118 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R40096:40096 VFA.ADT <> x:419 var
+R40102:40115 VFA.ADT <> list_of_vector def
+R40117:40117 VFA.ADT <> v:420 var
+def 40291:40300 <> vector_app
+binder 40303:40303 <> X:421
+R40322:40327 VFA.ADT <> vector def
+R40329:40329 VFA.ADT <> X:421 var
+binder 40314:40315 <> v1:422
+binder 40317:40318 <> v2:423
+R40334:40339 VFA.ADT <> vector def
+R40341:40341 VFA.ADT <> X:421 var
+prf 40447:40464 <> vector_app_correct
+binder 40476:40476 <> X:424
+R40495:40500 VFA.ADT <> vector def
+R40502:40502 VFA.ADT <> X:424 var
+binder 40487:40488 <> v1:425
+binder 40490:40491 <> v2:426
+R40543:40549 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40510:40523 VFA.ADT <> list_of_vector def
+R40526:40535 VFA.ADT <> vector_app prfax
+R40540:40541 VFA.ADT <> v2:426 var
+R40537:40538 VFA.ADT <> v1:425 var
+R40567:40570 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R40550:40563 VFA.ADT <> list_of_vector def
+R40565:40566 VFA.ADT <> v1:425 var
+R40571:40584 VFA.ADT <> list_of_vector def
+R40586:40587 VFA.ADT <> v2:426 var
+modtype 41003:41014 <> ETableSubset
+R41028:41032 VFA.ADT Table <> mod
+ax 41086:41090 ETableSubset bound
+R41097:41100 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41094:41096 VFA.ADT ETableSubset key def
+R41106:41109 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41101:41105 VFA.ADT ETableSubset table defax
+R41110:41113 Coq.Init.Datatypes <> bool ind
+ax 41128:41135 ETableSubset elements
+R41144:41147 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41139:41143 VFA.ADT ETableSubset table defax
+R41148:41151 Coq.Init.Datatypes <> list ind
+R41157:41159 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R41154:41156 VFA.ADT ETableSubset key def
+R41160:41160 VFA.ADT ETableSubset V defax
+ax 41173:41183 ETableSubset bound_empty
+R41199:41201 VFA.ADT ETableSubset key def
+binder 41195:41195 <> k:431
+R41224:41226 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41211:41215 VFA.ADT ETableSubset bound defax
+R41217:41217 VFA.ADT <> k:431 var
+R41219:41223 VFA.ADT ETableSubset empty defax
+R41227:41231 Coq.Init.Datatypes <> false constr
+ax 41243:41256 ETableSubset bound_set_same
+R41272:41274 VFA.ADT ETableSubset key def
+binder 41268:41268 <> k:434
+R41282:41282 VFA.ADT ETableSubset V defax
+binder 41278:41278 <> v:435
+R41290:41294 VFA.ADT ETableSubset table defax
+binder 41286:41286 <> t:436
+R41323:41325 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41304:41308 VFA.ADT ETableSubset bound defax
+R41310:41310 VFA.ADT <> k:434 var
+R41313:41315 VFA.ADT ETableSubset set defax
+R41317:41317 VFA.ADT <> k:434 var
+R41319:41319 VFA.ADT <> v:435 var
+R41321:41321 VFA.ADT <> t:436 var
+R41326:41329 Coq.Init.Datatypes <> true constr
+ax 41341:41355 ETableSubset bound_set_other
+R41374:41376 VFA.ADT ETableSubset key def
+binder 41367:41367 <> k:439
+binder 41369:41370 <> k':440
+R41384:41384 VFA.ADT ETableSubset V defax
+binder 41380:41380 <> v:441
+R41392:41396 VFA.ADT ETableSubset table defax
+binder 41388:41388 <> t:442
+R41413:41416 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41407:41410 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R41406:41406 VFA.ADT <> k:439 var
+R41411:41412 VFA.ADT <> k':440 var
+R41437:41439 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41417:41421 VFA.ADT ETableSubset bound defax
+R41423:41424 VFA.ADT <> k':440 var
+R41427:41429 VFA.ADT ETableSubset set defax
+R41431:41431 VFA.ADT <> k:439 var
+R41433:41433 VFA.ADT <> v:441 var
+R41435:41435 VFA.ADT <> t:442 var
+R41440:41444 VFA.ADT ETableSubset bound defax
+R41446:41447 VFA.ADT <> k':440 var
+R41449:41449 VFA.ADT <> t:442 var
+ax 41461:41477 ETableSubset elements_complete
+R41493:41495 VFA.ADT ETableSubset key def
+binder 41489:41489 <> k:445
+R41503:41503 VFA.ADT ETableSubset V defax
+binder 41499:41499 <> v:446
+R41511:41515 VFA.ADT ETableSubset table defax
+binder 41507:41507 <> t:447
+R41541:41550 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41534:41536 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41525:41529 VFA.ADT ETableSubset bound defax
+R41531:41531 VFA.ADT <> k:445 var
+R41533:41533 VFA.ADT <> t:447 var
+R41537:41540 Coq.Init.Datatypes <> true constr
+R41562:41571 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41558:41560 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41551:41553 VFA.ADT ETableSubset get defax
+R41555:41555 VFA.ADT <> k:445 var
+R41557:41557 VFA.ADT <> t:447 var
+R41561:41561 VFA.ADT <> v:446 var
+R41572:41573 Coq.Lists.List <> In def
+R41583:41590 VFA.ADT ETableSubset elements defax
+R41592:41592 VFA.ADT <> t:447 var
+R41575:41575 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41577:41578 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41580:41580 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41576:41576 VFA.ADT <> k:445 var
+R41579:41579 VFA.ADT <> v:446 var
+ax 41605:41620 ETableSubset elements_correct
+R41636:41638 VFA.ADT ETableSubset key def
+binder 41632:41632 <> k:450
+R41646:41646 VFA.ADT ETableSubset V defax
+binder 41642:41642 <> v:451
+R41654:41658 VFA.ADT ETableSubset table defax
+binder 41650:41650 <> t:452
+R41690:41699 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41668:41669 Coq.Lists.List <> In def
+R41679:41686 VFA.ADT ETableSubset elements defax
+R41688:41688 VFA.ADT <> t:452 var
+R41671:41671 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41673:41674 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41676:41676 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R41672:41672 VFA.ADT <> k:450 var
+R41675:41675 VFA.ADT <> v:451 var
+R41716:41719 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R41709:41711 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41700:41704 VFA.ADT ETableSubset bound defax
+R41706:41706 VFA.ADT <> k:450 var
+R41708:41708 VFA.ADT <> t:452 var
+R41712:41715 Coq.Init.Datatypes <> true constr
+R41727:41729 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41720:41722 VFA.ADT ETableSubset get defax
+R41724:41724 VFA.ADT <> k:450 var
+R41726:41726 VFA.ADT <> t:452 var
+R41730:41730 VFA.ADT <> v:451 var
+R41738:41749 VFA.ADT ETableSubset <> modtype
+R41783:41789 VFA.ADT ValType <> mod
+R41795:41806 VFA.ADT ETableSubset <> mod
+mod 41760:41775 <> TreeETableSubset
+def 41823:41823 TreeETableSubset V
+R41828:41831 VFA.ADT VT V defax
+def 41847:41853 TreeETableSubset default
+R41858:41867 VFA.ADT VT default defax
+def 41883:41885 TreeETableSubset key
+R41890:41892 Coq.Init.Datatypes <> nat ind
+def 41960:41964 TreeETableSubset table
+R41969:41970 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R41972:41974 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R41981:41983 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R41989:41990 Coq.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R41975:41978 VFA.SearchTree <> tree ind
+R41980:41980 VFA.ADT TreeETableSubset V def
+binder 41971:41971 <> t:455
+R41984:41986 VFA.SearchTree <> BST ind
+R41988:41988 VFA.ADT <> t:455 var
+def 42160:42164 TreeETableSubset empty
+R42168:42172 VFA.ADT TreeETableSubset table def
+R42195:42199 Coq.Init.Specif <> exist constr
+R42203:42212 VFA.SearchTree <> empty_tree def
+R42195:42199 Coq.Init.Specif <> exist constr
+R42203:42212 VFA.SearchTree <> empty_tree def
+R42226:42239 VFA.SearchTree <> empty_tree_BST prfax
+R42226:42239 VFA.SearchTree <> empty_tree_BST prfax
+def 42323:42325 TreeETableSubset get
+R42332:42334 VFA.ADT TreeETableSubset key def
+binder 42328:42328 <> k:456
+R42342:42346 VFA.ADT TreeETableSubset table def
+binder 42338:42338 <> t:457
+R42351:42351 VFA.ADT TreeETableSubset V def
+R42360:42365 VFA.SearchTree <> lookup def
+R42378:42386 Coq.Init.Specif <> proj1_sig def
+R42388:42388 VFA.ADT <> t:457 var
+R42375:42375 VFA.ADT <> k:456 var
+R42367:42373 VFA.ADT TreeETableSubset default def
+def 42406:42408 TreeETableSubset set
+R42415:42417 VFA.ADT TreeETableSubset key def
+binder 42411:42411 <> k:458
+R42425:42425 VFA.ADT TreeETableSubset V def
+binder 42421:42421 <> v:459
+R42433:42437 VFA.ADT TreeETableSubset table def
+binder 42429:42429 <> t:460
+R42442:42446 VFA.ADT TreeETableSubset table def
+R42495:42499 Coq.Init.Specif <> exist constr
+R42504:42509 VFA.SearchTree <> insert def
+R42495:42499 Coq.Init.Specif <> exist constr
+R42504:42509 VFA.SearchTree <> insert def
+R42530:42539 VFA.SearchTree <> insert_BST prfax
+R42530:42539 VFA.SearchTree <> insert_BST prfax
+def 42579:42583 TreeETableSubset bound
+R42590:42592 VFA.ADT TreeETableSubset key def
+binder 42586:42586 <> k:461
+R42600:42604 VFA.ADT TreeETableSubset table def
+binder 42596:42596 <> t:462
+R42609:42612 Coq.Init.Datatypes <> bool ind
+R42621:42636 VFA.SearchTree <> bound def
+R42641:42649 Coq.Init.Specif <> proj1_sig def
+R42651:42651 VFA.ADT <> t:462 var
+R42638:42638 VFA.ADT <> k:461 var
+def 42669:42676 TreeETableSubset elements
+R42683:42687 VFA.ADT TreeETableSubset table def
+binder 42679:42679 <> t:463
+R42692:42695 Coq.Init.Datatypes <> list ind
+R42701:42703 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R42698:42700 VFA.ADT TreeETableSubset key def
+R42704:42704 VFA.ADT TreeETableSubset V def
+R42714:42721 VFA.SearchTree <> elements def
+R42724:42732 Coq.Init.Specif <> proj1_sig def
+R42734:42734 VFA.ADT <> t:463 var
+prf 42749:42765 TreeETableSubset get_empty_default
+R42780:42782 VFA.ADT TreeETableSubset key def
+binder 42776:42776 <> k:464
+R42803:42805 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42792:42794 VFA.ADT TreeETableSubset get def
+R42796:42796 VFA.ADT <> k:464 var
+R42798:42802 VFA.ADT TreeETableSubset empty def
+R42806:42812 VFA.ADT TreeETableSubset default def
+R42834:42845 VFA.SearchTree <> lookup_empty thm
+R42834:42845 VFA.SearchTree <> lookup_empty thm
+prf 43048:43059 TreeETableSubset get_set_same
+R43074:43076 VFA.ADT TreeETableSubset key def
+binder 43070:43070 <> k:465
+R43084:43084 VFA.ADT TreeETableSubset V def
+binder 43080:43080 <> v:466
+R43092:43096 VFA.ADT TreeETableSubset table def
+binder 43088:43088 <> t:467
+R43123:43125 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43106:43108 VFA.ADT TreeETableSubset get def
+R43110:43110 VFA.ADT <> k:465 var
+R43113:43115 VFA.ADT TreeETableSubset set def
+R43117:43117 VFA.ADT <> k:465 var
+R43119:43119 VFA.ADT <> v:466 var
+R43121:43121 VFA.ADT <> t:467 var
+R43126:43126 VFA.ADT <> v:466 var
+R43157:43159 VFA.ADT TreeETableSubset get def
+R43162:43164 VFA.ADT TreeETableSubset set def
+R43212:43227 VFA.SearchTree <> lookup_insert_eq thm
+R43212:43227 VFA.SearchTree <> lookup_insert_eq thm
+prf 43248:43260 TreeETableSubset get_set_other
+R43278:43280 VFA.ADT TreeETableSubset key def
+binder 43271:43271 <> k:468
+binder 43273:43274 <> k':469
+R43288:43288 VFA.ADT TreeETableSubset V def
+binder 43284:43284 <> v:470
+R43296:43300 VFA.ADT TreeETableSubset table def
+binder 43292:43292 <> t:471
+R43317:43320 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43311:43314 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R43310:43310 VFA.ADT <> k:468 var
+R43315:43316 VFA.ADT <> k':469 var
+R43339:43341 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43321:43323 VFA.ADT TreeETableSubset get def
+R43325:43326 VFA.ADT <> k':469 var
+R43329:43331 VFA.ADT TreeETableSubset set def
+R43333:43333 VFA.ADT <> k:468 var
+R43335:43335 VFA.ADT <> v:470 var
+R43337:43337 VFA.ADT <> t:471 var
+R43342:43344 VFA.ADT TreeETableSubset get def
+R43346:43347 VFA.ADT <> k':469 var
+R43349:43349 VFA.ADT <> t:471 var
+R43380:43382 VFA.ADT TreeETableSubset get def
+R43385:43387 VFA.ADT TreeETableSubset set def
+R43435:43451 VFA.SearchTree <> lookup_insert_neq thm
+R43435:43451 VFA.SearchTree <> lookup_insert_neq thm
+prf 43484:43494 TreeETableSubset bound_empty
+R43510:43512 VFA.ADT TreeETableSubset key def
+binder 43506:43506 <> k:472
+R43535:43537 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43522:43526 VFA.ADT TreeETableSubset bound def
+R43528:43528 VFA.ADT <> k:472 var
+R43530:43534 VFA.ADT TreeETableSubset empty def
+R43538:43542 Coq.Init.Datatypes <> false constr
+prf 43589:43602 TreeETableSubset bound_set_same
+R43618:43620 VFA.ADT TreeETableSubset key def
+binder 43614:43614 <> k:473
+R43628:43628 VFA.ADT TreeETableSubset V def
+binder 43624:43624 <> v:474
+R43636:43640 VFA.ADT TreeETableSubset table def
+binder 43632:43632 <> t:475
+R43669:43671 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43650:43654 VFA.ADT TreeETableSubset bound def
+R43656:43656 VFA.ADT <> k:473 var
+R43659:43661 VFA.ADT TreeETableSubset set def
+R43663:43663 VFA.ADT <> k:473 var
+R43665:43665 VFA.ADT <> v:474 var
+R43667:43667 VFA.ADT <> t:475 var
+R43672:43675 Coq.Init.Datatypes <> true constr
+R43712:43716 VFA.ADT TreeETableSubset bound def
+R43719:43721 VFA.ADT TreeETableSubset set def
+prf 43816:43830 TreeETableSubset bound_set_other
+R43849:43851 VFA.ADT TreeETableSubset key def
+binder 43842:43842 <> k:476
+binder 43844:43845 <> k':477
+R43859:43859 VFA.ADT TreeETableSubset V def
+binder 43855:43855 <> v:478
+R43867:43871 VFA.ADT TreeETableSubset table def
+binder 43863:43863 <> t:479
+R43888:43891 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R43882:43885 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R43881:43881 VFA.ADT <> k:476 var
+R43886:43887 VFA.ADT <> k':477 var
+R43912:43914 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R43892:43896 VFA.ADT TreeETableSubset bound def
+R43898:43899 VFA.ADT <> k':477 var
+R43902:43904 VFA.ADT TreeETableSubset set def
+R43906:43906 VFA.ADT <> k:476 var
+R43908:43908 VFA.ADT <> v:478 var
+R43910:43910 VFA.ADT <> t:479 var
+R43915:43919 VFA.ADT TreeETableSubset bound def
+R43921:43922 VFA.ADT <> k':477 var
+R43924:43924 VFA.ADT <> t:479 var
+R43969:43973 VFA.ADT TreeETableSubset bound def
+R43976:43978 VFA.ADT TreeETableSubset set def
+prf 44073:44089 TreeETableSubset elements_complete
+R44105:44107 VFA.ADT TreeETableSubset key def
+binder 44101:44101 <> k:480
+R44115:44115 VFA.ADT TreeETableSubset V def
+binder 44111:44111 <> v:481
+R44123:44127 VFA.ADT TreeETableSubset table def
+binder 44119:44119 <> t:482
+R44153:44162 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R44146:44148 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44137:44141 VFA.ADT TreeETableSubset bound def
+R44143:44143 VFA.ADT <> k:480 var
+R44145:44145 VFA.ADT <> t:482 var
+R44149:44152 Coq.Init.Datatypes <> true constr
+R44174:44183 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R44170:44172 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44163:44165 VFA.ADT TreeETableSubset get def
+R44167:44167 VFA.ADT <> k:480 var
+R44169:44169 VFA.ADT <> t:482 var
+R44173:44173 VFA.ADT <> v:481 var
+R44184:44185 Coq.Lists.List <> In def
+R44195:44202 VFA.ADT TreeETableSubset elements def
+R44204:44204 VFA.ADT <> t:482 var
+R44187:44187 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R44189:44190 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R44192:44192 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R44188:44188 VFA.ADT <> k:480 var
+R44191:44191 VFA.ADT <> v:481 var
+R44265:44292 VFA.SearchTree <> elements_complete prfax
+R44265:44292 VFA.SearchTree <> elements_complete prfax
+R44319:44340 VFA.SearchTree <> elements_complete_spec def
+R44381:44387 VFA.ADT TreeETableSubset default def
+R44381:44387 VFA.ADT TreeETableSubset default def
+prf 44424:44439 TreeETableSubset elements_correct
+R44455:44457 VFA.ADT TreeETableSubset key def
+binder 44451:44451 <> k:483
+R44465:44465 VFA.ADT TreeETableSubset V def
+binder 44461:44461 <> v:484
+R44473:44477 VFA.ADT TreeETableSubset table def
+binder 44469:44469 <> t:485
+R44509:44518 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R44487:44488 Coq.Lists.List <> In def
+R44498:44505 VFA.ADT TreeETableSubset elements def
+R44507:44507 VFA.ADT <> t:485 var
+R44490:44490 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R44492:44493 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R44495:44495 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R44491:44491 VFA.ADT <> k:483 var
+R44494:44494 VFA.ADT <> v:484 var
+R44535:44538 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R44528:44530 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44519:44523 VFA.ADT TreeETableSubset bound def
+R44525:44525 VFA.ADT <> k:483 var
+R44527:44527 VFA.ADT <> t:485 var
+R44531:44534 Coq.Init.Datatypes <> true constr
+R44546:44548 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R44539:44541 VFA.ADT TreeETableSubset get def
+R44543:44543 VFA.ADT <> k:483 var
+R44545:44545 VFA.ADT <> t:485 var
+R44549:44549 VFA.ADT <> v:484 var
+R44613:44639 VFA.SearchTree <> elements_correct prfax
+R44613:44639 VFA.SearchTree <> elements_correct prfax
+R44665:44685 VFA.SearchTree <> elements_correct_spec def
+R44788:44803 VFA.ADT TreeETableSubset <> mod
+def 45350:45377 <> manual_grade_for_ListsETable
+R45381:45386 Coq.Init.Datatypes <> option ind
+R45392:45392 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R45389:45391 Coq.Init.Datatypes <> nat ind
+R45393:45398 Coq.Strings.String <> string ind
+R45404:45407 Coq.Init.Datatypes <> None constr

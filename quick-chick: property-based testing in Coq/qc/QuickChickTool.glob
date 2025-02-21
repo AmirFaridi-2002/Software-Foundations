@@ -1,0 +1,229 @@
+DIGEST e730e9d66ea58dfcab00ab16b5628f6f
+FQC.QuickChickTool
+R193:202 QuickChick.QuickChick <> <> lib
+R204:210 QuickChick.Tactics <> <> lib
+R220:236 QuickChick.Generators QcDefaultNotation <> mod
+R276:280 Coq.Arith.Arith <> <> lib
+R282:285 Coq.Lists.List <> <> lib
+R295:307 Coq.Lists.List ListNotations <> mod
+ind 4921:4923 <> exp
+constr 4939:4942 <> ANum
+constr 4961:4965 <> APlus
+constr 4991:4996 <> AMinus
+constr 5022:5026 <> AMult
+R4949:4952 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4946:4948 Coq.Init.Datatypes <> nat ind
+R4953:4955 QC.QuickChickTool <> exp:1 ind
+R4972:4975 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4969:4971 QC.QuickChickTool <> exp:1 ind
+R4979:4982 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4976:4978 QC.QuickChickTool <> exp:1 ind
+R4983:4985 QC.QuickChickTool <> exp:1 ind
+R5003:5006 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5000:5002 QC.QuickChickTool <> exp:1 ind
+R5010:5013 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5007:5009 QC.QuickChickTool <> exp:1 ind
+R5014:5016 QC.QuickChickTool <> exp:1 ind
+R5033:5036 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5030:5032 QC.QuickChickTool <> exp:1 ind
+R5040:5043 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5037:5039 QC.QuickChickTool <> exp:1 ind
+R5044:5046 QC.QuickChickTool <> exp:1 ind
+scheme 4921:4923 <> exp_rect
+scheme 4921:4923 <> exp_ind
+scheme 4921:4923 <> exp_rec
+scheme 4921:4923 <> exp_sind
+def 5280:5283 <> eval
+R5290:5292 QC.QuickChickTool <> exp ind
+binder 5286:5286 <> e:38
+R5297:5299 Coq.Init.Datatypes <> nat ind
+R5312:5312 QC.QuickChickTool <> e:38 var
+R5323:5326 QC.QuickChickTool <> ANum constr
+R5339:5343 QC.QuickChickTool <> APlus constr
+R5354:5354 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R5362:5366 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R5374:5374 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R5355:5358 QC.QuickChickTool <> eval:39 def
+R5367:5370 QC.QuickChickTool <> eval:39 def
+R5380:5385 QC.QuickChickTool <> AMinus constr
+R5397:5397 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R5405:5409 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R5417:5417 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R5398:5401 QC.QuickChickTool <> eval:39 def
+R5410:5413 QC.QuickChickTool <> eval:39 def
+R5423:5427 QC.QuickChickTool <> AMult constr
+R5438:5438 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R5446:5450 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R5458:5458 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R5439:5442 QC.QuickChickTool <> eval:39 def
+R5451:5454 QC.QuickChickTool <> eval:39 def
+def 5797:5804 <> optimize
+R5811:5813 QC.QuickChickTool <> exp ind
+binder 5807:5807 <> e:41
+R5818:5820 QC.QuickChickTool <> exp ind
+R5833:5833 QC.QuickChickTool <> e:41 var
+R5844:5847 QC.QuickChickTool <> ANum constr
+R5854:5857 QC.QuickChickTool <> ANum constr
+R5865:5869 QC.QuickChickTool <> APlus constr
+R5874:5877 QC.QuickChickTool <> ANum constr
+R5886:5893 QC.QuickChickTool <> optimize:42 def
+R5895:5895 QC.QuickChickTool <> e:41 var
+R5901:5905 QC.QuickChickTool <> APlus constr
+R5908:5911 QC.QuickChickTool <> ANum constr
+R5922:5929 QC.QuickChickTool <> optimize:42 def
+R5931:5931 QC.QuickChickTool <> e:41 var
+R5937:5941 QC.QuickChickTool <> APlus constr
+R5952:5956 QC.QuickChickTool <> APlus constr
+R5959:5966 QC.QuickChickTool <> optimize:42 def
+R5973:5980 QC.QuickChickTool <> optimize:42 def
+R5990:5995 QC.QuickChickTool <> AMinus constr
+R6000:6003 QC.QuickChickTool <> ANum constr
+R6011:6018 QC.QuickChickTool <> optimize:42 def
+R6020:6020 QC.QuickChickTool <> e:41 var
+R6026:6031 QC.QuickChickTool <> AMinus constr
+R6042:6047 QC.QuickChickTool <> AMinus constr
+R6050:6057 QC.QuickChickTool <> optimize:42 def
+R6064:6071 QC.QuickChickTool <> optimize:42 def
+R6081:6085 QC.QuickChickTool <> AMult constr
+R6096:6100 QC.QuickChickTool <> AMult constr
+R6103:6110 QC.QuickChickTool <> optimize:42 def
+R6117:6124 QC.QuickChickTool <> optimize:42 def
+def 6488:6508 <> optimize_correct_prop
+R6515:6517 QC.QuickChickTool <> exp ind
+binder 6511:6511 <> e:44
+R6549:6549 QuickChick.Decidability <> :::x_'?' not
+R6540:6542 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6523:6526 QC.QuickChickTool <> eval def
+R6529:6536 QC.QuickChickTool <> optimize def
+R6538:6538 QC.QuickChickTool <> e:44 var
+R6543:6546 QC.QuickChickTool <> eval def
+R6548:6548 QC.QuickChickTool <> e:44 var
+ind 14852:14857 <> sinstr
+constr 14871:14875 <> SPush
+constr 14895:14899 <> SPlus
+constr 14912:14917 <> SMinus
+constr 14930:14934 <> SMult
+R14882:14885 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14879:14881 Coq.Init.Datatypes <> nat ind
+R14886:14891 QC.QuickChickTool <> sinstr:45 ind
+R14903:14908 QC.QuickChickTool <> sinstr:45 ind
+R14921:14926 QC.QuickChickTool <> sinstr:45 ind
+R14938:14943 QC.QuickChickTool <> sinstr:45 ind
+scheme 14852:14857 <> sinstr_rect
+scheme 14852:14857 <> sinstr_ind
+scheme 14852:14857 <> sinstr_rec
+scheme 14852:14857 <> sinstr_sind
+def 15015:15021 <> execute
+R15032:15035 Coq.Init.Datatypes <> list ind
+R15037:15039 Coq.Init.Datatypes <> nat ind
+binder 15024:15028 <> stack:47
+R15050:15053 Coq.Init.Datatypes <> list ind
+R15055:15060 QC.QuickChickTool <> sinstr ind
+binder 15043:15046 <> prog:48
+R15065:15068 Coq.Init.Datatypes <> list ind
+R15070:15072 Coq.Init.Datatypes <> nat ind
+R15085:15085 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15090:15091 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15097:15097 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15086:15089 QC.QuickChickTool <> prog:48 var
+R15092:15096 QC.QuickChickTool <> stack:47 var
+R15108:15108 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15112:15125 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15127:15138 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15109:15111 Coq.Init.Datatypes <> nil constr
+R15143:15147 QC.QuickChickTool <> stack:47 var
+R15153:15153 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15168:15170 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15172:15183 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15161:15162 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15154:15158 QC.QuickChickTool <> SPush constr
+R15188:15194 QC.QuickChickTool <> execute:49 def
+R15198:15199 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15200:15204 QC.QuickChickTool <> stack:47 var
+R15217:15217 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15230:15234 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15247:15247 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15223:15224 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15218:15222 QC.QuickChickTool <> SPlus constr
+R15236:15237 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15239:15240 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15252:15258 QC.QuickChickTool <> execute:49 def
+R15261:15261 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15265:15267 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15263:15263 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R15286:15286 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15300:15303 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15316:15316 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15293:15294 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15287:15292 QC.QuickChickTool <> SMinus constr
+R15305:15306 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15308:15309 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15321:15327 QC.QuickChickTool <> execute:49 def
+R15330:15330 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15334:15336 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15332:15332 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R15355:15355 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15368:15372 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15385:15385 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15361:15362 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15356:15360 QC.QuickChickTool <> SMult constr
+R15374:15375 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15377:15378 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15390:15396 QC.QuickChickTool <> execute:49 def
+R15399:15399 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15403:15405 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15401:15401 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R15424:15424 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15433:15441 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15443:15454 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15426:15427 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15459:15465 QC.QuickChickTool <> execute:49 def
+R15467:15471 QC.QuickChickTool <> stack:47 var
+def 16279:16285 <> compile
+R16292:16294 QC.QuickChickTool <> exp ind
+binder 16288:16288 <> e:50
+R16299:16302 Coq.Init.Datatypes <> list ind
+R16304:16309 QC.QuickChickTool <> sinstr ind
+R16322:16322 QC.QuickChickTool <> e:50 var
+R16333:16336 QC.QuickChickTool <> ANum constr
+R16343:16343 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16351:16351 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16344:16348 QC.QuickChickTool <> SPush constr
+R16357:16361 QC.QuickChickTool <> APlus constr
+R16383:16386 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16373:16379 QC.QuickChickTool <> compile:51 def
+R16397:16400 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16387:16393 QC.QuickChickTool <> compile:51 def
+R16401:16401 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16407:16407 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16402:16406 QC.QuickChickTool <> SPlus constr
+R16413:16418 QC.QuickChickTool <> AMinus constr
+R16439:16442 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16429:16435 QC.QuickChickTool <> compile:51 def
+R16453:16456 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16443:16449 QC.QuickChickTool <> compile:51 def
+R16457:16457 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16464:16464 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16458:16463 QC.QuickChickTool <> SMinus constr
+R16470:16474 QC.QuickChickTool <> AMult constr
+R16496:16499 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16486:16492 QC.QuickChickTool <> compile:51 def
+R16510:16513 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16500:16506 QC.QuickChickTool <> compile:51 def
+R16514:16514 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16520:16520 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16515:16519 QC.QuickChickTool <> SMult constr
+def 16879:16896 <> compiles_correctly
+R16903:16905 QC.QuickChickTool <> exp ind
+binder 16899:16899 <> e:53
+R16946:16946 QuickChick.Decidability <> :::x_'?' not
+R16911:16911 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16934:16937 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16912:16918 QC.QuickChickTool <> execute def
+R16920:16921 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R16924:16930 QC.QuickChickTool <> compile def
+R16932:16932 QC.QuickChickTool <> e:53 var
+R16938:16938 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16945:16945 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R16939:16942 QC.QuickChickTool <> eval def
+R16944:16944 QC.QuickChickTool <> e:53 var

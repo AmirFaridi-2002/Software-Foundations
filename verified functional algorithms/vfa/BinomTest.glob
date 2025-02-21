@@ -1,0 +1,388 @@
+DIGEST 3555e7f7d1b4065ace23ba65c7e46648
+FVFA.BinomTest
+R70:75 Coq.Strings.String <> <> lib
+R102:106 VFA.Binom <> <> lib
+ax 120:126 <> MISSING
+mod 143:147 <> Check
+R213:219 VFA.BinomTest <> MISSING defax
+R213:219 VFA.BinomTest <> MISSING defax
+R412:415 Coq.Init.Datatypes <> Some constr
+R412:415 Coq.Init.Datatypes <> Some constr
+R595:598 Coq.Init.Datatypes <> None constr
+R595:598 Coq.Init.Datatypes <> None constr
+R680:684 VFA.BinomTest Check <> mod
+R712:716 VFA.Binom <> <> lib
+R726:730 VFA.BinomTest Check <> mod
+def 734:742 <> Unnamed_thm
+R739:742 Coq.Init.Logic <> True ind
+R895:915 VFA.Binom BinomQueue empty_priq prfax
+R919:933 VFA.Binom BinomQueue priq def
+R935:950 VFA.Binom BinomQueue empty def
+R895:915 VFA.Binom BinomQueue empty_priq prfax
+R919:933 VFA.Binom BinomQueue priq def
+R935:950 VFA.Binom BinomQueue empty def
+R1002:1022 VFA.Binom BinomQueue empty_priq prfax
+def 1025:1033 <> Unnamed_thm
+R1030:1033 Coq.Init.Logic <> True ind
+R1199:1220 VFA.Binom BinomQueue smash_valid prfax
+R1237:1239 Coq.Init.Datatypes <> nat ind
+binder 1233:1233 <> n:3
+R1249:1263 VFA.Binom BinomQueue tree ind
+binder 1243:1243 <> t:4
+binder 1245:1245 <> u:5
+R1271:1289 VFA.Binom BinomQueue pow2heap def
+R1291:1291 VFA.BinomTest <> n:3 var
+R1293:1293 VFA.BinomTest <> t:4 var
+R1304:1322 VFA.Binom BinomQueue pow2heap def
+R1324:1324 VFA.BinomTest <> n:3 var
+R1326:1326 VFA.BinomTest <> u:5 var
+R1331:1349 VFA.Binom BinomQueue pow2heap def
+R1352:1352 Coq.Init.Datatypes <> S constr
+R1354:1354 VFA.BinomTest <> n:3 var
+R1358:1373 VFA.Binom BinomQueue smash def
+R1375:1375 VFA.BinomTest <> t:4 var
+R1377:1377 VFA.BinomTest <> u:5 var
+R1199:1220 VFA.Binom BinomQueue smash_valid prfax
+R1237:1239 Coq.Init.Datatypes <> nat ind
+binder 1233:1233 <> n:6
+R1249:1263 VFA.Binom BinomQueue tree ind
+binder 1243:1243 <> t:7
+binder 1245:1245 <> u:8
+R1271:1289 VFA.Binom BinomQueue pow2heap def
+R1291:1291 VFA.BinomTest <> n:6 var
+R1293:1293 VFA.BinomTest <> t:7 var
+R1304:1322 VFA.Binom BinomQueue pow2heap def
+R1324:1324 VFA.BinomTest <> n:6 var
+R1326:1326 VFA.BinomTest <> u:8 var
+R1331:1349 VFA.Binom BinomQueue pow2heap def
+R1352:1352 Coq.Init.Datatypes <> S constr
+R1354:1354 VFA.BinomTest <> n:6 var
+R1358:1373 VFA.Binom BinomQueue smash def
+R1375:1375 VFA.BinomTest <> t:7 var
+R1377:1377 VFA.BinomTest <> u:8 var
+R1430:1451 VFA.Binom BinomQueue smash_valid prfax
+def 1454:1462 <> Unnamed_thm
+R1459:1462 Coq.Init.Logic <> True ind
+R1628:1649 VFA.Binom BinomQueue carry_valid prfax
+R1666:1668 Coq.Init.Datatypes <> nat ind
+binder 1662:1662 <> n:9
+R1676:1679 Coq.Init.Datatypes <> list ind
+R1681:1695 VFA.Binom BinomQueue tree ind
+binder 1672:1672 <> q:10
+R1703:1718 VFA.Binom BinomQueue priq' def
+R1720:1720 VFA.BinomTest <> n:9 var
+R1722:1722 VFA.BinomTest <> q:10 var
+R1733:1747 VFA.Binom BinomQueue tree ind
+binder 1729:1729 <> t:11
+R1758:1759 Coq.Init.Logic <> or ind
+R1802:1820 VFA.Binom BinomQueue pow2heap def
+R1822:1822 VFA.BinomTest <> n:9 var
+R1824:1824 VFA.BinomTest <> t:11 var
+R1763:1764 Coq.Init.Logic <> eq ind
+R1766:1780 VFA.Binom BinomQueue tree ind
+R1782:1782 VFA.BinomTest <> t:11 var
+R1784:1798 VFA.Binom BinomQueue Leaf constr
+R1830:1845 VFA.Binom BinomQueue priq' def
+R1847:1847 VFA.BinomTest <> n:9 var
+R1850:1865 VFA.Binom BinomQueue carry def
+R1867:1867 VFA.BinomTest <> q:10 var
+R1869:1869 VFA.BinomTest <> t:11 var
+R1628:1649 VFA.Binom BinomQueue carry_valid prfax
+R1666:1668 Coq.Init.Datatypes <> nat ind
+binder 1662:1662 <> n:12
+R1676:1679 Coq.Init.Datatypes <> list ind
+R1681:1695 VFA.Binom BinomQueue tree ind
+binder 1672:1672 <> q:13
+R1703:1718 VFA.Binom BinomQueue priq' def
+R1720:1720 VFA.BinomTest <> n:12 var
+R1722:1722 VFA.BinomTest <> q:13 var
+R1733:1747 VFA.Binom BinomQueue tree ind
+binder 1729:1729 <> t:14
+R1758:1759 Coq.Init.Logic <> or ind
+R1802:1820 VFA.Binom BinomQueue pow2heap def
+R1822:1822 VFA.BinomTest <> n:12 var
+R1824:1824 VFA.BinomTest <> t:14 var
+R1763:1764 Coq.Init.Logic <> eq ind
+R1766:1780 VFA.Binom BinomQueue tree ind
+R1782:1782 VFA.BinomTest <> t:14 var
+R1784:1798 VFA.Binom BinomQueue Leaf constr
+R1830:1845 VFA.Binom BinomQueue priq' def
+R1847:1847 VFA.BinomTest <> n:12 var
+R1850:1865 VFA.Binom BinomQueue carry def
+R1867:1867 VFA.BinomTest <> q:13 var
+R1869:1869 VFA.BinomTest <> t:14 var
+R1922:1943 VFA.Binom BinomQueue carry_valid prfax
+def 1946:1954 <> Unnamed_thm
+R1951:1954 Coq.Init.Logic <> True ind
+R2150:2191 VFA.Binom BinomQueue manual_grade_for_priqueue_elems def
+R2363:2387 VFA.Binom BinomQueue tree_elems_ext prfax
+R2404:2418 VFA.Binom BinomQueue tree ind
+binder 2400:2400 <> t:15
+R2430:2433 Coq.Init.Datatypes <> list ind
+R2435:2448 VFA.Binom BinomQueue key def
+binder 2422:2423 <> e1:16
+binder 2425:2426 <> e2:17
+R2460:2482 Coq.Sorting.Permutation <> Permutation ind
+R2484:2497 VFA.Binom BinomQueue key def
+R2499:2500 VFA.BinomTest <> e1:16 var
+R2502:2503 VFA.BinomTest <> e2:17 var
+R2514:2534 VFA.Binom BinomQueue tree_elems ind
+R2536:2536 VFA.BinomTest <> t:15 var
+R2538:2539 VFA.BinomTest <> e1:16 var
+R2543:2563 VFA.Binom BinomQueue tree_elems ind
+R2565:2565 VFA.BinomTest <> t:15 var
+R2567:2568 VFA.BinomTest <> e2:17 var
+R2363:2387 VFA.Binom BinomQueue tree_elems_ext prfax
+R2404:2418 VFA.Binom BinomQueue tree ind
+binder 2400:2400 <> t:18
+R2430:2433 Coq.Init.Datatypes <> list ind
+R2435:2448 VFA.Binom BinomQueue key def
+binder 2422:2423 <> e1:19
+binder 2425:2426 <> e2:20
+R2460:2482 Coq.Sorting.Permutation <> Permutation ind
+R2484:2497 VFA.Binom BinomQueue key def
+R2499:2500 VFA.BinomTest <> e1:19 var
+R2502:2503 VFA.BinomTest <> e2:20 var
+R2514:2534 VFA.Binom BinomQueue tree_elems ind
+R2536:2536 VFA.BinomTest <> t:18 var
+R2538:2539 VFA.BinomTest <> e1:19 var
+R2543:2563 VFA.Binom BinomQueue tree_elems ind
+R2565:2565 VFA.BinomTest <> t:18 var
+R2567:2568 VFA.BinomTest <> e2:20 var
+R2620:2644 VFA.Binom BinomQueue tree_elems_ext prfax
+def 2647:2655 <> Unnamed_thm
+R2652:2655 Coq.Init.Logic <> True ind
+R2817:2836 VFA.Binom BinomQueue tree_perm prfax
+R2853:2867 VFA.Binom BinomQueue tree ind
+binder 2849:2849 <> t:21
+R2879:2882 Coq.Init.Datatypes <> list ind
+R2884:2897 VFA.Binom BinomQueue key def
+binder 2871:2872 <> e1:22
+binder 2874:2875 <> e2:23
+R2908:2928 VFA.Binom BinomQueue tree_elems ind
+R2930:2930 VFA.BinomTest <> t:21 var
+R2932:2933 VFA.BinomTest <> e1:22 var
+R2941:2961 VFA.Binom BinomQueue tree_elems ind
+R2963:2963 VFA.BinomTest <> t:21 var
+R2965:2966 VFA.BinomTest <> e2:23 var
+R2972:2994 Coq.Sorting.Permutation <> Permutation ind
+R2996:3009 VFA.Binom BinomQueue key def
+R3011:3012 VFA.BinomTest <> e1:22 var
+R3014:3015 VFA.BinomTest <> e2:23 var
+R2817:2836 VFA.Binom BinomQueue tree_perm prfax
+R2853:2867 VFA.Binom BinomQueue tree ind
+binder 2849:2849 <> t:24
+R2879:2882 Coq.Init.Datatypes <> list ind
+R2884:2897 VFA.Binom BinomQueue key def
+binder 2871:2872 <> e1:25
+binder 2874:2875 <> e2:26
+R2908:2928 VFA.Binom BinomQueue tree_elems ind
+R2930:2930 VFA.BinomTest <> t:24 var
+R2932:2933 VFA.BinomTest <> e1:25 var
+R2941:2961 VFA.Binom BinomQueue tree_elems ind
+R2963:2963 VFA.BinomTest <> t:24 var
+R2965:2966 VFA.BinomTest <> e2:26 var
+R2972:2994 Coq.Sorting.Permutation <> Permutation ind
+R2996:3009 VFA.Binom BinomQueue key def
+R3011:3012 VFA.BinomTest <> e1:25 var
+R3014:3015 VFA.BinomTest <> e2:26 var
+R3067:3086 VFA.Binom BinomQueue tree_perm prfax
+def 3089:3097 <> Unnamed_thm
+R3094:3097 Coq.Init.Logic <> True ind
+R3277:3305 VFA.Binom BinomQueue priqueue_elems_ext prfax
+R3322:3325 Coq.Init.Datatypes <> list ind
+R3327:3341 VFA.Binom BinomQueue tree ind
+binder 3318:3318 <> q:27
+R3353:3356 Coq.Init.Datatypes <> list ind
+R3358:3371 VFA.Binom BinomQueue key def
+binder 3345:3346 <> e1:28
+binder 3348:3349 <> e2:29
+R3383:3405 Coq.Sorting.Permutation <> Permutation ind
+R3407:3420 VFA.Binom BinomQueue key def
+R3422:3423 VFA.BinomTest <> e1:28 var
+R3425:3426 VFA.BinomTest <> e2:29 var
+R3437:3461 VFA.Binom BinomQueue priqueue_elems ind
+R3463:3463 VFA.BinomTest <> q:27 var
+R3465:3466 VFA.BinomTest <> e1:28 var
+R3470:3494 VFA.Binom BinomQueue priqueue_elems ind
+R3496:3496 VFA.BinomTest <> q:27 var
+R3498:3499 VFA.BinomTest <> e2:29 var
+R3277:3305 VFA.Binom BinomQueue priqueue_elems_ext prfax
+R3322:3325 Coq.Init.Datatypes <> list ind
+R3327:3341 VFA.Binom BinomQueue tree ind
+binder 3318:3318 <> q:30
+R3353:3356 Coq.Init.Datatypes <> list ind
+R3358:3371 VFA.Binom BinomQueue key def
+binder 3345:3346 <> e1:31
+binder 3348:3349 <> e2:32
+R3383:3405 Coq.Sorting.Permutation <> Permutation ind
+R3407:3420 VFA.Binom BinomQueue key def
+R3422:3423 VFA.BinomTest <> e1:31 var
+R3425:3426 VFA.BinomTest <> e2:32 var
+R3437:3461 VFA.Binom BinomQueue priqueue_elems ind
+R3463:3463 VFA.BinomTest <> q:30 var
+R3465:3466 VFA.BinomTest <> e1:31 var
+R3470:3494 VFA.Binom BinomQueue priqueue_elems ind
+R3496:3496 VFA.BinomTest <> q:30 var
+R3498:3499 VFA.BinomTest <> e2:32 var
+R3551:3579 VFA.Binom BinomQueue priqueue_elems_ext prfax
+def 3582:3590 <> Unnamed_thm
+R3587:3590 Coq.Init.Logic <> True ind
+R3750:3768 VFA.Binom BinomQueue abs_perm prfax
+R3785:3803 VFA.Binom BinomQueue priqueue def
+binder 3781:3781 <> p:33
+R3815:3818 Coq.Init.Datatypes <> list ind
+R3820:3833 VFA.Binom BinomQueue key def
+binder 3807:3808 <> al:34
+binder 3810:3811 <> bl:35
+R3844:3858 VFA.Binom BinomQueue priq def
+R3860:3860 VFA.BinomTest <> p:33 var
+R3868:3881 VFA.Binom BinomQueue Abs def
+R3883:3883 VFA.BinomTest <> p:33 var
+R3885:3886 VFA.BinomTest <> al:34 var
+R3897:3910 VFA.Binom BinomQueue Abs def
+R3912:3912 VFA.BinomTest <> p:33 var
+R3914:3915 VFA.BinomTest <> bl:35 var
+R3920:3942 Coq.Sorting.Permutation <> Permutation ind
+R3944:3957 VFA.Binom BinomQueue key def
+R3959:3960 VFA.BinomTest <> al:34 var
+R3962:3963 VFA.BinomTest <> bl:35 var
+R3750:3768 VFA.Binom BinomQueue abs_perm prfax
+R3785:3803 VFA.Binom BinomQueue priqueue def
+binder 3781:3781 <> p:36
+R3815:3818 Coq.Init.Datatypes <> list ind
+R3820:3833 VFA.Binom BinomQueue key def
+binder 3807:3808 <> al:37
+binder 3810:3811 <> bl:38
+R3844:3858 VFA.Binom BinomQueue priq def
+R3860:3860 VFA.BinomTest <> p:36 var
+R3868:3881 VFA.Binom BinomQueue Abs def
+R3883:3883 VFA.BinomTest <> p:36 var
+R3885:3886 VFA.BinomTest <> al:37 var
+R3897:3910 VFA.Binom BinomQueue Abs def
+R3912:3912 VFA.BinomTest <> p:36 var
+R3914:3915 VFA.BinomTest <> bl:38 var
+R3920:3942 Coq.Sorting.Permutation <> Permutation ind
+R3944:3957 VFA.Binom BinomQueue key def
+R3959:3960 VFA.BinomTest <> al:37 var
+R3962:3963 VFA.BinomTest <> bl:38 var
+R4015:4033 VFA.Binom BinomQueue abs_perm prfax
+def 4036:4044 <> Unnamed_thm
+R4041:4044 Coq.Init.Logic <> True ind
+R4208:4228 VFA.Binom BinomQueue can_relate prfax
+R4245:4263 VFA.Binom BinomQueue priqueue def
+binder 4241:4241 <> p:39
+R4271:4285 VFA.Binom BinomQueue priq def
+R4287:4287 VFA.BinomTest <> p:39 var
+R4293:4294 Coq.Init.Logic <> ex ind
+R4297:4300 Coq.Init.Datatypes <> list ind
+R4302:4315 VFA.Binom BinomQueue key def
+R4331:4334 Coq.Init.Datatypes <> list ind
+R4336:4349 VFA.Binom BinomQueue key def
+binder 4326:4327 <> al:40
+R4354:4367 VFA.Binom BinomQueue Abs def
+R4369:4369 VFA.BinomTest <> p:39 var
+R4371:4372 VFA.BinomTest <> al:40 var
+R4208:4228 VFA.Binom BinomQueue can_relate prfax
+R4245:4263 VFA.Binom BinomQueue priqueue def
+binder 4241:4241 <> p:41
+R4271:4285 VFA.Binom BinomQueue priq def
+R4287:4287 VFA.BinomTest <> p:41 var
+R4293:4294 Coq.Init.Logic <> ex ind
+R4297:4300 Coq.Init.Datatypes <> list ind
+R4302:4315 VFA.Binom BinomQueue key def
+R4331:4334 Coq.Init.Datatypes <> list ind
+R4336:4349 VFA.Binom BinomQueue key def
+binder 4326:4327 <> al:42
+R4354:4367 VFA.Binom BinomQueue Abs def
+R4369:4369 VFA.BinomTest <> p:41 var
+R4371:4372 VFA.BinomTest <> al:42 var
+R4425:4445 VFA.Binom BinomQueue can_relate prfax
+def 4448:4456 <> Unnamed_thm
+R4453:4456 Coq.Init.Logic <> True ind
+R4624:4646 VFA.Binom BinomQueue empty_relate prfax
+R4651:4664 VFA.Binom BinomQueue Abs def
+R4666:4681 VFA.Binom BinomQueue empty def
+R4685:4687 Coq.Init.Datatypes <> nil constr
+R4689:4702 VFA.Binom BinomQueue key def
+R4624:4646 VFA.Binom BinomQueue empty_relate prfax
+R4651:4664 VFA.Binom BinomQueue Abs def
+R4666:4681 VFA.Binom BinomQueue empty def
+R4685:4687 Coq.Init.Datatypes <> nil constr
+R4689:4702 VFA.Binom BinomQueue key def
+R4755:4777 VFA.Binom BinomQueue empty_relate prfax
+def 4780:4788 <> Unnamed_thm
+R4785:4788 Coq.Init.Logic <> True ind
+R4954:4975 VFA.Binom BinomQueue smash_elems prfax
+R4992:4994 Coq.Init.Datatypes <> nat ind
+binder 4988:4988 <> n:43
+R5004:5018 VFA.Binom BinomQueue tree ind
+binder 4998:4998 <> t:44
+binder 5000:5000 <> u:45
+R5030:5033 Coq.Init.Datatypes <> list ind
+R5035:5048 VFA.Binom BinomQueue key def
+binder 5022:5023 <> bt:46
+binder 5025:5026 <> bu:47
+R5059:5077 VFA.Binom BinomQueue pow2heap def
+R5079:5079 VFA.BinomTest <> n:43 var
+R5081:5081 VFA.BinomTest <> t:44 var
+R5089:5107 VFA.Binom BinomQueue pow2heap def
+R5109:5109 VFA.BinomTest <> n:43 var
+R5111:5111 VFA.BinomTest <> u:45 var
+R5122:5142 VFA.Binom BinomQueue tree_elems ind
+R5144:5144 VFA.BinomTest <> t:44 var
+R5146:5147 VFA.BinomTest <> bt:46 var
+R5155:5175 VFA.Binom BinomQueue tree_elems ind
+R5177:5177 VFA.BinomTest <> u:45 var
+R5179:5180 VFA.BinomTest <> bu:47 var
+R5185:5205 VFA.Binom BinomQueue tree_elems ind
+R5208:5223 VFA.Binom BinomQueue smash def
+R5225:5225 VFA.BinomTest <> t:44 var
+R5227:5227 VFA.BinomTest <> u:45 var
+R5232:5234 Coq.Init.Datatypes <> app def
+R5236:5249 VFA.Binom BinomQueue key def
+R5251:5252 VFA.BinomTest <> bt:46 var
+R5254:5255 VFA.BinomTest <> bu:47 var
+R4954:4975 VFA.Binom BinomQueue smash_elems prfax
+R4992:4994 Coq.Init.Datatypes <> nat ind
+binder 4988:4988 <> n:48
+R5004:5018 VFA.Binom BinomQueue tree ind
+binder 4998:4998 <> t:49
+binder 5000:5000 <> u:50
+R5030:5033 Coq.Init.Datatypes <> list ind
+R5035:5048 VFA.Binom BinomQueue key def
+binder 5022:5023 <> bt:51
+binder 5025:5026 <> bu:52
+R5059:5077 VFA.Binom BinomQueue pow2heap def
+R5079:5079 VFA.BinomTest <> n:48 var
+R5081:5081 VFA.BinomTest <> t:49 var
+R5089:5107 VFA.Binom BinomQueue pow2heap def
+R5109:5109 VFA.BinomTest <> n:48 var
+R5111:5111 VFA.BinomTest <> u:50 var
+R5122:5142 VFA.Binom BinomQueue tree_elems ind
+R5144:5144 VFA.BinomTest <> t:49 var
+R5146:5147 VFA.BinomTest <> bt:51 var
+R5155:5175 VFA.Binom BinomQueue tree_elems ind
+R5177:5177 VFA.BinomTest <> u:50 var
+R5179:5180 VFA.BinomTest <> bu:52 var
+R5185:5205 VFA.Binom BinomQueue tree_elems ind
+R5208:5223 VFA.Binom BinomQueue smash def
+R5225:5225 VFA.BinomTest <> t:49 var
+R5227:5227 VFA.BinomTest <> u:50 var
+R5232:5234 Coq.Init.Datatypes <> app def
+R5236:5249 VFA.Binom BinomQueue key def
+R5251:5252 VFA.BinomTest <> bt:51 var
+R5254:5255 VFA.BinomTest <> bu:52 var
+R5308:5329 VFA.Binom BinomQueue smash_elems prfax
+def 5332:5340 <> Unnamed_thm
+R5337:5340 Coq.Init.Logic <> True ind
+R6501:6521 VFA.Binom BinomQueue empty_priq prfax
+R6595:6616 VFA.Binom BinomQueue smash_valid prfax
+R6690:6711 VFA.Binom BinomQueue carry_valid prfax
+R6849:6873 VFA.Binom BinomQueue tree_elems_ext prfax
+R6945:6964 VFA.Binom BinomQueue tree_perm prfax
+R7045:7073 VFA.Binom BinomQueue priqueue_elems_ext prfax
+R7144:7162 VFA.Binom BinomQueue abs_perm prfax
+R7235:7255 VFA.Binom BinomQueue can_relate prfax
+R7330:7352 VFA.Binom BinomQueue empty_relate prfax
+R7426:7447 VFA.Binom BinomQueue smash_elems prfax

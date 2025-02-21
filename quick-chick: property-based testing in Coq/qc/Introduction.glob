@@ -1,0 +1,47 @@
+DIGEST d9b2ce46d5eb6a98f63f7b501d6b3acb
+FQC.Introduction
+R157:166 QuickChick.QuickChick <> <> lib
+R184:187 Coq.Lists.List <> <> lib
+R189:194 Coq.ZArith.ZArith <> <> lib
+R204:216 Coq.Lists.List ListNotations <> mod
+def 497:502 <> remove
+R509:511 Coq.Init.Datatypes <> nat ind
+binder 505:505 <> x:1
+R519:522 Coq.Init.Datatypes <> list ind
+R524:526 Coq.Init.Datatypes <> nat ind
+binder 515:515 <> l:2
+R531:534 Coq.Init.Datatypes <> list ind
+R536:538 Coq.Init.Datatypes <> nat ind
+R551:551 QC.Introduction <> l:2 var
+R564:565 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R572:573 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R582:583 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R593:596 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R597:597 QC.Introduction <> x:1 var
+R612:615 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R616:621 QC.Introduction <> remove:3 def
+R623:623 QC.Introduction <> x:1 var
+ax 720:726 <> removeP
+binder 737:737 <> x:5
+binder 739:739 <> l:6
+R743:745 Coq.Init.Logic <> ::type_scope:'~'_x not
+R763:763 Coq.Init.Logic <> ::type_scope:'~'_x not
+R746:747 Coq.Lists.List <> In def
+R752:757 QC.Introduction <> remove def
+R759:759 QC.Introduction <> x:5 var
+R761:761 QC.Introduction <> l:6 var
+R749:749 QC.Introduction <> x:5 var
+def 2312:2317 <> insert
+binder 2319:2319 <> x:9
+binder 2321:2321 <> l:10
+R2334:2334 QC.Introduction <> l:10 var
+R2345:2346 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R2351:2351 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2353:2353 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2352:2352 QC.Introduction <> x:9 var
+R2360:2361 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2371:2374 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2375:2375 QC.Introduction <> x:9 var
+R2399:2400 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2382:2387 QC.Introduction <> insert:11 def
+R2389:2389 QC.Introduction <> x:9 var

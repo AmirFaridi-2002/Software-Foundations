@@ -1,0 +1,459 @@
+DIGEST 3864b0603d126047f993ee56bfb99e36
+FVFA.PriqueueTest
+R70:75 Coq.Strings.String <> <> lib
+R102:109 VFA.Priqueue <> <> lib
+ax 123:129 <> MISSING
+mod 146:150 <> Check
+R216:222 VFA.PriqueueTest <> MISSING defax
+R216:222 VFA.PriqueueTest <> MISSING defax
+R415:418 Coq.Init.Datatypes <> Some constr
+R415:418 Coq.Init.Datatypes <> Some constr
+R598:601 Coq.Init.Datatypes <> None constr
+R598:601 Coq.Init.Datatypes <> None constr
+R683:687 VFA.PriqueueTest Check <> mod
+R715:722 VFA.Priqueue <> <> lib
+R732:736 VFA.PriqueueTest Check <> mod
+def 740:748 <> Unnamed_thm
+R745:748 Coq.Init.Logic <> True ind
+R918:942 VFA.Priqueue List_Priqueue select_perm prfax
+R959:961 Coq.Init.Datatypes <> nat ind
+binder 955:955 <> i:3
+R969:972 Coq.Init.Datatypes <> list ind
+R974:976 Coq.Init.Datatypes <> nat ind
+binder 965:965 <> l:4
+R995:1014 VFA.Priqueue List_Priqueue select def
+R1016:1016 VFA.PriqueueTest <> i:3 var
+R1018:1018 VFA.PriqueueTest <> l:4 var
+binder 986:986 <> j:5
+binder 989:989 <> r:6
+R1025:1047 Coq.Sorting.Permutation <> Permutation ind
+R1049:1051 Coq.Init.Datatypes <> nat ind
+R1055:1058 Coq.Init.Datatypes <> cons constr
+R1060:1062 Coq.Init.Datatypes <> nat ind
+R1064:1064 VFA.PriqueueTest <> i:3 var
+R1066:1066 VFA.PriqueueTest <> l:4 var
+R1071:1074 Coq.Init.Datatypes <> cons constr
+R1076:1078 Coq.Init.Datatypes <> nat ind
+R1080:1080 VFA.PriqueueTest <> j:5 var
+R1082:1082 VFA.PriqueueTest <> r:6 var
+R918:942 VFA.Priqueue List_Priqueue select_perm prfax
+R959:961 Coq.Init.Datatypes <> nat ind
+binder 955:955 <> i:7
+R969:972 Coq.Init.Datatypes <> list ind
+R974:976 Coq.Init.Datatypes <> nat ind
+binder 965:965 <> l:8
+R995:1014 VFA.Priqueue List_Priqueue select def
+R1016:1016 VFA.PriqueueTest <> i:7 var
+R1018:1018 VFA.PriqueueTest <> l:8 var
+binder 986:986 <> j:9
+binder 989:989 <> r:10
+R1025:1047 Coq.Sorting.Permutation <> Permutation ind
+R1049:1051 Coq.Init.Datatypes <> nat ind
+R1055:1058 Coq.Init.Datatypes <> cons constr
+R1060:1062 Coq.Init.Datatypes <> nat ind
+R1064:1064 VFA.PriqueueTest <> i:7 var
+R1066:1066 VFA.PriqueueTest <> l:8 var
+R1071:1074 Coq.Init.Datatypes <> cons constr
+R1076:1078 Coq.Init.Datatypes <> nat ind
+R1080:1080 VFA.PriqueueTest <> j:9 var
+R1082:1082 VFA.PriqueueTest <> r:10 var
+R1135:1159 VFA.Priqueue List_Priqueue select_perm prfax
+def 1162:1170 <> Unnamed_thm
+R1167:1170 Coq.Init.Logic <> True ind
+R1270:1301 VFA.Priqueue List_Priqueue select_biggest_aux prfax
+R1318:1320 Coq.Init.Datatypes <> nat ind
+binder 1314:1314 <> i:11
+R1329:1332 Coq.Init.Datatypes <> list ind
+R1334:1336 Coq.Init.Datatypes <> nat ind
+binder 1324:1325 <> al:12
+R1344:1346 Coq.Init.Datatypes <> nat ind
+binder 1340:1340 <> j:13
+R1355:1358 Coq.Init.Datatypes <> list ind
+R1360:1362 Coq.Init.Datatypes <> nat ind
+binder 1350:1351 <> bl:14
+R1374:1384 Coq.Lists.List <> Forall ind
+R1386:1388 Coq.Init.Datatypes <> nat ind
+R1399:1401 Coq.Init.Datatypes <> nat ind
+binder 1395:1395 <> x:15
+R1406:1407 Coq.Init.Peano <> ge def
+R1409:1409 VFA.PriqueueTest <> j:13 var
+R1411:1411 VFA.PriqueueTest <> x:15 var
+R1414:1415 VFA.PriqueueTest <> bl:14 var
+R1427:1428 Coq.Init.Logic <> eq ind
+R1431:1434 Coq.Init.Datatypes <> prod ind
+R1441:1444 Coq.Init.Datatypes <> list ind
+R1446:1448 Coq.Init.Datatypes <> nat ind
+R1436:1438 Coq.Init.Datatypes <> nat ind
+R1453:1472 VFA.Priqueue List_Priqueue select def
+R1474:1474 VFA.PriqueueTest <> i:11 var
+R1476:1477 VFA.PriqueueTest <> al:12 var
+R1492:1495 Coq.Init.Datatypes <> pair constr
+R1497:1499 Coq.Init.Datatypes <> nat ind
+R1502:1505 Coq.Init.Datatypes <> list ind
+R1507:1509 Coq.Init.Datatypes <> nat ind
+R1512:1512 VFA.PriqueueTest <> j:13 var
+R1514:1515 VFA.PriqueueTest <> bl:14 var
+R1520:1521 Coq.Init.Peano <> ge def
+R1523:1523 VFA.PriqueueTest <> j:13 var
+R1525:1525 VFA.PriqueueTest <> i:11 var
+R1270:1301 VFA.Priqueue List_Priqueue select_biggest_aux prfax
+R1318:1320 Coq.Init.Datatypes <> nat ind
+binder 1314:1314 <> i:16
+R1329:1332 Coq.Init.Datatypes <> list ind
+R1334:1336 Coq.Init.Datatypes <> nat ind
+binder 1324:1325 <> al:17
+R1344:1346 Coq.Init.Datatypes <> nat ind
+binder 1340:1340 <> j:18
+R1355:1358 Coq.Init.Datatypes <> list ind
+R1360:1362 Coq.Init.Datatypes <> nat ind
+binder 1350:1351 <> bl:19
+R1374:1384 Coq.Lists.List <> Forall ind
+R1386:1388 Coq.Init.Datatypes <> nat ind
+R1399:1401 Coq.Init.Datatypes <> nat ind
+binder 1395:1395 <> x:20
+R1406:1407 Coq.Init.Peano <> ge def
+R1409:1409 VFA.PriqueueTest <> j:18 var
+R1411:1411 VFA.PriqueueTest <> x:20 var
+R1414:1415 VFA.PriqueueTest <> bl:19 var
+R1427:1428 Coq.Init.Logic <> eq ind
+R1431:1434 Coq.Init.Datatypes <> prod ind
+R1441:1444 Coq.Init.Datatypes <> list ind
+R1446:1448 Coq.Init.Datatypes <> nat ind
+R1436:1438 Coq.Init.Datatypes <> nat ind
+R1453:1472 VFA.Priqueue List_Priqueue select def
+R1474:1474 VFA.PriqueueTest <> i:16 var
+R1476:1477 VFA.PriqueueTest <> al:17 var
+R1492:1495 Coq.Init.Datatypes <> pair constr
+R1497:1499 Coq.Init.Datatypes <> nat ind
+R1502:1505 Coq.Init.Datatypes <> list ind
+R1507:1509 Coq.Init.Datatypes <> nat ind
+R1512:1512 VFA.PriqueueTest <> j:18 var
+R1514:1515 VFA.PriqueueTest <> bl:19 var
+R1520:1521 Coq.Init.Peano <> ge def
+R1523:1523 VFA.PriqueueTest <> j:18 var
+R1525:1525 VFA.PriqueueTest <> i:16 var
+R1577:1608 VFA.Priqueue List_Priqueue select_biggest_aux prfax
+def 1611:1619 <> Unnamed_thm
+R1616:1619 Coq.Init.Logic <> True ind
+R1715:1742 VFA.Priqueue List_Priqueue select_biggest prfax
+R1759:1761 Coq.Init.Datatypes <> nat ind
+binder 1755:1755 <> i:21
+R1770:1773 Coq.Init.Datatypes <> list ind
+R1775:1777 Coq.Init.Datatypes <> nat ind
+binder 1765:1766 <> al:22
+R1785:1787 Coq.Init.Datatypes <> nat ind
+binder 1781:1781 <> j:23
+R1796:1799 Coq.Init.Datatypes <> list ind
+R1801:1803 Coq.Init.Datatypes <> nat ind
+binder 1791:1792 <> bl:24
+R1815:1816 Coq.Init.Logic <> eq ind
+R1819:1822 Coq.Init.Datatypes <> prod ind
+R1829:1832 Coq.Init.Datatypes <> list ind
+R1834:1836 Coq.Init.Datatypes <> nat ind
+R1824:1826 Coq.Init.Datatypes <> nat ind
+R1841:1860 VFA.Priqueue List_Priqueue select def
+R1862:1862 VFA.PriqueueTest <> i:21 var
+R1864:1865 VFA.PriqueueTest <> al:22 var
+R1880:1883 Coq.Init.Datatypes <> pair constr
+R1885:1887 Coq.Init.Datatypes <> nat ind
+R1890:1893 Coq.Init.Datatypes <> list ind
+R1895:1897 Coq.Init.Datatypes <> nat ind
+R1900:1900 VFA.PriqueueTest <> j:23 var
+R1902:1903 VFA.PriqueueTest <> bl:24 var
+R1910:1920 Coq.Lists.List <> Forall ind
+R1922:1924 Coq.Init.Datatypes <> nat ind
+R1935:1937 Coq.Init.Datatypes <> nat ind
+binder 1931:1931 <> x:25
+R1942:1943 Coq.Init.Peano <> ge def
+R1945:1945 VFA.PriqueueTest <> j:23 var
+R1947:1947 VFA.PriqueueTest <> x:25 var
+R1950:1951 VFA.PriqueueTest <> bl:24 var
+R1715:1742 VFA.Priqueue List_Priqueue select_biggest prfax
+R1759:1761 Coq.Init.Datatypes <> nat ind
+binder 1755:1755 <> i:26
+R1770:1773 Coq.Init.Datatypes <> list ind
+R1775:1777 Coq.Init.Datatypes <> nat ind
+binder 1765:1766 <> al:27
+R1785:1787 Coq.Init.Datatypes <> nat ind
+binder 1781:1781 <> j:28
+R1796:1799 Coq.Init.Datatypes <> list ind
+R1801:1803 Coq.Init.Datatypes <> nat ind
+binder 1791:1792 <> bl:29
+R1815:1816 Coq.Init.Logic <> eq ind
+R1819:1822 Coq.Init.Datatypes <> prod ind
+R1829:1832 Coq.Init.Datatypes <> list ind
+R1834:1836 Coq.Init.Datatypes <> nat ind
+R1824:1826 Coq.Init.Datatypes <> nat ind
+R1841:1860 VFA.Priqueue List_Priqueue select def
+R1862:1862 VFA.PriqueueTest <> i:26 var
+R1864:1865 VFA.PriqueueTest <> al:27 var
+R1880:1883 Coq.Init.Datatypes <> pair constr
+R1885:1887 Coq.Init.Datatypes <> nat ind
+R1890:1893 Coq.Init.Datatypes <> list ind
+R1895:1897 Coq.Init.Datatypes <> nat ind
+R1900:1900 VFA.PriqueueTest <> j:28 var
+R1902:1903 VFA.PriqueueTest <> bl:29 var
+R1910:1920 Coq.Lists.List <> Forall ind
+R1922:1924 Coq.Init.Datatypes <> nat ind
+R1935:1937 Coq.Init.Datatypes <> nat ind
+binder 1931:1931 <> x:30
+R1942:1943 Coq.Init.Peano <> ge def
+R1945:1945 VFA.PriqueueTest <> j:28 var
+R1947:1947 VFA.PriqueueTest <> x:30 var
+R1950:1951 VFA.PriqueueTest <> bl:29 var
+R2003:2030 VFA.Priqueue List_Priqueue select_biggest prfax
+def 2033:2041 <> Unnamed_thm
+R2038:2041 Coq.Init.Logic <> True ind
+R2230:2265 VFA.Priqueue List_Priqueue delete_max_None_relate prfax
+R2282:2303 VFA.Priqueue List_Priqueue priqueue def
+binder 2278:2278 <> p:31
+R2311:2328 VFA.Priqueue List_Priqueue priq def
+R2330:2330 VFA.PriqueueTest <> p:31 var
+R2335:2337 Coq.Init.Logic <> iff def
+R2391:2392 Coq.Init.Logic <> eq ind
+R2395:2400 Coq.Init.Datatypes <> option ind
+R2403:2406 Coq.Init.Datatypes <> prod ind
+R2413:2416 Coq.Init.Datatypes <> list ind
+R2418:2420 Coq.Init.Datatypes <> nat ind
+R2408:2410 Coq.Init.Datatypes <> nat ind
+R2426:2449 VFA.Priqueue List_Priqueue delete_max def
+R2451:2451 VFA.PriqueueTest <> p:31 var
+R2462:2465 Coq.Init.Datatypes <> None constr
+R2468:2471 Coq.Init.Datatypes <> prod ind
+R2478:2481 Coq.Init.Datatypes <> list ind
+R2483:2485 Coq.Init.Datatypes <> nat ind
+R2473:2475 Coq.Init.Datatypes <> nat ind
+R2340:2356 VFA.Priqueue List_Priqueue Abs def
+R2358:2358 VFA.PriqueueTest <> p:31 var
+R2362:2364 Coq.Init.Datatypes <> nil constr
+R2366:2382 VFA.Priqueue List_Priqueue key def
+R2230:2265 VFA.Priqueue List_Priqueue delete_max_None_relate prfax
+R2282:2303 VFA.Priqueue List_Priqueue priqueue def
+binder 2278:2278 <> p:32
+R2311:2328 VFA.Priqueue List_Priqueue priq def
+R2330:2330 VFA.PriqueueTest <> p:32 var
+R2335:2337 Coq.Init.Logic <> iff def
+R2391:2392 Coq.Init.Logic <> eq ind
+R2395:2400 Coq.Init.Datatypes <> option ind
+R2403:2406 Coq.Init.Datatypes <> prod ind
+R2413:2416 Coq.Init.Datatypes <> list ind
+R2418:2420 Coq.Init.Datatypes <> nat ind
+R2408:2410 Coq.Init.Datatypes <> nat ind
+R2426:2449 VFA.Priqueue List_Priqueue delete_max def
+R2451:2451 VFA.PriqueueTest <> p:32 var
+R2462:2465 Coq.Init.Datatypes <> None constr
+R2468:2471 Coq.Init.Datatypes <> prod ind
+R2478:2481 Coq.Init.Datatypes <> list ind
+R2483:2485 Coq.Init.Datatypes <> nat ind
+R2473:2475 Coq.Init.Datatypes <> nat ind
+R2340:2356 VFA.Priqueue List_Priqueue Abs def
+R2358:2358 VFA.PriqueueTest <> p:32 var
+R2362:2364 Coq.Init.Datatypes <> nil constr
+R2366:2382 VFA.Priqueue List_Priqueue key def
+R2541:2576 VFA.Priqueue List_Priqueue delete_max_None_relate prfax
+def 2579:2587 <> Unnamed_thm
+R2584:2587 Coq.Init.Logic <> True ind
+R2691:2726 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+R2745:2766 VFA.Priqueue List_Priqueue priqueue def
+binder 2739:2739 <> p:33
+binder 2741:2741 <> q:34
+R2774:2776 Coq.Init.Datatypes <> nat ind
+binder 2770:2770 <> k:35
+R2791:2794 Coq.Init.Datatypes <> list ind
+R2796:2812 VFA.Priqueue List_Priqueue key def
+binder 2783:2784 <> pl:36
+binder 2786:2787 <> ql:37
+R2820:2837 VFA.Priqueue List_Priqueue priq def
+R2839:2839 VFA.PriqueueTest <> p:33 var
+R2850:2866 VFA.Priqueue List_Priqueue Abs def
+R2868:2868 VFA.PriqueueTest <> p:33 var
+R2870:2871 VFA.PriqueueTest <> pl:36 var
+R2883:2884 Coq.Init.Logic <> eq ind
+R2887:2892 Coq.Init.Datatypes <> option ind
+R2895:2898 Coq.Init.Datatypes <> prod ind
+R2905:2908 Coq.Init.Datatypes <> list ind
+R2910:2912 Coq.Init.Datatypes <> nat ind
+R2900:2902 Coq.Init.Datatypes <> nat ind
+R2918:2941 VFA.Priqueue List_Priqueue delete_max def
+R2943:2943 VFA.PriqueueTest <> p:33 var
+R2958:2961 Coq.Init.Datatypes <> Some constr
+R2964:2967 Coq.Init.Datatypes <> prod ind
+R2973:2994 VFA.Priqueue List_Priqueue priqueue def
+R2969:2971 Coq.Init.Datatypes <> nat ind
+R3012:3015 Coq.Init.Datatypes <> pair constr
+R3017:3019 Coq.Init.Datatypes <> nat ind
+R3021:3042 VFA.Priqueue List_Priqueue priqueue def
+R3044:3044 VFA.PriqueueTest <> k:35 var
+R3046:3046 VFA.PriqueueTest <> q:34 var
+R3059:3075 VFA.Priqueue List_Priqueue Abs def
+R3077:3077 VFA.PriqueueTest <> q:34 var
+R3079:3080 VFA.PriqueueTest <> ql:37 var
+R3085:3087 Coq.Init.Logic <> and ind
+R3159:3169 Coq.Lists.List <> Forall ind
+R3171:3173 Coq.Init.Datatypes <> nat ind
+R3176:3177 Coq.Init.Peano <> ge def
+R3179:3179 VFA.PriqueueTest <> k:35 var
+R3182:3183 VFA.PriqueueTest <> ql:37 var
+R3091:3113 Coq.Sorting.Permutation <> Permutation ind
+R3115:3131 VFA.Priqueue List_Priqueue key def
+R3133:3134 VFA.PriqueueTest <> pl:36 var
+R3138:3141 Coq.Init.Datatypes <> cons constr
+R3143:3145 Coq.Init.Datatypes <> nat ind
+R3147:3147 VFA.PriqueueTest <> k:35 var
+R3149:3150 VFA.PriqueueTest <> ql:37 var
+R2691:2726 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+R2745:2766 VFA.Priqueue List_Priqueue priqueue def
+binder 2739:2739 <> p:38
+binder 2741:2741 <> q:39
+R2774:2776 Coq.Init.Datatypes <> nat ind
+binder 2770:2770 <> k:40
+R2791:2794 Coq.Init.Datatypes <> list ind
+R2796:2812 VFA.Priqueue List_Priqueue key def
+binder 2783:2784 <> pl:41
+binder 2786:2787 <> ql:42
+R2820:2837 VFA.Priqueue List_Priqueue priq def
+R2839:2839 VFA.PriqueueTest <> p:38 var
+R2850:2866 VFA.Priqueue List_Priqueue Abs def
+R2868:2868 VFA.PriqueueTest <> p:38 var
+R2870:2871 VFA.PriqueueTest <> pl:41 var
+R2883:2884 Coq.Init.Logic <> eq ind
+R2887:2892 Coq.Init.Datatypes <> option ind
+R2895:2898 Coq.Init.Datatypes <> prod ind
+R2905:2908 Coq.Init.Datatypes <> list ind
+R2910:2912 Coq.Init.Datatypes <> nat ind
+R2900:2902 Coq.Init.Datatypes <> nat ind
+R2918:2941 VFA.Priqueue List_Priqueue delete_max def
+R2943:2943 VFA.PriqueueTest <> p:38 var
+R2958:2961 Coq.Init.Datatypes <> Some constr
+R2964:2967 Coq.Init.Datatypes <> prod ind
+R2973:2994 VFA.Priqueue List_Priqueue priqueue def
+R2969:2971 Coq.Init.Datatypes <> nat ind
+R3012:3015 Coq.Init.Datatypes <> pair constr
+R3017:3019 Coq.Init.Datatypes <> nat ind
+R3021:3042 VFA.Priqueue List_Priqueue priqueue def
+R3044:3044 VFA.PriqueueTest <> k:40 var
+R3046:3046 VFA.PriqueueTest <> q:39 var
+R3059:3075 VFA.Priqueue List_Priqueue Abs def
+R3077:3077 VFA.PriqueueTest <> q:39 var
+R3079:3080 VFA.PriqueueTest <> ql:42 var
+R3085:3087 Coq.Init.Logic <> and ind
+R3159:3169 Coq.Lists.List <> Forall ind
+R3171:3173 Coq.Init.Datatypes <> nat ind
+R3176:3177 Coq.Init.Peano <> ge def
+R3179:3179 VFA.PriqueueTest <> k:40 var
+R3182:3183 VFA.PriqueueTest <> ql:42 var
+R3091:3113 Coq.Sorting.Permutation <> Permutation ind
+R3115:3131 VFA.Priqueue List_Priqueue key def
+R3133:3134 VFA.PriqueueTest <> pl:41 var
+R3138:3141 Coq.Init.Datatypes <> cons constr
+R3143:3145 Coq.Init.Datatypes <> nat ind
+R3147:3147 VFA.PriqueueTest <> k:40 var
+R3149:3150 VFA.PriqueueTest <> ql:42 var
+R3236:3271 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+def 3274:3282 <> Unnamed_thm
+R3279:3282 Coq.Init.Logic <> True ind
+R3388:3423 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+R3442:3463 VFA.Priqueue List_Priqueue priqueue def
+binder 3436:3436 <> p:43
+binder 3438:3438 <> q:44
+R3471:3473 Coq.Init.Datatypes <> nat ind
+binder 3467:3467 <> k:45
+R3488:3491 Coq.Init.Datatypes <> list ind
+R3493:3509 VFA.Priqueue List_Priqueue key def
+binder 3480:3481 <> pl:46
+binder 3483:3484 <> ql:47
+R3517:3534 VFA.Priqueue List_Priqueue priq def
+R3536:3536 VFA.PriqueueTest <> p:43 var
+R3547:3563 VFA.Priqueue List_Priqueue Abs def
+R3565:3565 VFA.PriqueueTest <> p:43 var
+R3567:3568 VFA.PriqueueTest <> pl:46 var
+R3580:3581 Coq.Init.Logic <> eq ind
+R3584:3589 Coq.Init.Datatypes <> option ind
+R3592:3595 Coq.Init.Datatypes <> prod ind
+R3602:3605 Coq.Init.Datatypes <> list ind
+R3607:3609 Coq.Init.Datatypes <> nat ind
+R3597:3599 Coq.Init.Datatypes <> nat ind
+R3615:3638 VFA.Priqueue List_Priqueue delete_max def
+R3640:3640 VFA.PriqueueTest <> p:43 var
+R3655:3658 Coq.Init.Datatypes <> Some constr
+R3661:3664 Coq.Init.Datatypes <> prod ind
+R3670:3691 VFA.Priqueue List_Priqueue priqueue def
+R3666:3668 Coq.Init.Datatypes <> nat ind
+R3709:3712 Coq.Init.Datatypes <> pair constr
+R3714:3716 Coq.Init.Datatypes <> nat ind
+R3718:3739 VFA.Priqueue List_Priqueue priqueue def
+R3741:3741 VFA.PriqueueTest <> k:45 var
+R3743:3743 VFA.PriqueueTest <> q:44 var
+R3756:3772 VFA.Priqueue List_Priqueue Abs def
+R3774:3774 VFA.PriqueueTest <> q:44 var
+R3776:3777 VFA.PriqueueTest <> ql:47 var
+R3782:3784 Coq.Init.Logic <> and ind
+R3856:3866 Coq.Lists.List <> Forall ind
+R3868:3870 Coq.Init.Datatypes <> nat ind
+R3873:3874 Coq.Init.Peano <> ge def
+R3876:3876 VFA.PriqueueTest <> k:45 var
+R3879:3880 VFA.PriqueueTest <> ql:47 var
+R3788:3810 Coq.Sorting.Permutation <> Permutation ind
+R3812:3828 VFA.Priqueue List_Priqueue key def
+R3830:3831 VFA.PriqueueTest <> pl:46 var
+R3835:3838 Coq.Init.Datatypes <> cons constr
+R3840:3842 Coq.Init.Datatypes <> nat ind
+R3844:3844 VFA.PriqueueTest <> k:45 var
+R3846:3847 VFA.PriqueueTest <> ql:47 var
+R3388:3423 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+R3442:3463 VFA.Priqueue List_Priqueue priqueue def
+binder 3436:3436 <> p:48
+binder 3438:3438 <> q:49
+R3471:3473 Coq.Init.Datatypes <> nat ind
+binder 3467:3467 <> k:50
+R3488:3491 Coq.Init.Datatypes <> list ind
+R3493:3509 VFA.Priqueue List_Priqueue key def
+binder 3480:3481 <> pl:51
+binder 3483:3484 <> ql:52
+R3517:3534 VFA.Priqueue List_Priqueue priq def
+R3536:3536 VFA.PriqueueTest <> p:48 var
+R3547:3563 VFA.Priqueue List_Priqueue Abs def
+R3565:3565 VFA.PriqueueTest <> p:48 var
+R3567:3568 VFA.PriqueueTest <> pl:51 var
+R3580:3581 Coq.Init.Logic <> eq ind
+R3584:3589 Coq.Init.Datatypes <> option ind
+R3592:3595 Coq.Init.Datatypes <> prod ind
+R3602:3605 Coq.Init.Datatypes <> list ind
+R3607:3609 Coq.Init.Datatypes <> nat ind
+R3597:3599 Coq.Init.Datatypes <> nat ind
+R3615:3638 VFA.Priqueue List_Priqueue delete_max def
+R3640:3640 VFA.PriqueueTest <> p:48 var
+R3655:3658 Coq.Init.Datatypes <> Some constr
+R3661:3664 Coq.Init.Datatypes <> prod ind
+R3670:3691 VFA.Priqueue List_Priqueue priqueue def
+R3666:3668 Coq.Init.Datatypes <> nat ind
+R3709:3712 Coq.Init.Datatypes <> pair constr
+R3714:3716 Coq.Init.Datatypes <> nat ind
+R3718:3739 VFA.Priqueue List_Priqueue priqueue def
+R3741:3741 VFA.PriqueueTest <> k:50 var
+R3743:3743 VFA.PriqueueTest <> q:49 var
+R3756:3772 VFA.Priqueue List_Priqueue Abs def
+R3774:3774 VFA.PriqueueTest <> q:49 var
+R3776:3777 VFA.PriqueueTest <> ql:52 var
+R3782:3784 Coq.Init.Logic <> and ind
+R3856:3866 Coq.Lists.List <> Forall ind
+R3868:3870 Coq.Init.Datatypes <> nat ind
+R3873:3874 Coq.Init.Peano <> ge def
+R3876:3876 VFA.PriqueueTest <> k:50 var
+R3879:3880 VFA.PriqueueTest <> ql:52 var
+R3788:3810 Coq.Sorting.Permutation <> Permutation ind
+R3812:3828 VFA.Priqueue List_Priqueue key def
+R3830:3831 VFA.PriqueueTest <> pl:51 var
+R3835:3838 Coq.Init.Datatypes <> cons constr
+R3840:3842 Coq.Init.Datatypes <> nat ind
+R3844:3844 VFA.PriqueueTest <> k:50 var
+R3846:3847 VFA.PriqueueTest <> ql:52 var
+R3933:3968 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+def 3971:3979 <> Unnamed_thm
+R3976:3979 Coq.Init.Logic <> True ind
+R5142:5166 VFA.Priqueue List_Priqueue select_perm prfax
+R5250:5281 VFA.Priqueue List_Priqueue select_biggest_aux prfax
+R5361:5388 VFA.Priqueue List_Priqueue select_biggest prfax
+R5476:5511 VFA.Priqueue List_Priqueue delete_max_None_relate prfax
+R5599:5634 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax
+R5722:5757 VFA.Priqueue List_Priqueue delete_max_Some_relate prfax

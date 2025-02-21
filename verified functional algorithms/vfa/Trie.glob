@@ -1,0 +1,934 @@
+DIGEST eaae311c59fb324ada5fde6b82f212f3
+FVFA.Trie
+R3301:3314 Coq.Strings.String <> <> lib
+R3367:3372 Coq.ZArith.ZArith <> <> lib
+R3399:3404 Coq.PArith.PArith <> <> lib
+R3431:3434 VFA.Perm <> <> lib
+R3461:3464 VFA.Maps <> <> lib
+R3474:3497 Coq.Logic.FunctionalExtensionality <> <> mod
+mod 3508:3515 <> VerySlow
+def 3528:3531 VerySlow loop
+R3541:3544 Coq.Init.Datatypes <> list ind
+R3546:3548 Coq.Init.Datatypes <> nat ind
+binder 3534:3538 <> input:1
+R3555:3557 Coq.Init.Datatypes <> nat ind
+binder 3552:3552 <> c:2
+R3568:3576 VFA.Maps <> total_map def
+R3578:3581 Coq.Init.Datatypes <> bool ind
+binder 3561:3565 <> table:3
+R3586:3588 Coq.Init.Datatypes <> nat ind
+R3601:3605 VFA.Trie <> input:1 var
+R3616:3618 Coq.Init.Datatypes <> nil constr
+R3623:3623 VFA.Trie <> c:2 var
+R3630:3631 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3641:3645 VFA.Trie <> table:3 var
+R3715:3718 VFA.Trie <> loop:4 def
+R3726:3733 VFA.Maps <> t_update def
+R3743:3746 Coq.Init.Datatypes <> true constr
+R3735:3739 VFA.Trie <> table:3 var
+R3723:3723 VFA.Trie <> c:2 var
+R3672:3675 VFA.Trie <> loop:4 def
+R3686:3690 VFA.Trie <> table:3 var
+R3682:3682 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R3681:3681 VFA.Trie <> c:2 var
+def 3767:3776 VerySlow collisions
+R3786:3789 Coq.Init.Datatypes <> list ind
+R3791:3793 Coq.Init.Datatypes <> nat ind
+binder 3779:3783 <> input:6
+R3798:3800 Coq.Init.Datatypes <> nat ind
+R3812:3815 VFA.Trie VerySlow loop def
+R3817:3821 VFA.Trie <> input:6 var
+R3826:3832 VFA.Maps <> t_empty def
+R3834:3838 Coq.Init.Datatypes <> false constr
+def 3851:3863 VerySlow collisions_pi
+R3894:3896 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3866:3875 VFA.Trie VerySlow collisions def
+R3877:3877 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3879:3879 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3881:3881 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3883:3883 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3885:3885 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3887:3887 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3889:3889 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3891:3891 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3893:3893 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R5031:5038 VFA.Trie VerySlow <> mod
+mod 5478:5485 <> Integers
+ind 5539:5546 Integers positive
+constr 5561:5562 Integers xI
+constr 5591:5592 Integers xO
+constr 5621:5622 Integers xH
+R5574:5577 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5566:5573 VFA.Trie <> positive:7 ind
+R5578:5585 VFA.Trie <> positive:7 ind
+R5604:5607 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5596:5603 VFA.Trie <> positive:7 ind
+R5608:5615 VFA.Trie <> positive:7 ind
+R5626:5633 VFA.Trie <> positive:7 ind
+scheme 5539:5546 Integers positive_rect
+scheme 5539:5546 Integers positive_ind
+scheme 5539:5546 Integers positive_rec
+scheme 5539:5546 Integers positive_sind
+def 5820:5822 Integers ten
+R5827:5828 VFA.Trie Integers xO constr
+R5831:5832 VFA.Trie Integers xI constr
+R5835:5836 VFA.Trie Integers xO constr
+R5838:5839 VFA.Trie Integers xH constr
+def 5907:5918 Integers positive2nat
+R5924:5931 VFA.Trie Integers positive ind
+binder 5921:5921 <> p:9
+R5936:5938 Coq.Init.Datatypes <> nat ind
+R5951:5951 VFA.Trie <> p:9 var
+R5962:5963 VFA.Trie Integers xI constr
+R5971:5973 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R5975:5977 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R5978:5989 VFA.Trie <> positive2nat:10 def
+R5997:5998 VFA.Trie Integers xO constr
+R6006:6008 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R6010:6012 Coq.Init.Peano <> ::nat_scope:x_'*'_x not
+R6013:6024 VFA.Trie <> positive2nat:10 def
+R6032:6033 VFA.Trie Integers xH constr
+R6063:6074 VFA.Trie Integers positive2nat def
+R6076:6078 VFA.Trie Integers ten def
+def 6278:6292 Integers print_in_binary
+R6298:6305 VFA.Trie Integers positive ind
+binder 6295:6295 <> p:12
+R6310:6313 Coq.Init.Datatypes <> list ind
+R6315:6317 Coq.Init.Datatypes <> nat ind
+R6330:6330 VFA.Trie <> p:12 var
+R6341:6342 VFA.Trie Integers xI constr
+R6366:6369 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R6349:6363 VFA.Trie <> print_in_binary:13 def
+R6370:6370 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6372:6372 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6378:6379 VFA.Trie Integers xO constr
+R6402:6405 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R6385:6399 VFA.Trie <> print_in_binary:13 def
+R6406:6406 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6408:6408 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6414:6415 VFA.Trie Integers xH constr
+R6420:6420 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6422:6422 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6447:6461 VFA.Trie Integers print_in_binary def
+R6463:6465 VFA.Trie Integers ten def
+R6634:6635 VFA.Trie Integers xI constr
+not 6622:6622 Integers :::x_'~'_'1'
+R6716:6717 VFA.Trie Integers xO constr
+not 6704:6704 Integers :::x_'~'_'0'
+def 7464:7467 Integers succ
+binder 7469:7469 <> x:15
+R7482:7482 VFA.Trie <> x:15 var
+R7496:7497 VFA.Trie Integers :::x_'~'_'1' not
+R7502:7502 VFA.Trie Integers :::x_'~'_'0' not
+R7509:7511 VFA.Trie Integers :::x_'~'_'0' not
+R7503:7506 VFA.Trie <> succ:16 def
+R7520:7521 VFA.Trie Integers :::x_'~'_'0' not
+R7527:7528 VFA.Trie Integers :::x_'~'_'1' not
+R7536:7537 VFA.Trie Integers xH constr
+R7544:7545 VFA.Trie Integers :::x_'~'_'0' not
+R7542:7543 VFA.Trie Integers xH constr
+def 7665:7668 Integers addc
+R7678:7681 Coq.Init.Datatypes <> bool ind
+binder 7671:7675 <> carry:18
+R7690:7697 VFA.Trie Integers positive ind
+binder 7685:7685 <> x:19
+binder 7687:7687 <> y:20
+R7713:7720 VFA.Trie Integers positive ind
+R7743:7743 VFA.Trie <> y:20 var
+R7740:7740 VFA.Trie <> x:19 var
+R7733:7737 VFA.Trie <> carry:18 var
+R7756:7760 Coq.Init.Datatypes <> false constr
+R7764:7765 VFA.Trie Integers :::x_'~'_'1' not
+R7769:7770 VFA.Trie Integers :::x_'~'_'1' not
+R7775:7775 VFA.Trie Integers :::x_'~'_'0' not
+R7789:7791 VFA.Trie Integers :::x_'~'_'0' not
+R7776:7779 VFA.Trie <> addc:21 def
+R7781:7784 Coq.Init.Datatypes <> true constr
+R7799:7803 Coq.Init.Datatypes <> false constr
+R7807:7808 VFA.Trie Integers :::x_'~'_'1' not
+R7812:7813 VFA.Trie Integers :::x_'~'_'0' not
+R7818:7818 VFA.Trie Integers :::x_'~'_'1' not
+R7833:7835 VFA.Trie Integers :::x_'~'_'1' not
+R7819:7822 VFA.Trie <> addc:21 def
+R7824:7828 Coq.Init.Datatypes <> false constr
+R7843:7847 Coq.Init.Datatypes <> false constr
+R7851:7852 VFA.Trie Integers :::x_'~'_'1' not
+R7855:7856 VFA.Trie Integers xH constr
+R7861:7861 VFA.Trie Integers :::x_'~'_'0' not
+R7868:7870 VFA.Trie Integers :::x_'~'_'0' not
+R7862:7865 VFA.Trie Integers succ def
+R7878:7882 Coq.Init.Datatypes <> false constr
+R7886:7887 VFA.Trie Integers :::x_'~'_'0' not
+R7891:7892 VFA.Trie Integers :::x_'~'_'1' not
+R7897:7897 VFA.Trie Integers :::x_'~'_'1' not
+R7912:7914 VFA.Trie Integers :::x_'~'_'1' not
+R7898:7901 VFA.Trie <> addc:21 def
+R7903:7907 Coq.Init.Datatypes <> false constr
+R7922:7926 Coq.Init.Datatypes <> false constr
+R7930:7931 VFA.Trie Integers :::x_'~'_'0' not
+R7935:7936 VFA.Trie Integers :::x_'~'_'0' not
+R7941:7941 VFA.Trie Integers :::x_'~'_'0' not
+R7956:7958 VFA.Trie Integers :::x_'~'_'0' not
+R7942:7945 VFA.Trie <> addc:21 def
+R7947:7951 Coq.Init.Datatypes <> false constr
+R7966:7970 Coq.Init.Datatypes <> false constr
+R7974:7975 VFA.Trie Integers :::x_'~'_'0' not
+R7978:7979 VFA.Trie Integers xH constr
+R7985:7986 VFA.Trie Integers :::x_'~'_'1' not
+R7994:7998 Coq.Init.Datatypes <> false constr
+R8001:8002 VFA.Trie Integers xH constr
+R8006:8007 VFA.Trie Integers :::x_'~'_'1' not
+R8012:8012 VFA.Trie Integers :::x_'~'_'0' not
+R8019:8021 VFA.Trie Integers :::x_'~'_'0' not
+R8013:8016 VFA.Trie Integers succ def
+R8029:8033 Coq.Init.Datatypes <> false constr
+R8036:8037 VFA.Trie Integers xH constr
+R8041:8042 VFA.Trie Integers :::x_'~'_'0' not
+R8048:8049 VFA.Trie Integers :::x_'~'_'1' not
+R8057:8061 Coq.Init.Datatypes <> false constr
+R8064:8065 VFA.Trie Integers xH constr
+R8068:8069 VFA.Trie Integers xH constr
+R8076:8077 VFA.Trie Integers :::x_'~'_'0' not
+R8074:8075 VFA.Trie Integers xH constr
+R8085:8088 Coq.Init.Datatypes <> true constr
+R8092:8093 VFA.Trie Integers :::x_'~'_'1' not
+R8097:8098 VFA.Trie Integers :::x_'~'_'1' not
+R8103:8103 VFA.Trie Integers :::x_'~'_'1' not
+R8117:8119 VFA.Trie Integers :::x_'~'_'1' not
+R8104:8107 VFA.Trie <> addc:21 def
+R8109:8112 Coq.Init.Datatypes <> true constr
+R8127:8130 Coq.Init.Datatypes <> true constr
+R8134:8135 VFA.Trie Integers :::x_'~'_'1' not
+R8139:8140 VFA.Trie Integers :::x_'~'_'0' not
+R8145:8145 VFA.Trie Integers :::x_'~'_'0' not
+R8159:8161 VFA.Trie Integers :::x_'~'_'0' not
+R8146:8149 VFA.Trie <> addc:21 def
+R8151:8154 Coq.Init.Datatypes <> true constr
+R8169:8172 Coq.Init.Datatypes <> true constr
+R8176:8177 VFA.Trie Integers :::x_'~'_'1' not
+R8180:8181 VFA.Trie Integers xH constr
+R8186:8186 VFA.Trie Integers :::x_'~'_'1' not
+R8193:8195 VFA.Trie Integers :::x_'~'_'1' not
+R8187:8190 VFA.Trie Integers succ def
+R8203:8206 Coq.Init.Datatypes <> true constr
+R8210:8211 VFA.Trie Integers :::x_'~'_'0' not
+R8215:8216 VFA.Trie Integers :::x_'~'_'1' not
+R8221:8221 VFA.Trie Integers :::x_'~'_'0' not
+R8235:8237 VFA.Trie Integers :::x_'~'_'0' not
+R8222:8225 VFA.Trie <> addc:21 def
+R8227:8230 Coq.Init.Datatypes <> true constr
+R8245:8248 Coq.Init.Datatypes <> true constr
+R8252:8253 VFA.Trie Integers :::x_'~'_'0' not
+R8257:8258 VFA.Trie Integers :::x_'~'_'0' not
+R8263:8263 VFA.Trie Integers :::x_'~'_'1' not
+R8278:8280 VFA.Trie Integers :::x_'~'_'1' not
+R8264:8267 VFA.Trie <> addc:21 def
+R8269:8273 Coq.Init.Datatypes <> false constr
+R8288:8291 Coq.Init.Datatypes <> true constr
+R8295:8296 VFA.Trie Integers :::x_'~'_'0' not
+R8299:8300 VFA.Trie Integers xH constr
+R8305:8305 VFA.Trie Integers :::x_'~'_'0' not
+R8312:8314 VFA.Trie Integers :::x_'~'_'0' not
+R8306:8309 VFA.Trie Integers succ def
+R8322:8325 Coq.Init.Datatypes <> true constr
+R8328:8329 VFA.Trie Integers xH constr
+R8333:8334 VFA.Trie Integers :::x_'~'_'1' not
+R8339:8339 VFA.Trie Integers :::x_'~'_'1' not
+R8346:8348 VFA.Trie Integers :::x_'~'_'1' not
+R8340:8343 VFA.Trie Integers succ def
+R8356:8359 Coq.Init.Datatypes <> true constr
+R8362:8363 VFA.Trie Integers xH constr
+R8367:8368 VFA.Trie Integers :::x_'~'_'0' not
+R8373:8373 VFA.Trie Integers :::x_'~'_'0' not
+R8380:8382 VFA.Trie Integers :::x_'~'_'0' not
+R8374:8377 VFA.Trie Integers succ def
+R8390:8393 Coq.Init.Datatypes <> true constr
+R8396:8397 VFA.Trie Integers xH constr
+R8400:8401 VFA.Trie Integers xH constr
+R8408:8409 VFA.Trie Integers :::x_'~'_'1' not
+R8406:8407 VFA.Trie Integers xH constr
+def 8430:8432 Integers add
+R8440:8447 VFA.Trie Integers positive ind
+binder 8435:8435 <> x:25
+binder 8437:8437 <> y:26
+R8452:8459 VFA.Trie Integers positive ind
+R8464:8467 VFA.Trie Integers addc def
+R8469:8473 Coq.Init.Datatypes <> false constr
+R8475:8475 VFA.Trie <> x:25 var
+R8477:8477 VFA.Trie <> y:26 var
+prf 8542:8553 Integers succ_correct
+binder 8563:8563 <> p:27
+R8590:8592 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8569:8580 VFA.Trie Integers positive2nat def
+R8583:8586 VFA.Trie Integers succ def
+R8588:8588 VFA.Trie <> p:27 var
+R8593:8593 Coq.Init.Datatypes <> S constr
+R8596:8607 VFA.Trie Integers positive2nat def
+R8609:8609 VFA.Trie <> p:27 var
+prf 9208:9219 Integers addc_correct
+R9233:9236 Coq.Init.Datatypes <> bool ind
+binder 9230:9230 <> c:28
+R9245:9252 VFA.Trie Integers positive ind
+binder 9240:9240 <> p:29
+binder 9242:9242 <> q:30
+R9284:9294 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9259:9270 VFA.Trie Integers positive2nat def
+R9273:9276 VFA.Trie Integers addc def
+R9278:9278 VFA.Trie <> c:28 var
+R9280:9280 VFA.Trie <> p:29 var
+R9282:9282 VFA.Trie <> q:30 var
+R9332:9334 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R9295:9295 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R9314:9317 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R9299:9299 VFA.Trie <> c:28 var
+R9318:9329 VFA.Trie Integers positive2nat def
+R9331:9331 VFA.Trie <> p:29 var
+R9335:9346 VFA.Trie Integers positive2nat def
+R9348:9348 VFA.Trie <> q:30 var
+prf 9396:9406 Integers add_correct
+R9422:9429 VFA.Trie Integers positive ind
+binder 9417:9417 <> p:31
+binder 9419:9419 <> q:32
+R9458:9460 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9436:9447 VFA.Trie Integers positive2nat def
+R9450:9452 VFA.Trie Integers add def
+R9454:9454 VFA.Trie <> p:31 var
+R9456:9456 VFA.Trie <> q:32 var
+R9475:9477 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R9461:9472 VFA.Trie Integers positive2nat def
+R9474:9474 VFA.Trie <> p:31 var
+R9478:9489 VFA.Trie Integers positive2nat def
+R9491:9491 VFA.Trie <> q:32 var
+R9516:9518 VFA.Trie Integers add def
+R9527:9538 VFA.Trie Integers addc_correct prfax
+R9527:9538 VFA.Trie Integers addc_correct prfax
+ind 10503:10512 Integers comparison
+constr 10527:10528 Integers Eq
+constr 10545:10546 Integers Lt
+constr 10563:10564 Integers Gt
+R10532:10541 VFA.Trie <> comparison:33 ind
+R10550:10559 VFA.Trie <> comparison:33 ind
+R10568:10577 VFA.Trie <> comparison:33 ind
+scheme 10503:10512 Integers comparison_rect
+scheme 10503:10512 Integers comparison_ind
+scheme 10503:10512 Integers comparison_rec
+scheme 10503:10512 Integers comparison_sind
+def 10648:10654 Integers compare
+binder 10656:10656 <> x:35
+binder 10658:10658 <> y:36
+R10684:10684 VFA.Trie <> y:36 var
+R10681:10681 VFA.Trie <> x:35 var
+R10698:10699 VFA.Trie Integers :::x_'~'_'1' not
+R10703:10704 VFA.Trie Integers :::x_'~'_'1' not
+R10709:10715 VFA.Trie <> compare:37 def
+R10728:10729 VFA.Trie Integers :::x_'~'_'1' not
+R10733:10734 VFA.Trie Integers :::x_'~'_'0' not
+R10745:10751 VFA.Trie <> compare:37 def
+R10762:10763 VFA.Trie Integers Lt constr
+R10768:10769 VFA.Trie Integers Lt constr
+R10778:10779 VFA.Trie Integers Gt constr
+R10792:10793 VFA.Trie Integers :::x_'~'_'1' not
+R10796:10797 VFA.Trie Integers xH constr
+R10802:10803 VFA.Trie Integers Gt constr
+R10889:10890 VFA.Trie Integers Lt constr
+prf 10906:10921 Integers positive2nat_pos
+binder 10932:10932 <> p:40
+R10949:10951 Coq.Init.Peano <> ::nat_scope:x_'>'_x not
+R10935:10946 VFA.Trie Integers positive2nat def
+R10948:10948 VFA.Trie <> p:40 var
+prf 11009:11023 Integers compare_correct
+binder 11034:11034 <> x:41
+binder 11036:11036 <> y:42
+R11047:11053 VFA.Trie Integers compare def
+R11055:11055 VFA.Trie <> x:41 var
+R11057:11057 VFA.Trie <> y:42 var
+R11068:11069 VFA.Trie Integers Lt constr
+R11088:11090 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R11074:11085 VFA.Trie Integers positive2nat def
+R11087:11087 VFA.Trie <> x:41 var
+R11091:11102 VFA.Trie Integers positive2nat def
+R11104:11104 VFA.Trie <> y:42 var
+R11110:11111 VFA.Trie Integers Eq constr
+R11130:11132 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11116:11127 VFA.Trie Integers positive2nat def
+R11129:11129 VFA.Trie <> x:41 var
+R11133:11144 VFA.Trie Integers positive2nat def
+R11146:11146 VFA.Trie <> y:42 var
+R11152:11153 VFA.Trie Integers Gt constr
+R11172:11174 Coq.Init.Peano <> ::nat_scope:x_'>'_x not
+R11158:11169 VFA.Trie Integers positive2nat def
+R11171:11171 VFA.Trie <> x:41 var
+R11175:11186 VFA.Trie Integers positive2nat def
+R11188:11188 VFA.Trie <> y:42 var
+ind 11595:11595 Integers Z
+constr 11610:11611 Integers Z0
+constr 11621:11624 Integers Zpos
+constr 11646:11649 Integers Zneg
+R11615:11615 VFA.Trie <> Z:43 ind
+R11636:11639 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11628:11635 VFA.Trie Integers positive ind
+R11640:11640 VFA.Trie <> Z:43 ind
+R11661:11664 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11653:11660 VFA.Trie Integers positive ind
+R11665:11665 VFA.Trie <> Z:43 ind
+scheme 11595:11595 Integers Z_rect
+scheme 11595:11595 Integers Z_ind
+scheme 11595:11595 Integers Z_rec
+scheme 11595:11595 Integers Z_sind
+R11982:11989 VFA.Trie Integers <> mod
+R12388:12398 Coq.PArith.BinPos Pos compare def
+R12453:12459 Coq.PArith.BinPos Pos add def
+R12510:12514 Coq.ZArith.BinInt Z add def
+mod 12832:12841 <> RatherSlow
+def 12856:12865 RatherSlow total_mapz
+binder 12868:12868 <> A:45
+R12881:12884 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12880:12880 Coq.Numbers.BinNums <> Z ind
+R12885:12885 VFA.Trie <> A:45 var
+def 12900:12904 RatherSlow empty
+binder 12907:12907 <> A:46
+R12925:12925 VFA.Trie <> A:46 var
+binder 12916:12922 <> default:47
+R12930:12939 VFA.Trie RatherSlow total_mapz def
+R12941:12941 VFA.Trie <> A:46 var
+R12955:12961 VFA.Trie <> default:47 var
+def 12975:12980 RatherSlow update
+binder 12983:12983 <> A:48
+R12996:13005 VFA.Trie RatherSlow total_mapz def
+R13007:13007 VFA.Trie <> A:48 var
+binder 12992:12992 <> m:49
+R13035:13035 Coq.Numbers.BinNums <> Z ind
+binder 13031:13031 <> x:50
+R13043:13043 VFA.Trie <> A:48 var
+binder 13039:13039 <> v:51
+binder 13055:13056 <> x':52
+R13064:13068 Coq.ZArith.BinInt Z eqb def
+R13070:13070 VFA.Trie <> x:50 var
+R13072:13073 VFA.Trie <> x':52 var
+R13087:13087 VFA.Trie <> m:49 var
+R13089:13090 VFA.Trie <> x':52 var
+R13080:13080 VFA.Trie <> v:51 var
+def 13103:13106 RatherSlow loop
+R13116:13119 Coq.Init.Datatypes <> list ind
+R13121:13121 Coq.Numbers.BinNums <> Z ind
+binder 13109:13113 <> input:53
+R13128:13128 Coq.Numbers.BinNums <> Z ind
+binder 13125:13125 <> c:54
+R13139:13148 VFA.Trie RatherSlow total_mapz def
+R13150:13153 Coq.Init.Datatypes <> bool ind
+binder 13132:13136 <> table:55
+R13158:13158 Coq.Numbers.BinNums <> Z ind
+R13171:13175 VFA.Trie <> input:53 var
+R13186:13188 Coq.Init.Datatypes <> nil constr
+R13193:13193 VFA.Trie <> c:54 var
+R13200:13201 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R13211:13215 VFA.Trie <> table:55 var
+R13285:13288 VFA.Trie <> loop:56 def
+R13296:13301 VFA.Trie RatherSlow update def
+R13311:13314 Coq.Init.Datatypes <> true constr
+R13303:13307 VFA.Trie <> table:55 var
+R13293:13293 VFA.Trie <> c:54 var
+R13242:13245 VFA.Trie <> loop:56 def
+R13256:13260 VFA.Trie <> table:55 var
+R13252:13252 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13251:13251 VFA.Trie <> c:54 var
+def 13335:13344 RatherSlow collisions
+R13354:13357 Coq.Init.Datatypes <> list ind
+R13359:13359 Coq.Numbers.BinNums <> Z ind
+binder 13347:13351 <> input:58
+R13365:13368 VFA.Trie RatherSlow loop def
+R13370:13374 VFA.Trie <> input:58 var
+R13379:13383 VFA.Trie RatherSlow empty def
+R13385:13389 Coq.Init.Datatypes <> false constr
+def 13402:13414 RatherSlow collisions_pi
+R13447:13449 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13417:13426 VFA.Trie RatherSlow collisions def
+R13428:13428 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13430:13430 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13432:13432 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13434:13434 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13436:13436 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13438:13438 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13440:13440 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13442:13442 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13444:13444 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R13485:13494 VFA.Trie RatherSlow <> mod
+def 15315:15350 <> Unnamed_thm
+R15333:15335 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15336:15337 Coq.Numbers.BinNums <> xO constr
+R15340:15341 Coq.Numbers.BinNums <> xI constr
+R15344:15345 Coq.Numbers.BinNums <> xO constr
+R15347:15348 Coq.Numbers.BinNums <> xH constr
+ind 15652:15655 <> trie
+constr 15677:15680 <> Leaf
+constr 15697:15700 <> Node
+binder 15658:15658 <> A:59
+R15684:15687 VFA.Trie <> trie:60 ind
+R15689:15689 VFA.Trie <> A:59 var
+R15710:15713 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15704:15707 VFA.Trie <> trie:60 ind
+R15709:15709 VFA.Trie <> A:59 var
+R15715:15718 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15714:15714 VFA.Trie <> A:59 var
+R15725:15728 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15719:15722 VFA.Trie <> trie:60 ind
+R15724:15724 VFA.Trie <> A:59 var
+R15729:15732 VFA.Trie <> trie:60 ind
+R15734:15734 VFA.Trie <> A:59 var
+scheme 15652:15655 <> trie_rect
+scheme 15652:15655 <> trie_ind
+scheme 15652:15655 <> trie_rec
+scheme 15652:15655 <> trie_sind
+R15747:15750 VFA.Trie <> Leaf constr
+R15747:15750 VFA.Trie <> Leaf constr
+R15767:15770 VFA.Trie <> Node constr
+R15767:15770 VFA.Trie <> Node constr
+def 15795:15804 <> trie_table
+binder 15807:15807 <> A:62
+R15828:15830 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R15827:15827 VFA.Trie <> A:62 var
+R15831:15834 VFA.Trie <> trie ind
+R15836:15836 VFA.Trie <> A:62 var
+def 15857:15861 <> empty
+binder 15864:15864 <> A:63
+R15883:15883 VFA.Trie <> A:63 var
+binder 15874:15880 <> default:64
+R15888:15897 VFA.Trie <> trie_table def
+R15899:15899 VFA.Trie <> A:63 var
+R15910:15910 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15918:15919 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15924:15924 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R15911:15917 VFA.Trie <> default:64 var
+R15920:15923 VFA.Trie <> Leaf constr
+def 15937:15940 <> look
+binder 15943:15943 <> A:65
+R15962:15962 VFA.Trie <> A:65 var
+binder 15953:15959 <> default:66
+R15969:15976 Coq.Numbers.BinNums <> positive ind
+binder 15966:15966 <> i:67
+R15983:15986 VFA.Trie <> trie ind
+R15988:15988 VFA.Trie <> A:65 var
+binder 15980:15980 <> m:68
+R15992:15992 VFA.Trie <> A:65 var
+R16007:16007 VFA.Trie <> m:68 var
+R16020:16023 VFA.Trie <> Leaf constr
+R16028:16034 VFA.Trie <> default:66 var
+R16042:16045 VFA.Trie <> Node constr
+R16070:16070 VFA.Trie <> i:67 var
+R16087:16088 Coq.Numbers.BinNums <> xH constr
+R16105:16106 Coq.Numbers.BinNums <> xO constr
+R16114:16117 VFA.Trie <> look:69 def
+R16119:16125 VFA.Trie <> default:66 var
+R16142:16143 Coq.Numbers.BinNums <> xI constr
+R16151:16154 VFA.Trie <> look:69 def
+R16156:16162 VFA.Trie <> default:66 var
+def 16202:16207 <> lookup
+binder 16210:16210 <> A:72
+R16223:16230 Coq.Numbers.BinNums <> positive ind
+binder 16220:16220 <> i:73
+R16237:16246 VFA.Trie <> trie_table def
+R16248:16248 VFA.Trie <> A:72 var
+binder 16234:16234 <> t:74
+R16253:16253 VFA.Trie <> A:72 var
+R16261:16264 VFA.Trie <> look def
+R16277:16279 Coq.Init.Datatypes <> snd def
+R16281:16281 VFA.Trie <> t:74 var
+R16274:16274 VFA.Trie <> i:73 var
+R16267:16269 Coq.Init.Datatypes <> fst def
+R16271:16271 VFA.Trie <> t:74 var
+def 16295:16297 <> ins
+binder 16300:16300 <> A:75
+binder 16309:16315 <> default:76
+R16321:16328 Coq.Numbers.BinNums <> positive ind
+binder 16318:16318 <> i:77
+R16335:16335 VFA.Trie <> A:75 var
+binder 16332:16332 <> a:78
+R16342:16345 VFA.Trie <> trie ind
+R16347:16347 VFA.Trie <> A:75 var
+binder 16339:16339 <> m:79
+R16351:16354 VFA.Trie <> trie ind
+R16356:16356 VFA.Trie <> A:75 var
+R16371:16371 VFA.Trie <> m:79 var
+R16384:16387 VFA.Trie <> Leaf constr
+R16406:16406 VFA.Trie <> i:77 var
+R16423:16424 Coq.Numbers.BinNums <> xH constr
+R16429:16432 VFA.Trie <> Node constr
+R16441:16444 VFA.Trie <> Leaf constr
+R16439:16439 VFA.Trie <> a:78 var
+R16434:16437 VFA.Trie <> Leaf constr
+R16456:16457 Coq.Numbers.BinNums <> xO constr
+R16465:16468 VFA.Trie <> Node constr
+R16502:16505 VFA.Trie <> Leaf constr
+R16494:16500 VFA.Trie <> default:76 var
+R16471:16473 VFA.Trie <> ins:80 def
+R16488:16491 VFA.Trie <> Leaf constr
+R16486:16486 VFA.Trie <> a:78 var
+R16475:16481 VFA.Trie <> default:76 var
+R16517:16518 Coq.Numbers.BinNums <> xI constr
+R16526:16529 VFA.Trie <> Node constr
+R16545:16547 VFA.Trie <> ins:80 def
+R16562:16565 VFA.Trie <> Leaf constr
+R16560:16560 VFA.Trie <> a:78 var
+R16549:16555 VFA.Trie <> default:76 var
+R16536:16542 VFA.Trie <> default:76 var
+R16531:16534 VFA.Trie <> Leaf constr
+R16586:16589 VFA.Trie <> Node constr
+R16614:16614 VFA.Trie <> i:77 var
+R16631:16632 Coq.Numbers.BinNums <> xH constr
+R16637:16640 VFA.Trie <> Node constr
+R16644:16644 VFA.Trie <> a:78 var
+R16658:16659 Coq.Numbers.BinNums <> xO constr
+R16667:16670 VFA.Trie <> Node constr
+R16673:16675 VFA.Trie <> ins:80 def
+R16688:16688 VFA.Trie <> a:78 var
+R16677:16683 VFA.Trie <> default:76 var
+R16707:16708 Coq.Numbers.BinNums <> xI constr
+R16716:16719 VFA.Trie <> Node constr
+R16726:16728 VFA.Trie <> ins:80 def
+R16741:16741 VFA.Trie <> a:78 var
+R16730:16736 VFA.Trie <> default:76 var
+def 16779:16784 <> insert
+binder 16787:16787 <> A:84
+R16800:16807 Coq.Numbers.BinNums <> positive ind
+binder 16797:16797 <> i:85
+R16814:16814 VFA.Trie <> A:84 var
+binder 16811:16811 <> a:86
+R16821:16830 VFA.Trie <> trie_table def
+R16832:16832 VFA.Trie <> A:84 var
+binder 16818:16818 <> t:87
+R16854:16863 VFA.Trie <> trie_table def
+R16865:16865 VFA.Trie <> A:84 var
+R16872:16872 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R16878:16879 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R16903:16903 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R16873:16875 Coq.Init.Datatypes <> fst def
+R16877:16877 VFA.Trie <> t:87 var
+R16880:16882 VFA.Trie <> ins def
+R16897:16899 Coq.Init.Datatypes <> snd def
+R16901:16901 VFA.Trie <> t:87 var
+R16894:16894 VFA.Trie <> a:86 var
+R16892:16892 VFA.Trie <> i:85 var
+R16885:16887 Coq.Init.Datatypes <> fst def
+R16889:16889 VFA.Trie <> t:87 var
+def 16918:16926 <> three_ten
+R16930:16939 VFA.Trie <> trie_table def
+R16941:16944 Coq.Init.Datatypes <> bool ind
+R16950:16955 VFA.Trie <> insert def
+R16965:16970 VFA.Trie <> insert def
+R16981:16985 VFA.Trie <> empty def
+R16987:16991 Coq.Init.Datatypes <> false constr
+R16975:16978 Coq.Init.Datatypes <> true constr
+R16959:16962 Coq.Init.Datatypes <> true constr
+R17013:17021 VFA.Trie <> three_ten def
+R17218:17220 Coq.Lists.List <> map def
+R17252:17252 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17254:17254 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17256:17256 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17258:17258 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17260:17260 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17262:17262 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+binder 17227:17227 <> i:88
+R17232:17237 VFA.Trie <> lookup def
+R17241:17249 VFA.Trie <> three_ten def
+R17239:17239 VFA.Trie <> i:88 var
+mod 17457:17466 <> FastEnough
+def 17479:17482 FastEnough loop
+R17492:17495 Coq.Init.Datatypes <> list ind
+R17497:17504 Coq.Numbers.BinNums <> positive ind
+binder 17485:17489 <> input:89
+R17511:17513 Coq.Init.Datatypes <> nat ind
+binder 17508:17508 <> c:90
+R17524:17533 VFA.Trie <> trie_table def
+R17535:17538 Coq.Init.Datatypes <> bool ind
+binder 17517:17521 <> table:91
+R17543:17545 Coq.Init.Datatypes <> nat ind
+R17558:17562 VFA.Trie <> input:89 var
+R17573:17575 Coq.Init.Datatypes <> nil constr
+R17580:17580 VFA.Trie <> c:90 var
+R17587:17588 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R17598:17603 VFA.Trie <> lookup def
+R17607:17611 VFA.Trie <> table:91 var
+R17679:17682 VFA.Trie <> loop:92 def
+R17690:17695 VFA.Trie <> insert def
+R17704:17708 VFA.Trie <> table:91 var
+R17699:17702 Coq.Init.Datatypes <> true constr
+R17687:17687 VFA.Trie <> c:90 var
+R17636:17639 VFA.Trie <> loop:92 def
+R17650:17654 VFA.Trie <> table:91 var
+R17646:17646 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R17647:17647 VFA.Trie <> c:90 var
+def 17729:17738 FastEnough collisions
+R17748:17751 Coq.Init.Datatypes <> list ind
+R17753:17760 Coq.Numbers.BinNums <> positive ind
+binder 17741:17745 <> input:94
+R17766:17769 VFA.Trie FastEnough loop def
+R17771:17775 VFA.Trie <> input:94 var
+R17780:17784 VFA.Trie <> empty def
+R17786:17790 Coq.Init.Datatypes <> false constr
+def 17803:17815 FastEnough collisions_pi
+R17855:17857 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17818:17827 VFA.Trie FastEnough collisions def
+R17829:17829 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17831:17831 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17833:17833 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17835:17835 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17837:17837 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17839:17839 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17841:17841 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17843:17843 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17845:17845 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17891:17900 VFA.Trie FastEnough <> mod
+def 18911:18955 <> manual_grade_for_successor_of_Z_constant_time
+R18959:18964 Coq.Init.Datatypes <> option ind
+R18970:18970 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R18967:18969 Coq.Init.Datatypes <> nat ind
+R18971:18976 Coq.Strings.String <> string ind
+R18982:18985 Coq.Init.Datatypes <> None constr
+prf 20053:20061 <> look_leaf
+binder 20072:20072 <> A:95
+R20077:20077 VFA.Trie <> A:95 var
+binder 20075:20075 <> a:96
+binder 20080:20080 <> j:97
+R20096:20098 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20083:20086 VFA.Trie <> look def
+R20092:20095 VFA.Trie <> Leaf constr
+R20090:20090 VFA.Trie <> j:97 var
+R20088:20088 VFA.Trie <> a:96 var
+R20099:20099 VFA.Trie <> a:96 var
+prf 20245:20257 <> look_ins_same
+binder 20268:20268 <> A:98
+binder 20271:20271 <> a:99
+binder 20273:20273 <> k:100
+R20278:20278 VFA.Trie <> A:98 var
+binder 20276:20276 <> v:101
+binder 20281:20281 <> t:102
+R20306:20308 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20284:20287 VFA.Trie <> look def
+R20294:20296 VFA.Trie <> ins def
+R20304:20304 VFA.Trie <> t:102 var
+R20302:20302 VFA.Trie <> v:101 var
+R20300:20300 VFA.Trie <> k:100 var
+R20298:20298 VFA.Trie <> a:99 var
+R20291:20291 VFA.Trie <> k:100 var
+R20289:20289 VFA.Trie <> a:99 var
+R20309:20309 VFA.Trie <> v:101 var
+prf 20473:20486 <> look_ins_other
+binder 20497:20497 <> A:103
+binder 20500:20500 <> a:104
+binder 20502:20502 <> j:105
+binder 20504:20504 <> k:106
+R20509:20509 VFA.Trie <> A:103 var
+binder 20507:20507 <> v:107
+binder 20512:20512 <> t:108
+R20524:20527 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20519:20522 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R20518:20518 VFA.Trie <> j:105 var
+R20523:20523 VFA.Trie <> k:106 var
+R20550:20552 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20528:20531 VFA.Trie <> look def
+R20538:20540 VFA.Trie <> ins def
+R20548:20548 VFA.Trie <> t:108 var
+R20546:20546 VFA.Trie <> v:107 var
+R20544:20544 VFA.Trie <> k:106 var
+R20542:20542 VFA.Trie <> a:104 var
+R20535:20535 VFA.Trie <> j:105 var
+R20533:20533 VFA.Trie <> a:104 var
+R20553:20556 VFA.Trie <> look def
+R20562:20562 VFA.Trie <> t:108 var
+R20560:20560 VFA.Trie <> j:105 var
+R20558:20558 VFA.Trie <> a:104 var
+def 20956:20962 <> nat2pos
+R20968:20970 Coq.Init.Datatypes <> nat ind
+binder 20965:20965 <> n:109
+R20975:20982 Coq.Numbers.BinNums <> positive ind
+R20987:21001 Coq.PArith.BinPos Pos of_succ_nat def
+R21003:21003 VFA.Trie <> n:109 var
+def 21017:21023 <> pos2nat
+R21029:21036 Coq.Numbers.BinNums <> positive ind
+binder 21026:21026 <> n:110
+R21041:21043 Coq.Init.Datatypes <> nat ind
+R21048:21051 Coq.Init.Peano <> pred abbrev
+R21054:21063 Coq.PArith.BinPos Pos to_nat def
+R21065:21065 VFA.Trie <> n:110 var
+prf 21076:21086 <> pos2nat2pos
+binder 21096:21096 <> p:111
+R21118:21120 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21099:21105 VFA.Trie <> nat2pos def
+R21108:21114 VFA.Trie <> pos2nat def
+R21116:21116 VFA.Trie <> p:111 var
+R21121:21121 VFA.Trie <> p:111 var
+R21186:21192 VFA.Trie <> nat2pos def
+R21195:21201 VFA.Trie <> pos2nat def
+R21216:21225 Coq.PArith.Pnat Pos2Nat id thm
+R21216:21225 Coq.PArith.Pnat Pos2Nat id thm
+R21216:21225 Coq.PArith.Pnat Pos2Nat id thm
+R21246:21255 Coq.PArith.BinPos Pos to_nat def
+R21246:21255 Coq.PArith.BinPos Pos to_nat def
+R21279:21292 Coq.PArith.Pnat Pos2Nat is_pos thm
+R21279:21292 Coq.PArith.Pnat Pos2Nat is_pos thm
+R21314:21328 Coq.PArith.BinPos Pos of_nat_succ thm
+R21314:21328 Coq.PArith.BinPos Pos of_nat_succ thm
+R21314:21328 Coq.PArith.BinPos Pos of_nat_succ thm
+prf 21356:21366 <> nat2pos2nat
+binder 21376:21376 <> i:112
+R21398:21400 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21379:21385 VFA.Trie <> pos2nat def
+R21388:21394 VFA.Trie <> nat2pos def
+R21396:21396 VFA.Trie <> i:112 var
+R21401:21401 VFA.Trie <> i:112 var
+R21466:21472 VFA.Trie <> nat2pos def
+R21475:21481 VFA.Trie <> pos2nat def
+R21492:21510 Coq.PArith.Pnat SuccNat2Pos id_succ thm
+R21492:21510 Coq.PArith.Pnat SuccNat2Pos id_succ thm
+R21492:21510 Coq.PArith.Pnat SuccNat2Pos id_succ thm
+prf 21671:21687 <> pos2nat_injective
+binder 21697:21697 <> p:113
+binder 21699:21699 <> q:114
+R21723:21726 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21711:21713 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21702:21708 VFA.Trie <> pos2nat def
+R21710:21710 VFA.Trie <> p:113 var
+R21714:21720 VFA.Trie <> pos2nat def
+R21722:21722 VFA.Trie <> q:114 var
+R21728:21728 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21727:21727 VFA.Trie <> p:113 var
+R21729:21729 VFA.Trie <> q:114 var
+prf 21768:21784 <> nat2pos_injective
+binder 21794:21794 <> i:115
+binder 21796:21796 <> j:116
+R21820:21823 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21808:21810 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21799:21805 VFA.Trie <> nat2pos def
+R21807:21807 VFA.Trie <> i:115 var
+R21811:21817 VFA.Trie <> nat2pos def
+R21819:21819 VFA.Trie <> j:116 var
+R21825:21825 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21824:21824 VFA.Trie <> i:115 var
+R21826:21826 VFA.Trie <> j:116 var
+def 22172:22178 <> is_trie
+binder 22181:22181 <> A:117
+R22194:22203 VFA.Trie <> trie_table def
+R22205:22205 VFA.Trie <> A:117 var
+binder 22191:22191 <> t:118
+def 22665:22672 <> abstract
+binder 22675:22675 <> A:119
+R22688:22697 VFA.Trie <> trie_table def
+R22699:22699 VFA.Trie <> A:119 var
+binder 22685:22685 <> t:120
+R22706:22708 Coq.Init.Datatypes <> nat ind
+binder 22703:22703 <> n:121
+R22713:22713 VFA.Trie <> A:119 var
+R22720:22725 VFA.Trie <> lookup def
+R22739:22739 VFA.Trie <> t:120 var
+R22728:22734 VFA.Trie <> nat2pos def
+R22736:22736 VFA.Trie <> n:121 var
+def 22754:22756 <> Abs
+binder 22759:22759 <> A:122
+R22772:22781 VFA.Trie <> trie_table def
+R22783:22783 VFA.Trie <> A:122 var
+binder 22769:22769 <> t:123
+R22790:22798 VFA.Maps <> total_map def
+R22800:22800 VFA.Trie <> A:122 var
+binder 22787:22787 <> m:124
+R22818:22820 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22808:22815 VFA.Trie <> abstract def
+R22817:22817 VFA.Trie <> t:123 var
+R22821:22821 VFA.Trie <> m:124 var
+prf 23119:23131 <> empty_is_trie
+binder 23142:23142 <> A:125
+R23155:23155 VFA.Trie <> A:125 var
+binder 23146:23152 <> default:126
+R23159:23165 VFA.Trie <> is_trie prfax
+R23168:23172 VFA.Trie <> empty def
+R23174:23180 VFA.Trie <> default:126 var
+prf 23222:23235 <> insert_is_trie
+binder 23246:23246 <> A:127
+binder 23249:23249 <> i:128
+binder 23251:23251 <> x:129
+R23257:23266 VFA.Trie <> trie_table def
+R23268:23268 VFA.Trie <> A:127 var
+binder 23254:23254 <> t:130
+R23284:23287 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23275:23281 VFA.Trie <> is_trie prfax
+R23283:23283 VFA.Trie <> t:130 var
+R23288:23294 VFA.Trie <> is_trie prfax
+R23297:23302 VFA.Trie <> insert def
+R23308:23308 VFA.Trie <> t:130 var
+R23306:23306 VFA.Trie <> x:129 var
+R23304:23304 VFA.Trie <> i:128 var
+prf 23605:23616 <> empty_relate
+binder 23627:23627 <> A:131
+R23640:23640 VFA.Trie <> A:131 var
+binder 23631:23637 <> default:132
+R23648:23650 VFA.Trie <> Abs def
+R23669:23675 VFA.Maps <> t_empty def
+R23677:23683 VFA.Trie <> default:132 var
+R23653:23657 VFA.Trie <> empty def
+R23659:23665 VFA.Trie <> default:132 var
+prf 23883:23895 <> lookup_relate
+binder 23906:23906 <> A:133
+binder 23909:23909 <> i:134
+R23915:23924 VFA.Trie <> trie_table def
+R23926:23926 VFA.Trie <> A:133 var
+binder 23912:23912 <> t:135
+binder 23929:23929 <> m:136
+R23945:23948 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23936:23942 VFA.Trie <> is_trie prfax
+R23944:23944 VFA.Trie <> t:135 var
+R23956:23959 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23949:23951 VFA.Trie <> Abs def
+R23955:23955 VFA.Trie <> m:136 var
+R23953:23953 VFA.Trie <> t:135 var
+R23970:23972 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23960:23965 VFA.Trie <> lookup def
+R23969:23969 VFA.Trie <> t:135 var
+R23967:23967 VFA.Trie <> i:134 var
+R23973:23973 VFA.Trie <> m:136 var
+R23976:23982 VFA.Trie <> pos2nat def
+R23984:23984 VFA.Trie <> i:134 var
+prf 24531:24543 <> insert_relate
+binder 24554:24554 <> A:137
+binder 24557:24557 <> k:138
+R24563:24563 VFA.Trie <> A:137 var
+binder 24560:24560 <> v:139
+binder 24566:24566 <> t:140
+binder 24568:24570 <> cts:141
+R24586:24593 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24577:24583 VFA.Trie <> is_trie prfax
+R24585:24585 VFA.Trie <> t:140 var
+R24603:24610 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24594:24596 VFA.Trie <> Abs def
+R24600:24602 VFA.Trie <> cts:141 var
+R24598:24598 VFA.Trie <> t:140 var
+R24611:24613 VFA.Trie <> Abs def
+R24631:24638 VFA.Maps <> t_update def
+R24656:24656 VFA.Trie <> v:139 var
+R24645:24651 VFA.Trie <> pos2nat def
+R24653:24653 VFA.Trie <> k:138 var
+R24640:24642 VFA.Trie <> cts:141 var
+R24616:24621 VFA.Trie <> insert def
+R24627:24627 VFA.Trie <> t:140 var
+R24625:24625 VFA.Trie <> v:139 var
+R24623:24623 VFA.Trie <> k:138 var
+def 24804:24816 <> Abs_three_ten
+R24823:24825 VFA.Trie <> Abs def
+R24889:24896 VFA.Maps <> t_update def
+R24955:24958 Coq.Init.Datatypes <> true constr
+R24944:24950 VFA.Trie <> pos2nat def
+R24899:24906 VFA.Maps <> t_update def
+R24937:24940 Coq.Init.Datatypes <> true constr
+R24925:24931 VFA.Trie <> pos2nat def
+R24909:24915 VFA.Maps <> t_empty def
+R24917:24921 Coq.Init.Datatypes <> false constr
+R24835:24840 VFA.Trie <> insert def
+R24850:24855 VFA.Trie <> insert def
+R24866:24870 VFA.Trie <> empty def
+R24872:24876 Coq.Init.Datatypes <> false constr
+R24860:24863 Coq.Init.Datatypes <> true constr
+R24844:24847 Coq.Init.Datatypes <> true constr
+R24980:24992 VFA.Trie <> insert_relate prfax
+R24980:24992 VFA.Trie <> insert_relate prfax
+R25023:25035 VFA.Trie <> insert_relate prfax
+R25023:25035 VFA.Trie <> insert_relate prfax
+R25066:25077 VFA.Trie <> empty_relate prfax
+R25066:25077 VFA.Trie <> empty_relate prfax

@@ -1,0 +1,236 @@
+DIGEST 6074164683a682d7d0ece5e3790d72b9
+FVFA.BagPerm
+R696:709 Coq.Strings.String <> <> lib
+R761:766 Coq.Setoids.Setoid <> <> lib
+R768:776 Coq.Classes.Morphisms <> <> lib
+R803:806 VFA.Perm <> <> lib
+R833:836 VFA.Sort <> <> lib
+def 951:953 <> bag
+R958:961 Coq.Init.Datatypes <> list ind
+R963:965 Coq.Init.Datatypes <> nat ind
+def 978:982 <> count
+R987:989 Coq.Init.Datatypes <> nat ind
+binder 985:985 <> v:1
+R995:997 VFA.BagPerm <> bag def
+binder 993:993 <> s:2
+R1002:1004 Coq.Init.Datatypes <> nat ind
+R1017:1017 VFA.BagPerm <> s:2 var
+R1028:1030 Coq.Init.Datatypes <> nil constr
+R1042:1045 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1057:1057 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R1081:1084 Coq.Init.Peano <> ::nat_scope:x_'+'_x not
+R1062:1065 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R1066:1066 VFA.BagPerm <> v:1 var
+R1085:1089 VFA.BagPerm <> count:3 def
+R1091:1091 VFA.BagPerm <> v:1 var
+def 1230:1236 <> bag_eqv
+R1246:1248 VFA.BagPerm <> bag def
+binder 1239:1240 <> b1:5
+binder 1242:1243 <> b2:6
+binder 1270:1270 <> n:7
+R1283:1285 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1273:1277 VFA.BagPerm <> count def
+R1279:1279 VFA.BagPerm <> n:7 var
+R1281:1282 VFA.BagPerm <> b1:5 var
+R1286:1290 VFA.BagPerm <> count def
+R1292:1292 VFA.BagPerm <> n:7 var
+R1294:1295 VFA.BagPerm <> b2:6 var
+prf 1432:1443 <> bag_eqv_refl
+binder 1454:1454 <> b:8
+R1457:1463 VFA.BagPerm <> bag_eqv def
+R1465:1465 VFA.BagPerm <> b:8 var
+R1467:1467 VFA.BagPerm <> b:8 var
+prf 1513:1523 <> bag_eqv_sym
+binder 1533:1534 <> b1:9
+binder 1536:1537 <> b2:10
+R1553:1556 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1540:1546 VFA.BagPerm <> bag_eqv def
+R1548:1549 VFA.BagPerm <> b1:9 var
+R1551:1552 VFA.BagPerm <> b2:10 var
+R1557:1563 VFA.BagPerm <> bag_eqv def
+R1565:1566 VFA.BagPerm <> b2:10 var
+R1568:1569 VFA.BagPerm <> b1:9 var
+prf 1615:1627 <> bag_eqv_trans
+binder 1637:1638 <> b1:11
+binder 1640:1641 <> b2:12
+binder 1643:1644 <> b3:13
+R1660:1663 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1647:1653 VFA.BagPerm <> bag_eqv def
+R1655:1656 VFA.BagPerm <> b1:11 var
+R1658:1659 VFA.BagPerm <> b2:12 var
+R1677:1680 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1664:1670 VFA.BagPerm <> bag_eqv def
+R1672:1673 VFA.BagPerm <> b2:12 var
+R1675:1676 VFA.BagPerm <> b3:13 var
+R1681:1687 VFA.BagPerm <> bag_eqv def
+R1689:1690 VFA.BagPerm <> b1:11 var
+R1692:1693 VFA.BagPerm <> b3:13 var
+prf 1806:1817 <> bag_eqv_cons
+binder 1828:1828 <> x:14
+binder 1830:1831 <> b1:15
+binder 1833:1834 <> b2:16
+R1850:1853 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1837:1843 VFA.BagPerm <> bag_eqv def
+R1845:1846 VFA.BagPerm <> b1:15 var
+R1848:1849 VFA.BagPerm <> b2:16 var
+R1854:1860 VFA.BagPerm <> bag_eqv def
+R1864:1865 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1863:1863 VFA.BagPerm <> x:14 var
+R1866:1867 VFA.BagPerm <> b1:15 var
+R1872:1873 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1871:1871 VFA.BagPerm <> x:14 var
+R1874:1875 VFA.BagPerm <> b2:16 var
+def 2284:2306 <> is_a_sorting_algorithm'
+R2320:2323 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R2312:2315 Coq.Init.Datatypes <> list ind
+R2317:2319 Coq.Init.Datatypes <> nat ind
+R2324:2327 Coq.Init.Datatypes <> list ind
+R2329:2331 Coq.Init.Datatypes <> nat ind
+binder 2309:2309 <> f:17
+binder 2346:2347 <> al:18
+R2367:2370 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2350:2356 VFA.BagPerm <> bag_eqv def
+R2358:2359 VFA.BagPerm <> al:18 var
+R2362:2362 VFA.BagPerm <> f:17 var
+R2364:2365 VFA.BagPerm <> al:18 var
+R2371:2376 VFA.Sort <> sorted ind
+R2379:2379 VFA.BagPerm <> f:17 var
+R2381:2382 VFA.BagPerm <> al:18 var
+prf 2593:2602 <> insert_bag
+binder 2612:2612 <> x:19
+binder 2614:2614 <> l:20
+R2617:2623 VFA.BagPerm <> bag_eqv def
+R2627:2628 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2626:2626 VFA.BagPerm <> x:19 var
+R2629:2629 VFA.BagPerm <> l:20 var
+R2633:2638 VFA.Sort <> insert def
+R2640:2640 VFA.BagPerm <> x:19 var
+R2642:2642 VFA.BagPerm <> l:20 var
+prf 2801:2808 <> sort_bag
+binder 2818:2818 <> l:21
+R2821:2827 VFA.BagPerm <> bag_eqv def
+R2829:2829 VFA.BagPerm <> l:21 var
+R2832:2835 VFA.Sort <> sort def
+R2837:2837 VFA.BagPerm <> l:21 var
+prf 2921:2942 <> insertion_sort_correct
+R2947:2969 VFA.BagPerm <> is_a_sorting_algorithm' def
+R2971:2974 VFA.Sort <> sort def
+R2997:3004 VFA.BagPerm <> sort_bag prfax
+R2997:3004 VFA.BagPerm <> sort_bag prfax
+R3013:3023 VFA.Sort <> sort_sorted prfax
+R3013:3023 VFA.Sort <> sort_sorted prfax
+def 3551:3591 <> manual_grade_for_permutations_vs_multiset
+R3595:3600 Coq.Init.Datatypes <> option ind
+R3606:3606 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R3603:3605 Coq.Init.Datatypes <> nat ind
+R3607:3612 Coq.Strings.String <> string ind
+R3618:3621 Coq.Init.Datatypes <> None constr
+prf 4109:4116 <> perm_bag
+R4136:4139 Coq.Init.Datatypes <> list ind
+R4141:4143 Coq.Init.Datatypes <> nat ind
+binder 4128:4129 <> al:22
+binder 4131:4132 <> bl:23
+R4166:4169 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4149:4159 Coq.Sorting.Permutation <> Permutation ind
+R4164:4165 VFA.BagPerm <> bl:23 var
+R4161:4162 VFA.BagPerm <> al:22 var
+R4170:4176 VFA.BagPerm <> bag_eqv def
+R4178:4179 VFA.BagPerm <> al:22 var
+R4181:4182 VFA.BagPerm <> bl:23 var
+prf 4498:4508 <> bag_nil_inv
+binder 4519:4519 <> b:24
+R4534:4537 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4522:4528 VFA.BagPerm <> bag_eqv def
+R4530:4531 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R4533:4533 VFA.BagPerm <> b:24 var
+R4539:4541 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4538:4538 VFA.BagPerm <> b:24 var
+R4542:4543 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+prf 4656:4667 <> bag_cons_inv
+binder 4678:4678 <> l:25
+binder 4680:4680 <> x:26
+binder 4682:4682 <> n:27
+R4704:4711 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4692:4694 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4689:4689 Coq.Init.Datatypes <> S constr
+R4691:4691 VFA.BagPerm <> n:27 var
+R4695:4699 VFA.BagPerm <> count def
+R4701:4701 VFA.BagPerm <> x:26 var
+R4703:4703 VFA.BagPerm <> l:25 var
+R4712:4718 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4724:4731 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4719:4720 <> l1:28
+binder 4722:4723 <> l2:29
+R4749:4758 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R4733:4735 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4732:4732 VFA.BagPerm <> l:25 var
+R4738:4741 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4736:4737 VFA.BagPerm <> l1:28 var
+R4743:4746 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4742:4742 VFA.BagPerm <> x:26 var
+R4747:4748 VFA.BagPerm <> l2:29 var
+R4777:4779 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4759:4763 VFA.BagPerm <> count def
+R4765:4765 VFA.BagPerm <> x:26 var
+R4770:4773 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4768:4769 VFA.BagPerm <> l1:28 var
+R4774:4775 VFA.BagPerm <> l2:29 var
+R4780:4780 VFA.BagPerm <> n:27 var
+prf 4899:4916 <> count_insert_other
+binder 4927:4928 <> l1:30
+binder 4930:4931 <> l2:31
+binder 4933:4933 <> x:32
+binder 4935:4935 <> y:33
+R4948:4951 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4943:4946 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R4942:4942 VFA.BagPerm <> y:33 var
+R4947:4947 VFA.BagPerm <> x:32 var
+R4975:4977 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4952:4956 VFA.BagPerm <> count def
+R4958:4958 VFA.BagPerm <> y:33 var
+R4963:4966 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4961:4962 VFA.BagPerm <> l1:30 var
+R4968:4971 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4967:4967 VFA.BagPerm <> x:32 var
+R4972:4973 VFA.BagPerm <> l2:31 var
+R4978:4982 VFA.BagPerm <> count def
+R4984:4984 VFA.BagPerm <> y:33 var
+R4989:4992 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4987:4988 VFA.BagPerm <> l1:30 var
+R4993:4994 VFA.BagPerm <> l2:31 var
+prf 5104:5111 <> bag_perm
+binder 5123:5124 <> al:34
+binder 5126:5127 <> bl:35
+R5143:5146 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5130:5136 VFA.BagPerm <> bag_eqv def
+R5138:5139 VFA.BagPerm <> al:34 var
+R5141:5142 VFA.BagPerm <> bl:35 var
+R5147:5157 Coq.Sorting.Permutation <> Permutation ind
+R5162:5163 VFA.BagPerm <> bl:35 var
+R5159:5160 VFA.BagPerm <> al:34 var
+prf 5362:5377 <> bag_eqv_iff_perm
+binder 5389:5390 <> al:36
+binder 5392:5393 <> bl:37
+R5409:5413 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R5396:5402 VFA.BagPerm <> bag_eqv def
+R5404:5405 VFA.BagPerm <> al:36 var
+R5407:5408 VFA.BagPerm <> bl:37 var
+R5414:5424 Coq.Sorting.Permutation <> Permutation ind
+R5429:5430 VFA.BagPerm <> bl:37 var
+R5426:5427 VFA.BagPerm <> al:36 var
+R5463:5470 VFA.BagPerm <> bag_perm prfax
+R5463:5470 VFA.BagPerm <> bag_perm prfax
+R5479:5486 VFA.BagPerm <> perm_bag prfax
+R5479:5486 VFA.BagPerm <> perm_bag prfax
+prf 5641:5670 <> sort_specifications_equivalent
+binder 5684:5687 <> sort:38
+R5717:5722 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R5690:5711 VFA.Sort <> is_a_sorting_algorithm def
+R5713:5716 VFA.BagPerm <> sort:38 var
+R5723:5745 VFA.BagPerm <> is_a_sorting_algorithm' def
+R5747:5750 VFA.BagPerm <> sort:38 var
+R5769:5790 VFA.Sort <> is_a_sorting_algorithm def
+R5793:5815 VFA.BagPerm <> is_a_sorting_algorithm' def
+R5875:5890 VFA.BagPerm <> bag_eqv_iff_perm thm
+R5875:5890 VFA.BagPerm <> bag_eqv_iff_perm thm
+R5875:5890 VFA.BagPerm <> bag_eqv_iff_perm thm

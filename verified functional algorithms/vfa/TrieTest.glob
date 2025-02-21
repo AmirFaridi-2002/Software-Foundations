@@ -1,0 +1,510 @@
+DIGEST ca412b51c0a6dd0eac89971d22d41a5b
+FVFA.TrieTest
+R70:75 Coq.Strings.String <> <> lib
+R102:105 VFA.Trie <> <> lib
+ax 119:125 <> MISSING
+mod 142:146 <> Check
+R212:218 VFA.TrieTest <> MISSING defax
+R212:218 VFA.TrieTest <> MISSING defax
+R411:414 Coq.Init.Datatypes <> Some constr
+R411:414 Coq.Init.Datatypes <> Some constr
+R594:597 Coq.Init.Datatypes <> None constr
+R594:597 Coq.Init.Datatypes <> None constr
+R679:683 VFA.TrieTest Check <> mod
+R711:714 VFA.Trie <> <> lib
+R724:728 VFA.TrieTest Check <> mod
+def 732:740 <> Unnamed_thm
+R737:740 Coq.Init.Logic <> True ind
+R895:915 VFA.Trie Integers succ_correct prfax
+R931:947 VFA.Trie Integers positive ind
+binder 927:927 <> p:3
+R952:953 Coq.Init.Logic <> eq ind
+R955:957 Coq.Init.Datatypes <> nat ind
+R960:980 VFA.Trie Integers positive2nat def
+R983:995 VFA.Trie Integers succ def
+R997:997 VFA.TrieTest <> p:3 var
+R1005:1005 Coq.Init.Datatypes <> S constr
+R1008:1028 VFA.Trie Integers positive2nat def
+R1030:1030 VFA.TrieTest <> p:3 var
+R895:915 VFA.Trie Integers succ_correct prfax
+R931:947 VFA.Trie Integers positive ind
+binder 927:927 <> p:4
+R952:953 Coq.Init.Logic <> eq ind
+R955:957 Coq.Init.Datatypes <> nat ind
+R960:980 VFA.Trie Integers positive2nat def
+R983:995 VFA.Trie Integers succ def
+R997:997 VFA.TrieTest <> p:4 var
+R1005:1005 Coq.Init.Datatypes <> S constr
+R1008:1028 VFA.Trie Integers positive2nat def
+R1030:1030 VFA.TrieTest <> p:4 var
+R1084:1104 VFA.Trie Integers succ_correct prfax
+def 1107:1115 <> Unnamed_thm
+R1112:1115 Coq.Init.Logic <> True ind
+R1281:1301 VFA.Trie Integers addc_correct prfax
+R1318:1321 Coq.Init.Datatypes <> bool ind
+binder 1314:1314 <> c:5
+R1331:1347 VFA.Trie Integers positive ind
+binder 1325:1325 <> p:6
+binder 1327:1327 <> q:7
+R1353:1354 Coq.Init.Logic <> eq ind
+R1356:1358 Coq.Init.Datatypes <> nat ind
+R1361:1381 VFA.Trie Integers positive2nat def
+R1384:1396 VFA.Trie Integers addc def
+R1398:1398 VFA.TrieTest <> c:5 var
+R1400:1400 VFA.TrieTest <> p:6 var
+R1402:1402 VFA.TrieTest <> q:7 var
+R1410:1416 Coq.Init.Nat <> add def
+R1419:1425 Coq.Init.Nat <> add def
+R1431:1431 VFA.TrieTest <> c:5 var
+R1449:1469 VFA.Trie Integers positive2nat def
+R1471:1471 VFA.TrieTest <> p:6 var
+R1482:1502 VFA.Trie Integers positive2nat def
+R1504:1504 VFA.TrieTest <> q:7 var
+R1281:1301 VFA.Trie Integers addc_correct prfax
+R1318:1321 Coq.Init.Datatypes <> bool ind
+binder 1314:1314 <> c:8
+R1331:1347 VFA.Trie Integers positive ind
+binder 1325:1325 <> p:9
+binder 1327:1327 <> q:10
+R1353:1354 Coq.Init.Logic <> eq ind
+R1356:1358 Coq.Init.Datatypes <> nat ind
+R1361:1381 VFA.Trie Integers positive2nat def
+R1384:1396 VFA.Trie Integers addc def
+R1398:1398 VFA.TrieTest <> c:8 var
+R1400:1400 VFA.TrieTest <> p:9 var
+R1402:1402 VFA.TrieTest <> q:10 var
+R1410:1416 Coq.Init.Nat <> add def
+R1419:1425 Coq.Init.Nat <> add def
+R1431:1431 VFA.TrieTest <> c:8 var
+R1449:1469 VFA.Trie Integers positive2nat def
+R1471:1471 VFA.TrieTest <> p:9 var
+R1482:1502 VFA.Trie Integers positive2nat def
+R1504:1504 VFA.TrieTest <> q:10 var
+R1558:1578 VFA.Trie Integers addc_correct prfax
+def 1581:1589 <> Unnamed_thm
+R1586:1589 Coq.Init.Logic <> True ind
+R1762:1785 VFA.Trie Integers compare_correct prfax
+R1803:1819 VFA.Trie Integers positive ind
+binder 1797:1797 <> x:11
+binder 1799:1799 <> y:12
+R1829:1844 VFA.Trie Integers compare def
+R1846:1846 VFA.TrieTest <> x:11 var
+R1848:1848 VFA.TrieTest <> y:12 var
+R1858:1868 VFA.Trie Integers Eq constr
+R1874:1875 Coq.Init.Logic <> eq ind
+R1877:1879 Coq.Init.Datatypes <> nat ind
+R1882:1902 VFA.Trie Integers positive2nat def
+R1904:1904 VFA.TrieTest <> x:11 var
+R1908:1928 VFA.Trie Integers positive2nat def
+R1930:1930 VFA.TrieTest <> y:12 var
+R1936:1946 VFA.Trie Integers Lt constr
+R1951:1952 Coq.Init.Peano <> lt def
+R1955:1975 VFA.Trie Integers positive2nat def
+R1977:1977 VFA.TrieTest <> x:11 var
+R1981:2001 VFA.Trie Integers positive2nat def
+R2003:2003 VFA.TrieTest <> y:12 var
+R2009:2019 VFA.Trie Integers Gt constr
+R2024:2025 Coq.Init.Peano <> gt def
+R2028:2048 VFA.Trie Integers positive2nat def
+R2050:2050 VFA.TrieTest <> x:11 var
+R2054:2074 VFA.Trie Integers positive2nat def
+R2076:2076 VFA.TrieTest <> y:12 var
+R1762:1785 VFA.Trie Integers compare_correct prfax
+R1803:1819 VFA.Trie Integers positive ind
+binder 1797:1797 <> x:13
+binder 1799:1799 <> y:14
+R1829:1844 VFA.Trie Integers compare def
+R1846:1846 VFA.TrieTest <> x:13 var
+R1848:1848 VFA.TrieTest <> y:14 var
+R1858:1868 VFA.Trie Integers Eq constr
+R1874:1875 Coq.Init.Logic <> eq ind
+R1877:1879 Coq.Init.Datatypes <> nat ind
+R1882:1902 VFA.Trie Integers positive2nat def
+R1904:1904 VFA.TrieTest <> x:13 var
+R1908:1928 VFA.Trie Integers positive2nat def
+R1930:1930 VFA.TrieTest <> y:14 var
+R1936:1946 VFA.Trie Integers Lt constr
+R1951:1952 Coq.Init.Peano <> lt def
+R1955:1975 VFA.Trie Integers positive2nat def
+R1977:1977 VFA.TrieTest <> x:13 var
+R1981:2001 VFA.Trie Integers positive2nat def
+R2003:2003 VFA.TrieTest <> y:14 var
+R2009:2019 VFA.Trie Integers Gt constr
+R2024:2025 Coq.Init.Peano <> gt def
+R2028:2048 VFA.Trie Integers positive2nat def
+R2050:2050 VFA.TrieTest <> x:13 var
+R2054:2074 VFA.Trie Integers positive2nat def
+R2076:2076 VFA.TrieTest <> y:14 var
+R2134:2157 VFA.Trie Integers compare_correct prfax
+def 2160:2168 <> Unnamed_thm
+R2165:2168 Coq.Init.Logic <> True ind
+R2381:2425 VFA.Trie <> manual_grade_for_successor_of_Z_constant_time def
+R2576:2584 VFA.Trie <> look_leaf prfax
+binder 2597:2597 <> A:15
+R2612:2612 VFA.TrieTest <> A:15 var
+binder 2608:2608 <> a:16
+R2620:2635 Coq.Numbers.BinNums <> positive ind
+binder 2616:2616 <> j:17
+R2641:2642 Coq.Init.Logic <> eq ind
+R2644:2644 VFA.TrieTest <> A:15 var
+R2648:2651 VFA.Trie <> look def
+R2653:2653 VFA.TrieTest <> A:15 var
+R2655:2655 VFA.TrieTest <> a:16 var
+R2657:2657 VFA.TrieTest <> j:17 var
+R2661:2664 VFA.Trie <> Leaf constr
+R2666:2666 VFA.TrieTest <> A:15 var
+R2670:2670 VFA.TrieTest <> a:16 var
+R2576:2584 VFA.Trie <> look_leaf prfax
+binder 2597:2597 <> A:18
+R2612:2612 VFA.TrieTest <> A:18 var
+binder 2608:2608 <> a:19
+R2620:2635 Coq.Numbers.BinNums <> positive ind
+binder 2616:2616 <> j:20
+R2641:2642 Coq.Init.Logic <> eq ind
+R2644:2644 VFA.TrieTest <> A:18 var
+R2648:2651 VFA.Trie <> look def
+R2653:2653 VFA.TrieTest <> A:18 var
+R2655:2655 VFA.TrieTest <> a:19 var
+R2657:2657 VFA.TrieTest <> j:20 var
+R2661:2664 VFA.Trie <> Leaf constr
+R2666:2666 VFA.TrieTest <> A:18 var
+R2670:2670 VFA.TrieTest <> a:19 var
+R2722:2730 VFA.Trie <> look_leaf prfax
+def 2733:2741 <> Unnamed_thm
+R2738:2741 Coq.Init.Logic <> True ind
+R2900:2912 VFA.Trie <> look_ins_same prfax
+binder 2925:2925 <> A:21
+R2940:2940 VFA.TrieTest <> A:21 var
+binder 2936:2936 <> a:22
+R2948:2963 Coq.Numbers.BinNums <> positive ind
+binder 2944:2944 <> k:23
+R2971:2971 VFA.TrieTest <> A:21 var
+binder 2967:2967 <> v:24
+R2979:2982 VFA.Trie <> trie ind
+R2984:2984 VFA.TrieTest <> A:21 var
+binder 2975:2975 <> t:25
+R2990:2991 Coq.Init.Logic <> eq ind
+R2993:2993 VFA.TrieTest <> A:21 var
+R2997:3000 VFA.Trie <> look def
+R3002:3002 VFA.TrieTest <> A:21 var
+R3004:3004 VFA.TrieTest <> a:22 var
+R3006:3006 VFA.TrieTest <> k:23 var
+R3010:3012 VFA.Trie <> ins def
+R3014:3014 VFA.TrieTest <> A:21 var
+R3016:3016 VFA.TrieTest <> a:22 var
+R3018:3018 VFA.TrieTest <> k:23 var
+R3020:3020 VFA.TrieTest <> v:24 var
+R3022:3022 VFA.TrieTest <> t:25 var
+R3026:3026 VFA.TrieTest <> v:24 var
+R2900:2912 VFA.Trie <> look_ins_same prfax
+binder 2925:2925 <> A:26
+R2940:2940 VFA.TrieTest <> A:26 var
+binder 2936:2936 <> a:27
+R2948:2963 Coq.Numbers.BinNums <> positive ind
+binder 2944:2944 <> k:28
+R2971:2971 VFA.TrieTest <> A:26 var
+binder 2967:2967 <> v:29
+R2979:2982 VFA.Trie <> trie ind
+R2984:2984 VFA.TrieTest <> A:26 var
+binder 2975:2975 <> t:30
+R2990:2991 Coq.Init.Logic <> eq ind
+R2993:2993 VFA.TrieTest <> A:26 var
+R2997:3000 VFA.Trie <> look def
+R3002:3002 VFA.TrieTest <> A:26 var
+R3004:3004 VFA.TrieTest <> a:27 var
+R3006:3006 VFA.TrieTest <> k:28 var
+R3010:3012 VFA.Trie <> ins def
+R3014:3014 VFA.TrieTest <> A:26 var
+R3016:3016 VFA.TrieTest <> a:27 var
+R3018:3018 VFA.TrieTest <> k:28 var
+R3020:3020 VFA.TrieTest <> v:29 var
+R3022:3022 VFA.TrieTest <> t:30 var
+R3026:3026 VFA.TrieTest <> v:29 var
+R3078:3090 VFA.Trie <> look_ins_same prfax
+def 3093:3101 <> Unnamed_thm
+R3098:3101 Coq.Init.Logic <> True ind
+R3260:3272 VFA.Trie <> look_ins_same prfax
+binder 3285:3285 <> A:31
+R3300:3300 VFA.TrieTest <> A:31 var
+binder 3296:3296 <> a:32
+R3308:3323 Coq.Numbers.BinNums <> positive ind
+binder 3304:3304 <> k:33
+R3331:3331 VFA.TrieTest <> A:31 var
+binder 3327:3327 <> v:34
+R3339:3342 VFA.Trie <> trie ind
+R3344:3344 VFA.TrieTest <> A:31 var
+binder 3335:3335 <> t:35
+R3350:3351 Coq.Init.Logic <> eq ind
+R3353:3353 VFA.TrieTest <> A:31 var
+R3357:3360 VFA.Trie <> look def
+R3362:3362 VFA.TrieTest <> A:31 var
+R3364:3364 VFA.TrieTest <> a:32 var
+R3366:3366 VFA.TrieTest <> k:33 var
+R3370:3372 VFA.Trie <> ins def
+R3374:3374 VFA.TrieTest <> A:31 var
+R3376:3376 VFA.TrieTest <> a:32 var
+R3378:3378 VFA.TrieTest <> k:33 var
+R3380:3380 VFA.TrieTest <> v:34 var
+R3382:3382 VFA.TrieTest <> t:35 var
+R3386:3386 VFA.TrieTest <> v:34 var
+R3260:3272 VFA.Trie <> look_ins_same prfax
+binder 3285:3285 <> A:36
+R3300:3300 VFA.TrieTest <> A:36 var
+binder 3296:3296 <> a:37
+R3308:3323 Coq.Numbers.BinNums <> positive ind
+binder 3304:3304 <> k:38
+R3331:3331 VFA.TrieTest <> A:36 var
+binder 3327:3327 <> v:39
+R3339:3342 VFA.Trie <> trie ind
+R3344:3344 VFA.TrieTest <> A:36 var
+binder 3335:3335 <> t:40
+R3350:3351 Coq.Init.Logic <> eq ind
+R3353:3353 VFA.TrieTest <> A:36 var
+R3357:3360 VFA.Trie <> look def
+R3362:3362 VFA.TrieTest <> A:36 var
+R3364:3364 VFA.TrieTest <> a:37 var
+R3366:3366 VFA.TrieTest <> k:38 var
+R3370:3372 VFA.Trie <> ins def
+R3374:3374 VFA.TrieTest <> A:36 var
+R3376:3376 VFA.TrieTest <> a:37 var
+R3378:3378 VFA.TrieTest <> k:38 var
+R3380:3380 VFA.TrieTest <> v:39 var
+R3382:3382 VFA.TrieTest <> t:40 var
+R3386:3386 VFA.TrieTest <> v:39 var
+R3438:3450 VFA.Trie <> look_ins_same prfax
+def 3453:3461 <> Unnamed_thm
+R3458:3461 Coq.Init.Logic <> True ind
+R3628:3644 VFA.Trie <> pos2nat_injective prfax
+R3663:3678 Coq.Numbers.BinNums <> positive ind
+binder 3657:3657 <> p:41
+binder 3659:3659 <> q:42
+R3687:3688 Coq.Init.Logic <> eq ind
+R3690:3692 Coq.Init.Datatypes <> nat ind
+R3695:3701 VFA.Trie <> pos2nat def
+R3703:3703 VFA.TrieTest <> p:41 var
+R3707:3713 VFA.Trie <> pos2nat def
+R3715:3715 VFA.TrieTest <> q:42 var
+R3722:3723 Coq.Init.Logic <> eq ind
+R3725:3740 Coq.Numbers.BinNums <> positive ind
+R3742:3742 VFA.TrieTest <> p:41 var
+R3744:3744 VFA.TrieTest <> q:42 var
+R3628:3644 VFA.Trie <> pos2nat_injective prfax
+R3663:3678 Coq.Numbers.BinNums <> positive ind
+binder 3657:3657 <> p:43
+binder 3659:3659 <> q:44
+R3687:3688 Coq.Init.Logic <> eq ind
+R3690:3692 Coq.Init.Datatypes <> nat ind
+R3695:3701 VFA.Trie <> pos2nat def
+R3703:3703 VFA.TrieTest <> p:43 var
+R3707:3713 VFA.Trie <> pos2nat def
+R3715:3715 VFA.TrieTest <> q:44 var
+R3722:3723 Coq.Init.Logic <> eq ind
+R3725:3740 Coq.Numbers.BinNums <> positive ind
+R3742:3742 VFA.TrieTest <> p:43 var
+R3744:3744 VFA.TrieTest <> q:44 var
+R3796:3812 VFA.Trie <> pos2nat_injective prfax
+def 3815:3823 <> Unnamed_thm
+R3820:3823 Coq.Init.Logic <> True ind
+R3908:3924 VFA.Trie <> nat2pos_injective prfax
+R3943:3945 Coq.Init.Datatypes <> nat ind
+binder 3937:3937 <> i:45
+binder 3939:3939 <> j:46
+R3954:3955 Coq.Init.Logic <> eq ind
+R3957:3972 Coq.Numbers.BinNums <> positive ind
+R3975:3981 VFA.Trie <> nat2pos def
+R3983:3983 VFA.TrieTest <> i:45 var
+R3987:3993 VFA.Trie <> nat2pos def
+R3995:3995 VFA.TrieTest <> j:46 var
+R4002:4003 Coq.Init.Logic <> eq ind
+R4005:4007 Coq.Init.Datatypes <> nat ind
+R4009:4009 VFA.TrieTest <> i:45 var
+R4011:4011 VFA.TrieTest <> j:46 var
+R3908:3924 VFA.Trie <> nat2pos_injective prfax
+R3943:3945 Coq.Init.Datatypes <> nat ind
+binder 3937:3937 <> i:47
+binder 3939:3939 <> j:48
+R3954:3955 Coq.Init.Logic <> eq ind
+R3957:3972 Coq.Numbers.BinNums <> positive ind
+R3975:3981 VFA.Trie <> nat2pos def
+R3983:3983 VFA.TrieTest <> i:47 var
+R3987:3993 VFA.Trie <> nat2pos def
+R3995:3995 VFA.TrieTest <> j:48 var
+R4002:4003 Coq.Init.Logic <> eq ind
+R4005:4007 Coq.Init.Datatypes <> nat ind
+R4009:4009 VFA.TrieTest <> i:47 var
+R4011:4011 VFA.TrieTest <> j:48 var
+R4063:4079 VFA.Trie <> nat2pos_injective prfax
+def 4082:4090 <> Unnamed_thm
+R4087:4090 Coq.Init.Logic <> True ind
+R4237:4243 VFA.Trie <> is_trie prfax
+binder 4255:4255 <> A:49
+R4270:4279 VFA.Trie <> trie_table def
+R4281:4281 VFA.TrieTest <> A:49 var
+R4237:4243 VFA.Trie <> is_trie prfax
+binder 4255:4255 <> A:50
+R4270:4279 VFA.Trie <> trie_table def
+R4281:4281 VFA.TrieTest <> A:50 var
+R4340:4346 VFA.Trie <> is_trie prfax
+def 4349:4357 <> Unnamed_thm
+R4354:4357 Coq.Init.Logic <> True ind
+R4514:4525 VFA.Trie <> empty_relate prfax
+binder 4538:4538 <> A:51
+R4559:4559 VFA.TrieTest <> A:51 var
+binder 4549:4555 <> default:52
+R4565:4567 VFA.Trie <> Abs def
+R4569:4569 VFA.TrieTest <> A:51 var
+R4573:4577 VFA.Trie <> empty def
+R4579:4579 VFA.TrieTest <> A:51 var
+R4581:4587 VFA.TrieTest <> default:52 var
+R4592:4603 VFA.Maps <> t_empty def
+R4605:4605 VFA.TrieTest <> A:51 var
+R4607:4613 VFA.TrieTest <> default:52 var
+R4514:4525 VFA.Trie <> empty_relate prfax
+binder 4538:4538 <> A:53
+R4559:4559 VFA.TrieTest <> A:53 var
+binder 4549:4555 <> default:54
+R4565:4567 VFA.Trie <> Abs def
+R4569:4569 VFA.TrieTest <> A:53 var
+R4573:4577 VFA.Trie <> empty def
+R4579:4579 VFA.TrieTest <> A:53 var
+R4581:4587 VFA.TrieTest <> default:54 var
+R4592:4603 VFA.Maps <> t_empty def
+R4605:4605 VFA.TrieTest <> A:53 var
+R4607:4613 VFA.TrieTest <> default:54 var
+R4666:4677 VFA.Trie <> empty_relate prfax
+def 4680:4688 <> Unnamed_thm
+R4685:4688 Coq.Init.Logic <> True ind
+R4847:4859 VFA.Trie <> lookup_relate prfax
+binder 4872:4872 <> A:55
+R4887:4902 Coq.Numbers.BinNums <> positive ind
+binder 4883:4883 <> i:56
+R4910:4919 VFA.Trie <> trie_table def
+R4921:4921 VFA.TrieTest <> A:55 var
+binder 4906:4906 <> t:57
+R4932:4945 VFA.Maps <> total_map def
+R4947:4947 VFA.TrieTest <> A:55 var
+binder 4928:4928 <> m:58
+R4956:4962 VFA.Trie <> is_trie prfax
+R4964:4964 VFA.TrieTest <> A:55 var
+R4966:4966 VFA.TrieTest <> t:57 var
+R4975:4977 VFA.Trie <> Abs def
+R4979:4979 VFA.TrieTest <> A:55 var
+R4981:4981 VFA.TrieTest <> t:57 var
+R4983:4983 VFA.TrieTest <> m:58 var
+R4989:4990 Coq.Init.Logic <> eq ind
+R4992:4992 VFA.TrieTest <> A:55 var
+R4996:5001 VFA.Trie <> lookup def
+R5003:5003 VFA.TrieTest <> A:55 var
+R5005:5005 VFA.TrieTest <> i:56 var
+R5007:5007 VFA.TrieTest <> t:57 var
+R5011:5011 VFA.TrieTest <> m:58 var
+R5014:5020 VFA.Trie <> pos2nat def
+R5022:5022 VFA.TrieTest <> i:56 var
+R4847:4859 VFA.Trie <> lookup_relate prfax
+binder 4872:4872 <> A:59
+R4887:4902 Coq.Numbers.BinNums <> positive ind
+binder 4883:4883 <> i:60
+R4910:4919 VFA.Trie <> trie_table def
+R4921:4921 VFA.TrieTest <> A:59 var
+binder 4906:4906 <> t:61
+R4932:4945 VFA.Maps <> total_map def
+R4947:4947 VFA.TrieTest <> A:59 var
+binder 4928:4928 <> m:62
+R4956:4962 VFA.Trie <> is_trie prfax
+R4964:4964 VFA.TrieTest <> A:59 var
+R4966:4966 VFA.TrieTest <> t:61 var
+R4975:4977 VFA.Trie <> Abs def
+R4979:4979 VFA.TrieTest <> A:59 var
+R4981:4981 VFA.TrieTest <> t:61 var
+R4983:4983 VFA.TrieTest <> m:62 var
+R4989:4990 Coq.Init.Logic <> eq ind
+R4992:4992 VFA.TrieTest <> A:59 var
+R4996:5001 VFA.Trie <> lookup def
+R5003:5003 VFA.TrieTest <> A:59 var
+R5005:5005 VFA.TrieTest <> i:60 var
+R5007:5007 VFA.TrieTest <> t:61 var
+R5011:5011 VFA.TrieTest <> m:62 var
+R5014:5020 VFA.Trie <> pos2nat def
+R5022:5022 VFA.TrieTest <> i:60 var
+R5076:5088 VFA.Trie <> lookup_relate prfax
+def 5091:5099 <> Unnamed_thm
+R5096:5099 Coq.Init.Logic <> True ind
+R5258:5270 VFA.Trie <> insert_relate prfax
+binder 5283:5283 <> A:63
+R5298:5313 Coq.Numbers.BinNums <> positive ind
+binder 5294:5294 <> k:64
+R5321:5321 VFA.TrieTest <> A:63 var
+binder 5317:5317 <> v:65
+R5332:5341 VFA.Trie <> trie_table def
+R5343:5343 VFA.TrieTest <> A:63 var
+binder 5328:5328 <> t:66
+R5353:5366 VFA.Maps <> total_map def
+R5368:5368 VFA.TrieTest <> A:63 var
+binder 5347:5349 <> cts:67
+R5377:5383 VFA.Trie <> is_trie prfax
+R5385:5385 VFA.TrieTest <> A:63 var
+R5387:5387 VFA.TrieTest <> t:66 var
+R5399:5401 VFA.Trie <> Abs def
+R5403:5403 VFA.TrieTest <> A:63 var
+R5405:5405 VFA.TrieTest <> t:66 var
+R5407:5409 VFA.TrieTest <> cts:67 var
+R5415:5417 VFA.Trie <> Abs def
+R5419:5419 VFA.TrieTest <> A:63 var
+R5423:5428 VFA.Trie <> insert def
+R5430:5430 VFA.TrieTest <> A:63 var
+R5432:5432 VFA.TrieTest <> k:64 var
+R5434:5434 VFA.TrieTest <> v:65 var
+R5436:5436 VFA.TrieTest <> t:66 var
+R5441:5453 VFA.Maps <> t_update def
+R5455:5455 VFA.TrieTest <> A:63 var
+R5457:5459 VFA.TrieTest <> cts:67 var
+R5462:5468 VFA.Trie <> pos2nat def
+R5470:5470 VFA.TrieTest <> k:64 var
+R5473:5473 VFA.TrieTest <> v:65 var
+R5258:5270 VFA.Trie <> insert_relate prfax
+binder 5283:5283 <> A:68
+R5298:5313 Coq.Numbers.BinNums <> positive ind
+binder 5294:5294 <> k:69
+R5321:5321 VFA.TrieTest <> A:68 var
+binder 5317:5317 <> v:70
+R5332:5341 VFA.Trie <> trie_table def
+R5343:5343 VFA.TrieTest <> A:68 var
+binder 5328:5328 <> t:71
+R5353:5366 VFA.Maps <> total_map def
+R5368:5368 VFA.TrieTest <> A:68 var
+binder 5347:5349 <> cts:72
+R5377:5383 VFA.Trie <> is_trie prfax
+R5385:5385 VFA.TrieTest <> A:68 var
+R5387:5387 VFA.TrieTest <> t:71 var
+R5399:5401 VFA.Trie <> Abs def
+R5403:5403 VFA.TrieTest <> A:68 var
+R5405:5405 VFA.TrieTest <> t:71 var
+R5407:5409 VFA.TrieTest <> cts:72 var
+R5415:5417 VFA.Trie <> Abs def
+R5419:5419 VFA.TrieTest <> A:68 var
+R5423:5428 VFA.Trie <> insert def
+R5430:5430 VFA.TrieTest <> A:68 var
+R5432:5432 VFA.TrieTest <> k:69 var
+R5434:5434 VFA.TrieTest <> v:70 var
+R5436:5436 VFA.TrieTest <> t:71 var
+R5441:5453 VFA.Maps <> t_update def
+R5455:5455 VFA.TrieTest <> A:68 var
+R5457:5459 VFA.TrieTest <> cts:72 var
+R5462:5468 VFA.Trie <> pos2nat def
+R5470:5470 VFA.TrieTest <> k:69 var
+R5473:5473 VFA.TrieTest <> v:70 var
+R5526:5538 VFA.Trie <> insert_relate prfax
+def 5541:5549 <> Unnamed_thm
+R5546:5549 Coq.Init.Logic <> True ind
+R6710:6730 VFA.Trie Integers succ_correct prfax
+R6803:6823 VFA.Trie Integers addc_correct prfax
+R6899:6922 VFA.Trie Integers compare_correct prfax
+R7058:7066 VFA.Trie <> look_leaf prfax
+R7131:7143 VFA.Trie <> look_ins_same prfax
+R7208:7220 VFA.Trie <> look_ins_same prfax
+R7289:7305 VFA.Trie <> pos2nat_injective prfax
+R7374:7390 VFA.Trie <> nat2pos_injective prfax
+R7449:7455 VFA.Trie <> is_trie prfax
+R7519:7530 VFA.Trie <> empty_relate prfax
+R7595:7607 VFA.Trie <> lookup_relate prfax
+R7672:7684 VFA.Trie <> insert_relate prfax

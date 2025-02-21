@@ -1,0 +1,1978 @@
+DIGEST 0cd7a96381d720835fddb3e6afcae3ce
+FVFA.SearchTree
+R1154:1159 Coq.Strings.String <> <> lib
+R1228:1251 Coq.Logic.FunctionalExtensionality <> <> lib
+R1278:1281 VFA.Perm <> <> lib
+R1308:1311 VFA.Maps <> <> lib
+R1338:1341 VFA.Sort <> <> lib
+def 1625:1627 <> key
+R1632:1634 Coq.Init.Datatypes <> nat ind
+ind 1841:1844 <> tree
+constr 1869:1869 <> E
+constr 1873:1873 <> T
+binder 1847:1847 <> V:1
+R1880:1883 VFA.SearchTree <> tree:2 ind
+R1885:1885 VFA.SearchTree <> V:1 var
+binder 1876:1876 <> l:4
+R1893:1895 VFA.SearchTree <> key def
+binder 1889:1889 <> k:5
+R1903:1903 VFA.SearchTree <> V:1 var
+binder 1899:1899 <> v:6
+R1911:1914 VFA.SearchTree <> tree:2 ind
+R1916:1916 VFA.SearchTree <> V:1 var
+binder 1907:1907 <> r:7
+scheme 1841:1844 <> tree_rect
+scheme 1841:1844 <> tree_ind
+scheme 1841:1844 <> tree_rec
+scheme 1841:1844 <> tree_sind
+R1931:1931 VFA.SearchTree <> E constr
+R1931:1931 VFA.SearchTree <> E constr
+R1948:1948 VFA.SearchTree <> T constr
+R1948:1948 VFA.SearchTree <> T constr
+def 2073:2079 <> ex_tree
+R2083:2086 VFA.SearchTree <> tree ind
+R2088:2093 Coq.Strings.String <> string ind
+R2101:2101 VFA.SearchTree <> T constr
+R2129:2129 VFA.SearchTree <> T constr
+R2142:2142 VFA.SearchTree <> E constr
+R2131:2131 VFA.SearchTree <> E constr
+R2104:2104 VFA.SearchTree <> T constr
+R2116:2116 VFA.SearchTree <> E constr
+R2106:2106 VFA.SearchTree <> E constr
+def 2209:2218 <> empty_tree
+binder 2221:2221 <> V:8
+R2233:2236 VFA.SearchTree <> tree ind
+R2238:2238 VFA.SearchTree <> V:8 var
+R2245:2245 VFA.SearchTree <> E constr
+def 2310:2314 <> bound
+binder 2317:2317 <> V:9
+R2332:2334 VFA.SearchTree <> key def
+binder 2328:2328 <> x:10
+R2342:2345 VFA.SearchTree <> tree ind
+R2347:2347 VFA.SearchTree <> V:9 var
+binder 2338:2338 <> t:11
+R2361:2361 VFA.SearchTree <> t:11 var
+R2372:2372 VFA.SearchTree <> E constr
+R2377:2381 Coq.Init.Datatypes <> false constr
+R2387:2387 VFA.SearchTree <> T constr
+R2404:2407 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2403:2403 VFA.SearchTree <> x:10 var
+R2450:2453 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R2449:2449 VFA.SearchTree <> x:10 var
+R2497:2500 Coq.Init.Datatypes <> true constr
+R2461:2465 VFA.SearchTree <> bound:12 def
+R2467:2467 VFA.SearchTree <> x:10 var
+R2415:2419 VFA.SearchTree <> bound:12 def
+R2421:2421 VFA.SearchTree <> x:10 var
+def 2632:2637 <> lookup
+binder 2640:2640 <> V:14
+R2655:2655 VFA.SearchTree <> V:14 var
+binder 2651:2651 <> d:15
+R2663:2665 VFA.SearchTree <> key def
+binder 2659:2659 <> x:16
+R2673:2676 VFA.SearchTree <> tree ind
+R2678:2678 VFA.SearchTree <> V:14 var
+binder 2669:2669 <> t:17
+R2683:2683 VFA.SearchTree <> V:14 var
+R2696:2696 VFA.SearchTree <> t:17 var
+R2707:2707 VFA.SearchTree <> E constr
+R2712:2712 VFA.SearchTree <> d:15 var
+R2718:2718 VFA.SearchTree <> T constr
+R2735:2738 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2734:2734 VFA.SearchTree <> x:16 var
+R2784:2787 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R2783:2783 VFA.SearchTree <> x:16 var
+R2795:2800 VFA.SearchTree <> lookup:18 def
+R2804:2804 VFA.SearchTree <> x:16 var
+R2802:2802 VFA.SearchTree <> d:15 var
+R2746:2751 VFA.SearchTree <> lookup:18 def
+R2755:2755 VFA.SearchTree <> x:16 var
+R2753:2753 VFA.SearchTree <> d:15 var
+def 2962:2967 <> insert
+binder 2970:2970 <> V:20
+R2985:2987 VFA.SearchTree <> key def
+binder 2981:2981 <> x:21
+R2995:2995 VFA.SearchTree <> V:20 var
+binder 2991:2991 <> v:22
+R3003:3006 VFA.SearchTree <> tree ind
+R3008:3008 VFA.SearchTree <> V:20 var
+binder 2999:2999 <> t:23
+R3013:3016 VFA.SearchTree <> tree ind
+R3018:3018 VFA.SearchTree <> V:20 var
+R3031:3031 VFA.SearchTree <> t:23 var
+R3042:3042 VFA.SearchTree <> E constr
+R3047:3047 VFA.SearchTree <> T constr
+R3055:3055 VFA.SearchTree <> E constr
+R3053:3053 VFA.SearchTree <> v:22 var
+R3051:3051 VFA.SearchTree <> x:21 var
+R3049:3049 VFA.SearchTree <> E constr
+R3061:3061 VFA.SearchTree <> T constr
+R3079:3082 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R3078:3078 VFA.SearchTree <> x:21 var
+R3140:3143 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R3139:3139 VFA.SearchTree <> x:21 var
+R3202:3202 VFA.SearchTree <> T constr
+R3208:3208 VFA.SearchTree <> v:22 var
+R3206:3206 VFA.SearchTree <> x:21 var
+R3151:3151 VFA.SearchTree <> T constr
+R3161:3166 VFA.SearchTree <> insert:24 def
+R3170:3170 VFA.SearchTree <> v:22 var
+R3168:3168 VFA.SearchTree <> x:21 var
+R3090:3090 VFA.SearchTree <> T constr
+R3093:3098 VFA.SearchTree <> insert:24 def
+R3102:3102 VFA.SearchTree <> v:22 var
+R3100:3100 VFA.SearchTree <> x:21 var
+mod 3329:3333 <> Tests
+def 3457:3463 Tests bst_ex1
+R3532:3534 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3471:3476 VFA.SearchTree <> insert def
+R3488:3493 VFA.SearchTree <> insert def
+R3504:3509 VFA.SearchTree <> insert def
+R3520:3529 VFA.SearchTree <> empty_tree def
+R3535:3541 VFA.SearchTree <> ex_tree def
+def 3582:3588 Tests bst_ex2
+R3611:3613 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3592:3597 VFA.SearchTree <> lookup def
+R3604:3610 VFA.SearchTree <> ex_tree def
+def 3660:3666 Tests bst_ex3
+R3689:3691 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3670:3675 VFA.SearchTree <> lookup def
+R3682:3688 VFA.SearchTree <> ex_tree def
+def 3734:3740 Tests bst_ex4
+R3759:3761 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3744:3748 VFA.SearchTree <> bound def
+R3752:3758 VFA.SearchTree <> ex_tree def
+R3762:3766 Coq.Init.Datatypes <> false constr
+R3801:3805 VFA.SearchTree Tests <> mod
+mod 4513:4518 <> NotBst
+def 4562:4562 NotBst t
+R4566:4569 VFA.SearchTree <> tree ind
+R4571:4576 Coq.Strings.String <> string ind
+R4585:4585 VFA.SearchTree <> T constr
+R4614:4614 VFA.SearchTree <> T constr
+R4626:4626 VFA.SearchTree <> E constr
+R4616:4616 VFA.SearchTree <> E constr
+R4588:4588 VFA.SearchTree <> T constr
+R4601:4601 VFA.SearchTree <> E constr
+R4590:4590 VFA.SearchTree <> E constr
+def 4913:4932 NotBst not_bst_lookup_wrong
+R4953:4956 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R4940:4945 VFA.SearchTree <> lookup def
+R4952:4952 VFA.SearchTree NotBst t def
+R4991:4993 Coq.Init.Logic <> not def
+R5036:5041 VFA.SearchTree NotBst <> mod
+def 5240:5246 <> ForallT
+binder 5249:5249 <> V:26
+R5266:5269 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5263:5265 VFA.SearchTree <> key def
+R5271:5274 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5270:5270 VFA.SearchTree <> V:26 var
+binder 5260:5260 <> P:27
+R5285:5288 VFA.SearchTree <> tree ind
+R5290:5290 VFA.SearchTree <> V:26 var
+binder 5282:5282 <> t:28
+R5311:5311 VFA.SearchTree <> t:28 var
+R5322:5322 VFA.SearchTree <> E constr
+R5327:5330 Coq.Init.Logic <> True ind
+R5336:5336 VFA.SearchTree <> T constr
+R5354:5357 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5349:5349 VFA.SearchTree <> P:27 var
+R5369:5372 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5358:5364 VFA.SearchTree <> ForallT:29 def
+R5366:5366 VFA.SearchTree <> P:27 var
+R5373:5379 VFA.SearchTree <> ForallT:29 def
+R5381:5381 VFA.SearchTree <> P:27 var
+ind 5654:5656 <> BST
+constr 5691:5695 <> BST_E
+constr 5707:5711 <> BST_T
+binder 5659:5659 <> V:31
+R5677:5680 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5671:5674 VFA.SearchTree <> tree ind
+R5699:5701 VFA.SearchTree <> BST:32 ind
+R5703:5703 VFA.SearchTree <> E constr
+binder 5722:5722 <> l:34
+binder 5724:5724 <> x:35
+binder 5726:5726 <> v:36
+binder 5728:5728 <> r:37
+R5763:5770 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5735:5741 VFA.SearchTree <> ForallT def
+R5762:5762 VFA.SearchTree <> l:34 var
+binder 5748:5748 <> y:38
+R5756:5758 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R5755:5755 VFA.SearchTree <> y:38 var
+R5759:5759 VFA.SearchTree <> x:35 var
+R5799:5806 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5771:5777 VFA.SearchTree <> ForallT def
+R5798:5798 VFA.SearchTree <> r:37 var
+binder 5784:5784 <> y:39
+R5792:5794 Coq.Init.Peano <> ::nat_scope:x_'>'_x not
+R5791:5791 VFA.SearchTree <> y:39 var
+R5795:5795 VFA.SearchTree <> x:35 var
+R5812:5819 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5807:5809 VFA.SearchTree <> BST:32 ind
+R5811:5811 VFA.SearchTree <> l:34 var
+R5825:5832 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5820:5822 VFA.SearchTree <> BST:32 ind
+R5824:5824 VFA.SearchTree <> r:37 var
+R5833:5835 VFA.SearchTree <> BST:32 ind
+R5838:5838 VFA.SearchTree <> T constr
+R5846:5846 VFA.SearchTree <> r:37 var
+R5844:5844 VFA.SearchTree <> v:36 var
+R5842:5842 VFA.SearchTree <> x:35 var
+R5840:5840 VFA.SearchTree <> l:34 var
+scheme 5654:5656 <> BST_ind
+scheme 5654:5656 <> BST_sind
+R5869:5871 VFA.SearchTree <> BST ind
+def 5973:5981 <> is_BST_ex
+R5987:5989 VFA.SearchTree <> BST ind
+R5991:5997 VFA.SearchTree <> ex_tree def
+R6016:6022 VFA.SearchTree <> ex_tree def
+def 6072:6081 <> not_BST_ex
+R6087:6088 Coq.Init.Logic <> ::type_scope:'~'_x not
+R6089:6091 VFA.SearchTree <> BST ind
+R6093:6100 VFA.SearchTree <> t def
+R6119:6126 VFA.SearchTree <> t def
+prf 6286:6299 <> empty_tree_BST
+binder 6311:6311 <> V:40
+R6326:6328 VFA.SearchTree <> BST ind
+R6332:6341 VFA.SearchTree <> empty_tree def
+R6343:6343 VFA.SearchTree <> V:40 var
+prf 6656:6669 <> ForallT_insert
+binder 6681:6681 <> V:41
+R6699:6702 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6696:6698 VFA.SearchTree <> key def
+R6704:6707 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6703:6703 VFA.SearchTree <> V:41 var
+binder 6692:6692 <> P:42
+R6719:6722 VFA.SearchTree <> tree ind
+R6724:6724 VFA.SearchTree <> V:41 var
+binder 6715:6715 <> t:43
+R6743:6746 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6732:6738 VFA.SearchTree <> ForallT def
+R6742:6742 VFA.SearchTree <> t:43 var
+R6740:6740 VFA.SearchTree <> P:42 var
+R6759:6761 VFA.SearchTree <> key def
+binder 6755:6755 <> k:44
+R6769:6769 VFA.SearchTree <> V:41 var
+binder 6765:6765 <> v:45
+R6784:6787 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6779:6779 VFA.SearchTree <> P:42 var
+R6783:6783 VFA.SearchTree <> v:45 var
+R6781:6781 VFA.SearchTree <> k:44 var
+R6788:6794 VFA.SearchTree <> ForallT def
+R6799:6804 VFA.SearchTree <> insert def
+R6810:6810 VFA.SearchTree <> t:43 var
+R6808:6808 VFA.SearchTree <> v:45 var
+R6806:6806 VFA.SearchTree <> k:44 var
+R6796:6796 VFA.SearchTree <> P:42 var
+prf 6957:6966 <> insert_BST
+binder 6978:6978 <> V:46
+R6993:6995 VFA.SearchTree <> key def
+binder 6989:6989 <> k:47
+R7003:7003 VFA.SearchTree <> V:46 var
+binder 6999:6999 <> v:48
+R7011:7014 VFA.SearchTree <> tree ind
+R7016:7016 VFA.SearchTree <> V:46 var
+binder 7007:7007 <> t:49
+R7029:7032 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7024:7026 VFA.SearchTree <> BST ind
+R7028:7028 VFA.SearchTree <> t:49 var
+R7033:7035 VFA.SearchTree <> BST ind
+R7038:7043 VFA.SearchTree <> insert def
+R7049:7049 VFA.SearchTree <> t:49 var
+R7047:7047 VFA.SearchTree <> v:48 var
+R7045:7045 VFA.SearchTree <> k:47 var
+prf 9305:9316 <> lookup_empty
+binder 9328:9328 <> V:50
+R9343:9343 VFA.SearchTree <> V:50 var
+binder 9339:9339 <> d:51
+R9351:9353 VFA.SearchTree <> key def
+binder 9347:9347 <> k:52
+R9382:9384 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9361:9366 VFA.SearchTree <> lookup def
+R9372:9381 VFA.SearchTree <> empty_tree def
+R9370:9370 VFA.SearchTree <> k:52 var
+R9368:9368 VFA.SearchTree <> d:51 var
+R9385:9385 VFA.SearchTree <> d:51 var
+prf 9417:9432 <> lookup_insert_eq
+binder 9444:9444 <> V:53
+R9459:9462 VFA.SearchTree <> tree ind
+R9464:9464 VFA.SearchTree <> V:53 var
+binder 9455:9455 <> t:54
+R9472:9472 VFA.SearchTree <> V:53 var
+binder 9468:9468 <> d:55
+R9480:9482 VFA.SearchTree <> key def
+binder 9476:9476 <> k:56
+R9490:9490 VFA.SearchTree <> V:53 var
+binder 9486:9486 <> v:57
+R9523:9526 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9498:9503 VFA.SearchTree <> lookup def
+R9510:9515 VFA.SearchTree <> insert def
+R9521:9521 VFA.SearchTree <> t:54 var
+R9519:9519 VFA.SearchTree <> v:57 var
+R9517:9517 VFA.SearchTree <> k:56 var
+R9507:9507 VFA.SearchTree <> k:56 var
+R9505:9505 VFA.SearchTree <> d:55 var
+R9527:9527 VFA.SearchTree <> v:57 var
+R9583:9586 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9603:9606 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9583:9586 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9603:9606 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9603:9606 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9643:9646 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9664:9667 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9643:9646 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9664:9667 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9664:9667 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9713:9716 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9734:9737 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9713:9716 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9734:9737 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9734:9737 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9776:9779 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9797:9800 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9776:9779 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9797:9800 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9797:9800 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9839:9842 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9861:9864 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9839:9842 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R9861:9864 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R9861:9864 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R10119:10122 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R10119:10122 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R10186:10190 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R10186:10190 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R10255:10258 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R10255:10258 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R10322:10326 VFA.Perm <> ::nat_scope:x_'>=?'_x not
+R10322:10326 VFA.Perm <> ::nat_scope:x_'>=?'_x not
+R10391:10394 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R10391:10394 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R10429:10432 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R10361:10365 VFA.Perm <> ::nat_scope:x_'>=?'_x not
+R10293:10296 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R10225:10229 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R10157:10160 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+prf 10517:10533 <> lookup_insert_eq'
+binder 10547:10547 <> V:58
+R10562:10565 VFA.SearchTree <> tree ind
+R10567:10567 VFA.SearchTree <> V:58 var
+binder 10558:10558 <> t:59
+R10575:10575 VFA.SearchTree <> V:58 var
+binder 10571:10571 <> d:60
+R10583:10585 VFA.SearchTree <> key def
+binder 10579:10579 <> k:61
+R10593:10593 VFA.SearchTree <> V:58 var
+binder 10589:10589 <> v:62
+R10626:10628 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10601:10606 VFA.SearchTree <> lookup def
+R10613:10618 VFA.SearchTree <> insert def
+R10624:10624 VFA.SearchTree <> t:59 var
+R10622:10622 VFA.SearchTree <> v:62 var
+R10620:10620 VFA.SearchTree <> k:61 var
+R10610:10610 VFA.SearchTree <> k:61 var
+R10608:10608 VFA.SearchTree <> d:60 var
+R10629:10629 VFA.SearchTree <> v:62 var
+prf 10758:10774 <> lookup_insert_neq
+binder 10788:10788 <> V:63
+R10803:10806 VFA.SearchTree <> tree ind
+R10808:10808 VFA.SearchTree <> V:63 var
+binder 10799:10799 <> t:64
+R10816:10816 VFA.SearchTree <> V:63 var
+binder 10812:10812 <> d:65
+R10827:10829 VFA.SearchTree <> key def
+binder 10820:10820 <> k:66
+binder 10822:10823 <> k':67
+R10837:10837 VFA.SearchTree <> V:63 var
+binder 10833:10833 <> v:68
+R10851:10854 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10845:10848 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R10844:10844 VFA.SearchTree <> k:66 var
+R10849:10850 VFA.SearchTree <> k':67 var
+R10881:10883 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10855:10860 VFA.SearchTree <> lookup def
+R10868:10873 VFA.SearchTree <> insert def
+R10879:10879 VFA.SearchTree <> t:64 var
+R10877:10877 VFA.SearchTree <> v:68 var
+R10875:10875 VFA.SearchTree <> k:66 var
+R10864:10865 VFA.SearchTree <> k':67 var
+R10862:10862 VFA.SearchTree <> d:65 var
+R10884:10889 VFA.SearchTree <> lookup def
+R10896:10896 VFA.SearchTree <> t:64 var
+R10893:10894 VFA.SearchTree <> k':67 var
+R10891:10891 VFA.SearchTree <> d:65 var
+def 11608:11637 <> manual_grade_for_bound_correct
+R11641:11646 Coq.Init.Datatypes <> option ind
+R11652:11652 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R11649:11651 Coq.Init.Datatypes <> nat ind
+R11653:11658 Coq.Strings.String <> string ind
+R11664:11667 Coq.Init.Datatypes <> None constr
+prf 11881:11893 <> bound_default
+binder 11907:11907 <> V:69
+R11922:11924 VFA.SearchTree <> key def
+binder 11918:11918 <> k:70
+R11932:11932 VFA.SearchTree <> V:69 var
+binder 11928:11928 <> d:71
+R11940:11943 VFA.SearchTree <> tree ind
+R11945:11945 VFA.SearchTree <> V:69 var
+binder 11936:11936 <> t:72
+R11970:11977 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11962:11964 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11953:11957 VFA.SearchTree <> bound def
+R11961:11961 VFA.SearchTree <> t:72 var
+R11959:11959 VFA.SearchTree <> k:70 var
+R11965:11969 Coq.Init.Datatypes <> false constr
+R11990:11992 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11978:11983 VFA.SearchTree <> lookup def
+R11989:11989 VFA.SearchTree <> t:72 var
+R11987:11987 VFA.SearchTree <> k:70 var
+R11985:11985 VFA.SearchTree <> d:71 var
+R11993:11993 VFA.SearchTree <> d:71 var
+binder 12487:12487 <> V:73
+R12502:12502 VFA.SearchTree <> V:73 var
+binder 12498:12498 <> d:74
+R12510:12512 VFA.SearchTree <> key def
+binder 12506:12506 <> k:75
+R12541:12543 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12520:12525 VFA.SearchTree <> lookup def
+R12531:12540 VFA.SearchTree <> empty_tree def
+R12529:12529 VFA.SearchTree <> k:75 var
+R12527:12527 VFA.SearchTree <> d:74 var
+R12544:12544 VFA.SearchTree <> d:74 var
+R12464:12475 VFA.SearchTree <> lookup_empty thm
+binder 12578:12578 <> V:76
+R12593:12595 VFA.SearchTree <> key def
+binder 12589:12589 <> k:77
+R12603:12603 VFA.SearchTree <> V:76 var
+binder 12599:12599 <> d:78
+R12622:12624 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12611:12617 VFA.Maps <> t_empty def
+R12621:12621 VFA.SearchTree <> k:77 var
+R12619:12619 VFA.SearchTree <> d:78 var
+R12625:12625 VFA.SearchTree <> d:78 var
+R12554:12566 VFA.Maps <> t_apply_empty prfax
+binder 12807:12807 <> V:79
+R12822:12825 VFA.SearchTree <> tree ind
+R12827:12827 VFA.SearchTree <> V:79 var
+binder 12818:12818 <> t:80
+R12835:12835 VFA.SearchTree <> V:79 var
+binder 12831:12831 <> d:81
+R12843:12845 VFA.SearchTree <> key def
+binder 12839:12839 <> k:82
+R12853:12853 VFA.SearchTree <> V:79 var
+binder 12849:12849 <> v:83
+R12886:12888 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12861:12866 VFA.SearchTree <> lookup def
+R12873:12878 VFA.SearchTree <> insert def
+R12884:12884 VFA.SearchTree <> t:80 var
+R12882:12882 VFA.SearchTree <> v:83 var
+R12880:12880 VFA.SearchTree <> k:82 var
+R12870:12870 VFA.SearchTree <> k:82 var
+R12868:12868 VFA.SearchTree <> d:81 var
+R12889:12889 VFA.SearchTree <> v:83 var
+R12780:12795 VFA.SearchTree <> lookup_insert_eq thm
+binder 12921:12921 <> V:84
+R12936:12944 VFA.Maps <> total_map def
+R12946:12946 VFA.SearchTree <> V:84 var
+binder 12932:12932 <> m:85
+R12954:12956 VFA.SearchTree <> key def
+binder 12950:12950 <> k:86
+R12964:12964 VFA.SearchTree <> V:84 var
+binder 12960:12960 <> v:87
+R12990:12992 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12973:12980 VFA.Maps <> t_update def
+R12986:12986 VFA.SearchTree <> v:87 var
+R12984:12984 VFA.SearchTree <> k:86 var
+R12982:12982 VFA.SearchTree <> m:85 var
+R12989:12989 VFA.SearchTree <> k:86 var
+R12993:12993 VFA.SearchTree <> v:87 var
+R12899:12909 VFA.Maps <> t_update_eq prfax
+binder 13203:13203 <> V:88
+R13218:13221 VFA.SearchTree <> tree ind
+R13223:13223 VFA.SearchTree <> V:88 var
+binder 13214:13214 <> t:89
+R13231:13231 VFA.SearchTree <> V:88 var
+binder 13227:13227 <> d:90
+R13242:13244 VFA.SearchTree <> key def
+binder 13235:13235 <> k:91
+binder 13237:13238 <> k':92
+R13252:13252 VFA.SearchTree <> V:88 var
+binder 13248:13248 <> v:93
+R13267:13270 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13261:13264 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R13260:13260 VFA.SearchTree <> k:91 var
+R13265:13266 VFA.SearchTree <> k':92 var
+R13297:13299 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13271:13276 VFA.SearchTree <> lookup def
+R13284:13289 VFA.SearchTree <> insert def
+R13295:13295 VFA.SearchTree <> t:89 var
+R13293:13293 VFA.SearchTree <> v:93 var
+R13291:13291 VFA.SearchTree <> k:91 var
+R13280:13281 VFA.SearchTree <> k':92 var
+R13278:13278 VFA.SearchTree <> d:90 var
+R13300:13305 VFA.SearchTree <> lookup def
+R13312:13312 VFA.SearchTree <> t:89 var
+R13309:13310 VFA.SearchTree <> k':92 var
+R13307:13307 VFA.SearchTree <> d:90 var
+R13173:13189 VFA.SearchTree <> lookup_insert_neq thm
+binder 13345:13345 <> V:94
+R13360:13360 VFA.SearchTree <> V:94 var
+binder 13356:13356 <> v:95
+R13371:13373 VFA.SearchTree <> key def
+binder 13364:13364 <> k:96
+binder 13366:13367 <> k':97
+R13381:13389 VFA.Maps <> total_map def
+R13391:13391 VFA.SearchTree <> V:94 var
+binder 13377:13377 <> m:98
+R13406:13409 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13400:13403 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R13399:13399 VFA.SearchTree <> k:96 var
+R13404:13405 VFA.SearchTree <> k':97 var
+R13429:13431 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13411:13418 VFA.Maps <> t_update def
+R13424:13424 VFA.SearchTree <> v:95 var
+R13422:13422 VFA.SearchTree <> k:96 var
+R13420:13420 VFA.SearchTree <> m:98 var
+R13427:13428 VFA.SearchTree <> k':97 var
+R13432:13432 VFA.SearchTree <> m:98 var
+R13434:13435 VFA.SearchTree <> k':97 var
+R13322:13333 VFA.Maps <> t_update_neq prfax
+binder 13620:13620 <> V:99
+R13635:13643 VFA.Maps <> total_map def
+R13645:13645 VFA.SearchTree <> V:99 var
+binder 13631:13631 <> m:100
+R13657:13657 VFA.SearchTree <> V:99 var
+binder 13649:13650 <> v1:101
+binder 13652:13653 <> v2:102
+R13665:13667 VFA.SearchTree <> key def
+binder 13661:13661 <> k:103
+R13706:13708 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13675:13682 VFA.Maps <> t_update def
+R13704:13705 VFA.SearchTree <> v2:102 var
+R13702:13702 VFA.SearchTree <> k:103 var
+R13685:13692 VFA.Maps <> t_update def
+R13698:13699 VFA.SearchTree <> v1:101 var
+R13696:13696 VFA.SearchTree <> k:103 var
+R13694:13694 VFA.SearchTree <> m:100 var
+R13709:13716 VFA.Maps <> t_update def
+R13722:13723 VFA.SearchTree <> v2:102 var
+R13720:13720 VFA.SearchTree <> k:103 var
+R13718:13718 VFA.SearchTree <> m:100 var
+R13594:13608 VFA.Maps <> t_update_shadow prfax
+binder 13757:13757 <> V:104
+R13772:13774 VFA.SearchTree <> key def
+binder 13768:13768 <> k:105
+R13782:13790 VFA.Maps <> total_map def
+R13792:13792 VFA.SearchTree <> V:104 var
+binder 13778:13778 <> m:106
+R13818:13820 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13800:13807 VFA.Maps <> t_update def
+R13814:13814 VFA.SearchTree <> m:106 var
+R13816:13816 VFA.SearchTree <> k:105 var
+R13811:13811 VFA.SearchTree <> k:105 var
+R13809:13809 VFA.SearchTree <> m:106 var
+R13821:13821 VFA.SearchTree <> m:106 var
+R13733:13745 VFA.Maps <> t_update_same prfax
+binder 13860:13860 <> V:107
+R13879:13879 VFA.SearchTree <> V:107 var
+binder 13871:13872 <> v1:108
+binder 13874:13875 <> v2:109
+R13891:13893 VFA.SearchTree <> key def
+binder 13883:13884 <> k1:110
+binder 13886:13887 <> k2:111
+R13901:13909 VFA.Maps <> total_map def
+R13911:13911 VFA.SearchTree <> V:107 var
+binder 13897:13897 <> m:112
+R13927:13934 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13921:13924 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R13919:13920 VFA.SearchTree <> k2:111 var
+R13925:13926 VFA.SearchTree <> k1:110 var
+R13968:13970 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13935:13942 VFA.Maps <> t_update def
+R13966:13967 VFA.SearchTree <> v1:108 var
+R13963:13964 VFA.SearchTree <> k1:110 var
+R13945:13952 VFA.Maps <> t_update def
+R13959:13960 VFA.SearchTree <> v2:109 var
+R13956:13957 VFA.SearchTree <> k2:111 var
+R13954:13954 VFA.SearchTree <> m:112 var
+R13971:13978 VFA.Maps <> t_update def
+R14002:14003 VFA.SearchTree <> v2:109 var
+R13999:14000 VFA.SearchTree <> k2:111 var
+R13981:13988 VFA.Maps <> t_update def
+R13995:13996 VFA.SearchTree <> v1:108 var
+R13992:13993 VFA.SearchTree <> k1:110 var
+R13990:13990 VFA.SearchTree <> m:112 var
+R13831:13846 VFA.Maps <> t_update_permute prfax
+prf 14318:14337 <> lookup_insert_shadow
+binder 14351:14351 <> V:113
+R14366:14369 VFA.SearchTree <> tree ind
+R14371:14371 VFA.SearchTree <> V:113 var
+binder 14362:14362 <> t:114
+R14383:14383 VFA.SearchTree <> V:113 var
+binder 14375:14375 <> v:115
+binder 14377:14378 <> v':116
+binder 14380:14380 <> d:117
+R14394:14396 VFA.SearchTree <> key def
+binder 14387:14387 <> k:118
+binder 14389:14390 <> k':119
+R14444:14446 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14404:14409 VFA.SearchTree <> lookup def
+R14417:14422 VFA.SearchTree <> insert def
+R14429:14434 VFA.SearchTree <> insert def
+R14441:14441 VFA.SearchTree <> t:114 var
+R14438:14439 VFA.SearchTree <> v':116 var
+R14436:14436 VFA.SearchTree <> k:118 var
+R14426:14426 VFA.SearchTree <> v:115 var
+R14424:14424 VFA.SearchTree <> k:118 var
+R14413:14414 VFA.SearchTree <> k':119 var
+R14411:14411 VFA.SearchTree <> d:117 var
+R14447:14452 VFA.SearchTree <> lookup def
+R14460:14465 VFA.SearchTree <> insert def
+R14471:14471 VFA.SearchTree <> t:114 var
+R14469:14469 VFA.SearchTree <> v:115 var
+R14467:14467 VFA.SearchTree <> k:118 var
+R14456:14457 VFA.SearchTree <> k':119 var
+R14454:14454 VFA.SearchTree <> d:117 var
+R14504:14507 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R14504:14507 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+prf 14634:14651 <> lookup_insert_same
+binder 14665:14665 <> V:120
+R14683:14685 VFA.SearchTree <> key def
+binder 14676:14676 <> k:121
+binder 14678:14679 <> k':122
+R14693:14693 VFA.SearchTree <> V:120 var
+binder 14689:14689 <> d:123
+R14701:14704 VFA.SearchTree <> tree ind
+R14706:14706 VFA.SearchTree <> V:120 var
+binder 14697:14697 <> t:124
+R14753:14755 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14714:14719 VFA.SearchTree <> lookup def
+R14727:14732 VFA.SearchTree <> insert def
+R14751:14751 VFA.SearchTree <> t:124 var
+R14737:14742 VFA.SearchTree <> lookup def
+R14748:14748 VFA.SearchTree <> t:124 var
+R14746:14746 VFA.SearchTree <> k:121 var
+R14744:14744 VFA.SearchTree <> d:123 var
+R14734:14734 VFA.SearchTree <> k:121 var
+R14723:14724 VFA.SearchTree <> k':122 var
+R14721:14721 VFA.SearchTree <> d:123 var
+R14756:14761 VFA.SearchTree <> lookup def
+R14768:14768 VFA.SearchTree <> t:124 var
+R14765:14766 VFA.SearchTree <> k':122 var
+R14763:14763 VFA.SearchTree <> d:123 var
+prf 14902:14922 <> lookup_insert_permute
+binder 14936:14936 <> V:125
+R14957:14957 VFA.SearchTree <> V:125 var
+binder 14947:14948 <> v1:126
+binder 14950:14951 <> v2:127
+binder 14953:14953 <> d:128
+R14971:14973 VFA.SearchTree <> key def
+binder 14961:14962 <> k1:129
+binder 14964:14965 <> k2:130
+binder 14967:14968 <> k':131
+R14981:14984 VFA.SearchTree <> tree ind
+R14986:14986 VFA.SearchTree <> V:125 var
+binder 14977:14977 <> t:132
+R15002:15009 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14996:14999 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R14994:14995 VFA.SearchTree <> k1:129 var
+R15000:15001 VFA.SearchTree <> k2:130 var
+R15053:15059 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15010:15015 VFA.SearchTree <> lookup def
+R15023:15028 VFA.SearchTree <> insert def
+R15037:15042 VFA.SearchTree <> insert def
+R15050:15050 VFA.SearchTree <> t:132 var
+R15047:15048 VFA.SearchTree <> v2:127 var
+R15044:15045 VFA.SearchTree <> k2:130 var
+R15033:15034 VFA.SearchTree <> v1:126 var
+R15030:15031 VFA.SearchTree <> k1:129 var
+R15019:15020 VFA.SearchTree <> k':131 var
+R15017:15017 VFA.SearchTree <> d:128 var
+R15060:15065 VFA.SearchTree <> lookup def
+R15073:15078 VFA.SearchTree <> insert def
+R15087:15092 VFA.SearchTree <> insert def
+R15100:15100 VFA.SearchTree <> t:132 var
+R15097:15098 VFA.SearchTree <> v1:126 var
+R15094:15095 VFA.SearchTree <> k1:129 var
+R15083:15084 VFA.SearchTree <> v2:127 var
+R15080:15081 VFA.SearchTree <> k2:130 var
+R15069:15070 VFA.SearchTree <> k':131 var
+R15067:15067 VFA.SearchTree <> d:128 var
+prf 15720:15741 <> insert_shadow_equality
+binder 15753:15753 <> V:133
+R15768:15771 VFA.SearchTree <> tree ind
+R15773:15773 VFA.SearchTree <> V:133 var
+binder 15764:15764 <> t:134
+R15781:15783 VFA.SearchTree <> key def
+binder 15777:15777 <> k:135
+R15794:15794 VFA.SearchTree <> V:133 var
+binder 15787:15787 <> v:136
+binder 15789:15790 <> v':137
+R15828:15830 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15802:15807 VFA.SearchTree <> insert def
+R15814:15819 VFA.SearchTree <> insert def
+R15826:15826 VFA.SearchTree <> t:134 var
+R15823:15824 VFA.SearchTree <> v':137 var
+R15821:15821 VFA.SearchTree <> k:135 var
+R15811:15811 VFA.SearchTree <> v:136 var
+R15809:15809 VFA.SearchTree <> k:135 var
+R15831:15836 VFA.SearchTree <> insert def
+R15842:15842 VFA.SearchTree <> t:134 var
+R15840:15840 VFA.SearchTree <> v:136 var
+R15838:15838 VFA.SearchTree <> k:135 var
+prf 16367:16393 <> insert_same_equality_breaks
+R16399:16406 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16446:16454 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16407:16407 <> V:138
+R16422:16422 VFA.SearchTree <> V:138 var
+binder 16418:16418 <> d:139
+R16430:16433 VFA.SearchTree <> tree ind
+R16435:16435 VFA.SearchTree <> V:138 var
+binder 16426:16426 <> t:140
+R16443:16445 VFA.SearchTree <> key def
+binder 16439:16439 <> k:141
+R16480:16483 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R16455:16460 VFA.SearchTree <> insert def
+R16479:16479 VFA.SearchTree <> t:140 var
+R16465:16470 VFA.SearchTree <> lookup def
+R16476:16476 VFA.SearchTree <> t:140 var
+R16474:16474 VFA.SearchTree <> k:141 var
+R16472:16472 VFA.SearchTree <> d:139 var
+R16462:16462 VFA.SearchTree <> k:141 var
+R16484:16484 VFA.SearchTree <> t:140 var
+prf 16532:16561 <> insert_permute_equality_breaks
+R16567:16574 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16622:16628 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16575:16575 <> V:142
+R16594:16594 VFA.SearchTree <> V:142 var
+binder 16586:16587 <> v1:143
+R16594:16594 VFA.SearchTree <> V:142 var
+binder 16589:16590 <> v2:144
+R16606:16608 VFA.SearchTree <> key def
+binder 16598:16599 <> k1:145
+R16606:16608 VFA.SearchTree <> key def
+binder 16601:16602 <> k2:146
+R16616:16619 VFA.SearchTree <> tree ind
+R16621:16621 VFA.SearchTree <> V:142 var
+binder 16612:16612 <> t:147
+R16637:16640 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16631:16634 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R16629:16630 VFA.SearchTree <> k1:145 var
+R16635:16636 VFA.SearchTree <> k2:146 var
+R16670:16673 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R16641:16646 VFA.SearchTree <> insert def
+R16655:16660 VFA.SearchTree <> insert def
+R16668:16668 VFA.SearchTree <> t:147 var
+R16665:16666 VFA.SearchTree <> v2:144 var
+R16662:16663 VFA.SearchTree <> k2:146 var
+R16651:16652 VFA.SearchTree <> v1:143 var
+R16648:16649 VFA.SearchTree <> k1:145 var
+R16674:16679 VFA.SearchTree <> insert def
+R16688:16693 VFA.SearchTree <> insert def
+R16701:16701 VFA.SearchTree <> t:147 var
+R16698:16699 VFA.SearchTree <> v1:143 var
+R16695:16696 VFA.SearchTree <> k1:145 var
+R16684:16685 VFA.SearchTree <> v2:144 var
+R16681:16682 VFA.SearchTree <> k2:146 var
+def 17239:17246 <> elements
+binder 17249:17249 <> V:148
+R17264:17267 VFA.SearchTree <> tree ind
+R17269:17269 VFA.SearchTree <> V:148 var
+binder 17260:17260 <> t:149
+R17274:17277 Coq.Init.Datatypes <> list ind
+R17283:17285 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R17280:17282 VFA.SearchTree <> key def
+R17286:17286 VFA.SearchTree <> V:148 var
+R17300:17300 VFA.SearchTree <> t:149 var
+R17311:17311 VFA.SearchTree <> E constr
+R17316:17317 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R17323:17323 VFA.SearchTree <> T constr
+R17346:17349 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R17336:17343 VFA.SearchTree <> elements:150 def
+R17358:17361 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R17350:17350 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R17357:17357 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R17351:17351 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17353:17354 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17356:17356 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17362:17369 VFA.SearchTree <> elements:150 def
+def 17389:17399 <> elements_ex
+R17423:17425 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17407:17414 VFA.SearchTree <> elements def
+R17416:17422 VFA.SearchTree <> ex_tree def
+R17426:17426 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17437:17438 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17450:17451 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17463:17463 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R17427:17427 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17429:17430 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17436:17436 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17439:17439 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17441:17442 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17449:17449 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17452:17452 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17454:17455 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17462:17462 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+def 18329:18357 <> elements_complete_broken_spec
+binder 18372:18372 <> V:152
+R18387:18389 VFA.SearchTree <> key def
+binder 18383:18383 <> k:153
+R18399:18399 VFA.SearchTree <> V:152 var
+binder 18393:18393 <> v:154
+binder 18395:18395 <> d:155
+R18407:18410 VFA.SearchTree <> tree ind
+R18412:18412 VFA.SearchTree <> V:152 var
+binder 18403:18403 <> t:156
+R18425:18432 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18420:18422 VFA.SearchTree <> BST ind
+R18424:18424 VFA.SearchTree <> t:156 var
+R18449:18456 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18445:18447 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18433:18438 VFA.SearchTree <> lookup def
+R18444:18444 VFA.SearchTree <> t:156 var
+R18442:18442 VFA.SearchTree <> k:153 var
+R18440:18440 VFA.SearchTree <> d:155 var
+R18448:18448 VFA.SearchTree <> v:154 var
+R18457:18458 Coq.Lists.List <> In def
+R18468:18475 VFA.SearchTree <> elements def
+R18477:18477 VFA.SearchTree <> t:156 var
+R18460:18460 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R18462:18463 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R18465:18465 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R18461:18461 VFA.SearchTree <> k:153 var
+R18464:18464 VFA.SearchTree <> v:154 var
+prf 18899:18922 <> elements_complete_broken
+R18926:18954 VFA.SearchTree <> elements_complete_broken_spec def
+R18973:19001 VFA.SearchTree <> elements_complete_broken_spec def
+def 19264:19285 <> elements_complete_spec
+binder 19300:19300 <> V:157
+R19315:19317 VFA.SearchTree <> key def
+binder 19311:19311 <> k:158
+R19327:19327 VFA.SearchTree <> V:157 var
+binder 19321:19321 <> v:159
+binder 19323:19323 <> d:160
+R19335:19338 VFA.SearchTree <> tree ind
+R19340:19340 VFA.SearchTree <> V:157 var
+binder 19331:19331 <> t:161
+R19364:19371 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19357:19359 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19348:19352 VFA.SearchTree <> bound def
+R19356:19356 VFA.SearchTree <> t:161 var
+R19354:19354 VFA.SearchTree <> k:158 var
+R19360:19363 Coq.Init.Datatypes <> true constr
+R19388:19395 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19384:19386 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19372:19377 VFA.SearchTree <> lookup def
+R19383:19383 VFA.SearchTree <> t:161 var
+R19381:19381 VFA.SearchTree <> k:158 var
+R19379:19379 VFA.SearchTree <> d:160 var
+R19387:19387 VFA.SearchTree <> v:159 var
+R19396:19397 Coq.Lists.List <> In def
+R19407:19414 VFA.SearchTree <> elements def
+R19416:19416 VFA.SearchTree <> t:161 var
+R19399:19399 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19401:19402 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19404:19404 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19400:19400 VFA.SearchTree <> k:158 var
+R19403:19403 VFA.SearchTree <> v:159 var
+prf 19562:19578 <> elements_complete
+R19582:19603 VFA.SearchTree <> elements_complete_spec def
+def 19759:19779 <> elements_correct_spec
+binder 19794:19794 <> V:162
+R19809:19811 VFA.SearchTree <> key def
+binder 19805:19805 <> k:163
+R19821:19821 VFA.SearchTree <> V:162 var
+binder 19815:19815 <> v:164
+binder 19817:19817 <> d:165
+R19829:19832 VFA.SearchTree <> tree ind
+R19834:19834 VFA.SearchTree <> V:162 var
+binder 19825:19825 <> t:166
+R19847:19854 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19842:19844 VFA.SearchTree <> BST ind
+R19846:19846 VFA.SearchTree <> t:166 var
+R19877:19884 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19855:19856 Coq.Lists.List <> In def
+R19866:19873 VFA.SearchTree <> elements def
+R19875:19875 VFA.SearchTree <> t:166 var
+R19858:19858 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19860:19861 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19863:19863 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19859:19859 VFA.SearchTree <> k:163 var
+R19862:19862 VFA.SearchTree <> v:164 var
+R19901:19904 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R19894:19896 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19885:19889 VFA.SearchTree <> bound def
+R19893:19893 VFA.SearchTree <> t:166 var
+R19891:19891 VFA.SearchTree <> k:163 var
+R19897:19900 Coq.Init.Datatypes <> true constr
+R19917:19919 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19905:19910 VFA.SearchTree <> lookup def
+R19916:19916 VFA.SearchTree <> t:166 var
+R19914:19914 VFA.SearchTree <> k:163 var
+R19912:19912 VFA.SearchTree <> d:165 var
+R19920:19920 VFA.SearchTree <> v:164 var
+R20347:20356 Coq.Lists.List <> Forall_app thm
+def 20937:20943 <> uncurry
+binder 20946:20946 <> X:167
+binder 20948:20948 <> Y:168
+binder 20950:20950 <> Z:169
+R20966:20969 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20965:20965 VFA.SearchTree <> X:167 var
+R20971:20974 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20970:20970 VFA.SearchTree <> Y:168 var
+R20975:20975 VFA.SearchTree <> Z:169 var
+binder 20961:20961 <> f:170
+R20979:20979 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R20981:20982 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R20984:20984 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 20983:20983 <> b:171
+binder 20980:20980 <> a:172
+binder 20979:20984 <> pat:173
+R20991:20991 VFA.SearchTree <> f:170 var
+R20995:20995 VFA.SearchTree <> b:171 var
+R20993:20993 VFA.SearchTree <> a:172 var
+R21016:21022 VFA.SearchTree <> uncurry def
+prf 21039:21063 <> elements_preserves_forall
+binder 21075:21075 <> V:174
+R21093:21096 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21090:21092 VFA.SearchTree <> key def
+R21098:21101 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21097:21097 VFA.SearchTree <> V:174 var
+binder 21086:21086 <> P:175
+R21113:21116 VFA.SearchTree <> tree ind
+R21118:21118 VFA.SearchTree <> V:174 var
+binder 21109:21109 <> t:176
+R21137:21144 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21126:21132 VFA.SearchTree <> ForallT def
+R21136:21136 VFA.SearchTree <> t:176 var
+R21134:21134 VFA.SearchTree <> P:175 var
+R21145:21150 Coq.Lists.List <> Forall ind
+R21165:21172 VFA.SearchTree <> elements def
+R21174:21174 VFA.SearchTree <> t:176 var
+R21153:21159 VFA.SearchTree <> uncurry def
+R21161:21161 VFA.SearchTree <> P:175 var
+prf 21797:21823 <> elements_preserves_relation
+binder 21837:21837 <> V:177
+R21855:21857 VFA.SearchTree <> key def
+binder 21848:21848 <> k:178
+binder 21850:21851 <> k':179
+R21865:21865 VFA.SearchTree <> V:177 var
+binder 21861:21861 <> v:180
+R21873:21876 VFA.SearchTree <> tree ind
+R21878:21878 VFA.SearchTree <> V:177 var
+binder 21869:21869 <> t:181
+R21889:21892 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21886:21888 VFA.SearchTree <> key def
+R21896:21899 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21893:21895 VFA.SearchTree <> key def
+binder 21882:21882 <> R:182
+R21940:21947 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21911:21917 VFA.SearchTree <> ForallT def
+R21939:21939 VFA.SearchTree <> t:181 var
+binder 21924:21924 <> y:183
+R21931:21931 VFA.SearchTree <> R:182 var
+R21935:21936 VFA.SearchTree <> k':179 var
+R21933:21933 VFA.SearchTree <> y:183 var
+R21970:21977 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21948:21949 Coq.Lists.List <> In def
+R21959:21966 VFA.SearchTree <> elements def
+R21968:21968 VFA.SearchTree <> t:181 var
+R21951:21951 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21953:21954 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21956:21956 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R21952:21952 VFA.SearchTree <> k:178 var
+R21955:21955 VFA.SearchTree <> v:180 var
+R21978:21978 VFA.SearchTree <> R:182 var
+R21982:21983 VFA.SearchTree <> k':179 var
+R21980:21980 VFA.SearchTree <> k:178 var
+prf 22206:22221 <> elements_correct
+R22225:22245 VFA.SearchTree <> elements_correct_spec def
+prf 22787:22811 <> elements_complete_inverse
+binder 22825:22825 <> V:184
+R22840:22842 VFA.SearchTree <> key def
+binder 22836:22836 <> k:185
+R22850:22850 VFA.SearchTree <> V:184 var
+binder 22846:22846 <> v:186
+R22858:22861 VFA.SearchTree <> tree ind
+R22863:22863 VFA.SearchTree <> V:184 var
+binder 22854:22854 <> t:187
+R22876:22883 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22871:22873 VFA.SearchTree <> BST ind
+R22875:22875 VFA.SearchTree <> t:187 var
+R22901:22908 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22893:22895 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22884:22888 VFA.SearchTree <> bound def
+R22892:22892 VFA.SearchTree <> t:187 var
+R22890:22890 VFA.SearchTree <> k:185 var
+R22896:22900 Coq.Init.Datatypes <> false constr
+R22909:22910 Coq.Init.Logic <> ::type_scope:'~'_x not
+R22911:22912 Coq.Lists.List <> In def
+R22922:22929 VFA.SearchTree <> elements def
+R22931:22931 VFA.SearchTree <> t:187 var
+R22914:22914 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22916:22917 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22919:22919 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22915:22915 VFA.SearchTree <> k:185 var
+R22918:22918 VFA.SearchTree <> v:186 var
+prf 23143:23153 <> bound_value
+binder 23165:23165 <> V:188
+R23180:23182 VFA.SearchTree <> key def
+binder 23176:23176 <> k:189
+R23190:23193 VFA.SearchTree <> tree ind
+R23195:23195 VFA.SearchTree <> V:188 var
+binder 23186:23186 <> t:190
+R23219:23222 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23212:23214 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23203:23207 VFA.SearchTree <> bound def
+R23211:23211 VFA.SearchTree <> t:190 var
+R23209:23209 VFA.SearchTree <> k:189 var
+R23215:23218 Coq.Init.Datatypes <> true constr
+R23223:23229 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R23231:23232 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 23230:23230 <> v:191
+binder 23240:23240 <> d:192
+R23255:23257 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23243:23248 VFA.SearchTree <> lookup def
+R23254:23254 VFA.SearchTree <> t:190 var
+R23252:23252 VFA.SearchTree <> k:189 var
+R23250:23250 VFA.SearchTree <> d:192 var
+R23258:23258 VFA.SearchTree <> v:191 var
+prf 23366:23389 <> elements_correct_inverse
+binder 23403:23403 <> V:193
+R23418:23420 VFA.SearchTree <> key def
+binder 23414:23414 <> k:194
+R23428:23431 VFA.SearchTree <> tree ind
+R23433:23433 VFA.SearchTree <> V:193 var
+binder 23424:23424 <> t:195
+R23441:23441 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23476:23484 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 23449:23449 <> v:196
+R23452:23453 Coq.Init.Logic <> ::type_scope:'~'_x not
+R23454:23455 Coq.Lists.List <> In def
+R23465:23472 VFA.SearchTree <> elements def
+R23474:23474 VFA.SearchTree <> t:195 var
+R23457:23457 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23459:23460 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23462:23462 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23458:23458 VFA.SearchTree <> k:194 var
+R23461:23461 VFA.SearchTree <> v:196 var
+R23494:23496 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23485:23489 VFA.SearchTree <> bound def
+R23493:23493 VFA.SearchTree <> t:195 var
+R23491:23491 VFA.SearchTree <> k:194 var
+R23497:23501 Coq.Init.Datatypes <> false constr
+prf 24007:24016 <> sorted_app
+binder 24026:24027 <> l1:197
+binder 24029:24030 <> l2:198
+binder 24032:24032 <> x:199
+R24051:24054 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24037:24047 VFA.Sort <> sorted ind
+R24049:24050 VFA.SearchTree <> l1:197 var
+R24069:24074 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24055:24065 VFA.Sort <> sorted ind
+R24067:24068 VFA.SearchTree <> l2:198 var
+R24101:24104 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24075:24080 Coq.Lists.List <> Forall ind
+R24099:24100 VFA.SearchTree <> l1:197 var
+binder 24087:24087 <> n:200
+R24093:24095 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R24092:24092 VFA.SearchTree <> n:200 var
+R24096:24096 VFA.SearchTree <> x:199 var
+R24131:24136 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24105:24110 Coq.Lists.List <> Forall ind
+R24129:24130 VFA.SearchTree <> l2:198 var
+binder 24117:24117 <> n:201
+R24123:24125 Coq.Init.Peano <> ::nat_scope:x_'>'_x not
+R24122:24122 VFA.SearchTree <> n:201 var
+R24126:24126 VFA.SearchTree <> x:199 var
+R24137:24147 VFA.Sort <> sorted ind
+R24152:24155 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R24150:24151 VFA.SearchTree <> l1:197 var
+R24157:24160 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R24156:24156 VFA.SearchTree <> x:199 var
+R24161:24162 VFA.SearchTree <> l2:198 var
+def 24368:24376 <> list_keys
+binder 24379:24379 <> V:202
+R24396:24399 Coq.Init.Datatypes <> list ind
+R24405:24407 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R24402:24404 VFA.SearchTree <> key def
+R24408:24408 VFA.SearchTree <> V:202 var
+binder 24390:24392 <> lst:203
+R24417:24419 Coq.Lists.List <> map def
+R24425:24427 VFA.SearchTree <> lst:203 var
+R24421:24423 Coq.Init.Datatypes <> fst def
+prf 24550:24564 <> sorted_elements
+binder 24576:24576 <> V:204
+R24591:24594 VFA.SearchTree <> tree ind
+R24596:24596 VFA.SearchTree <> V:204 var
+binder 24587:24587 <> t:205
+R24609:24612 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24604:24606 VFA.SearchTree <> BST ind
+R24608:24608 VFA.SearchTree <> t:205 var
+R24613:24623 VFA.Sort <> sorted ind
+R24626:24634 VFA.SearchTree <> list_keys def
+R24637:24644 VFA.SearchTree <> elements def
+R24646:24646 VFA.SearchTree <> t:205 var
+def 25305:25312 <> disjoint
+binder 25315:25315 <> X:206
+R25331:25334 Coq.Init.Datatypes <> list ind
+R25336:25336 VFA.SearchTree <> X:206 var
+binder 25324:25325 <> l1:207
+binder 25327:25328 <> l2:208
+R25354:25354 VFA.SearchTree <> X:206 var
+binder 25350:25350 <> x:209
+R25369:25372 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25362:25363 Coq.Lists.List <> In def
+R25367:25368 VFA.SearchTree <> l1:207 var
+R25365:25365 VFA.SearchTree <> x:209 var
+R25373:25374 Coq.Init.Logic <> ::type_scope:'~'_x not
+R25375:25376 Coq.Lists.List <> In def
+R25380:25381 VFA.SearchTree <> l2:208 var
+R25378:25378 VFA.SearchTree <> x:209 var
+prf 25633:25644 <> NoDup_append
+binder 25656:25656 <> X:210
+R25672:25675 Coq.Init.Datatypes <> list ind
+R25677:25677 VFA.SearchTree <> X:210 var
+binder 25665:25666 <> l1:211
+binder 25668:25669 <> l2:212
+R25691:25694 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25683:25687 Coq.Lists.List <> NoDup ind
+R25689:25690 VFA.SearchTree <> l1:211 var
+R25703:25706 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25695:25699 Coq.Lists.List <> NoDup ind
+R25701:25702 VFA.SearchTree <> l2:212 var
+R25721:25726 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25707:25714 VFA.SearchTree <> disjoint def
+R25719:25720 VFA.SearchTree <> l2:212 var
+R25716:25717 VFA.SearchTree <> l1:211 var
+R25727:25731 Coq.Lists.List <> NoDup ind
+R25736:25739 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R25734:25735 VFA.SearchTree <> l1:211 var
+R25740:25741 VFA.SearchTree <> l2:212 var
+prf 26074:26092 <> elements_nodup_keys
+binder 26104:26104 <> V:213
+R26119:26122 VFA.SearchTree <> tree ind
+R26124:26124 VFA.SearchTree <> V:213 var
+binder 26115:26115 <> t:214
+R26137:26144 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26132:26134 VFA.SearchTree <> BST ind
+R26136:26136 VFA.SearchTree <> t:214 var
+R26145:26149 Coq.Lists.List <> NoDup ind
+R26152:26160 VFA.SearchTree <> list_keys def
+R26163:26170 VFA.SearchTree <> elements def
+R26172:26172 VFA.SearchTree <> t:214 var
+def 26817:26832 <> fast_elements_tr
+binder 26835:26835 <> V:215
+R26850:26853 VFA.SearchTree <> tree ind
+R26855:26855 VFA.SearchTree <> V:215 var
+binder 26846:26846 <> t:216
+R26874:26877 Coq.Init.Datatypes <> list ind
+R26883:26885 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R26880:26882 VFA.SearchTree <> key def
+R26886:26886 VFA.SearchTree <> V:215 var
+binder 26868:26870 <> acc:217
+R26892:26895 Coq.Init.Datatypes <> list ind
+R26901:26903 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R26898:26900 VFA.SearchTree <> key def
+R26904:26904 VFA.SearchTree <> V:215 var
+R26918:26918 VFA.SearchTree <> t:216 var
+R26929:26929 VFA.SearchTree <> E constr
+R26934:26936 VFA.SearchTree <> acc:217 var
+R26942:26942 VFA.SearchTree <> T constr
+R26955:26970 VFA.SearchTree <> fast_elements_tr:218 def
+R26981:26984 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R26975:26975 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R26977:26978 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R26980:26980 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R26985:27000 VFA.SearchTree <> fast_elements_tr:218 def
+R27004:27006 VFA.SearchTree <> acc:217 var
+def 27028:27040 <> fast_elements
+binder 27043:27043 <> V:220
+R27058:27061 VFA.SearchTree <> tree ind
+R27063:27063 VFA.SearchTree <> V:220 var
+binder 27054:27054 <> t:221
+R27068:27071 Coq.Init.Datatypes <> list ind
+R27077:27079 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R27074:27076 VFA.SearchTree <> key def
+R27080:27080 VFA.SearchTree <> V:220 var
+R27088:27103 VFA.SearchTree <> fast_elements_tr def
+R27107:27108 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R27105:27105 VFA.SearchTree <> t:221 var
+prf 27268:27290 <> fast_elements_tr_helper
+binder 27304:27304 <> V:222
+R27319:27322 VFA.SearchTree <> tree ind
+R27324:27324 VFA.SearchTree <> V:222 var
+binder 27315:27315 <> t:223
+R27334:27337 Coq.Init.Datatypes <> list ind
+R27343:27345 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R27340:27342 VFA.SearchTree <> key def
+R27346:27346 VFA.SearchTree <> V:222 var
+binder 27328:27330 <> lst:224
+R27377:27379 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27355:27370 VFA.SearchTree <> fast_elements_tr def
+R27374:27376 VFA.SearchTree <> lst:224 var
+R27372:27372 VFA.SearchTree <> t:223 var
+R27390:27393 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R27380:27387 VFA.SearchTree <> elements def
+R27389:27389 VFA.SearchTree <> t:223 var
+R27394:27396 VFA.SearchTree <> lst:224 var
+prf 27444:27468 <> fast_elements_eq_elements
+binder 27480:27480 <> V:225
+R27495:27498 VFA.SearchTree <> tree ind
+R27500:27500 VFA.SearchTree <> V:225 var
+binder 27491:27491 <> t:226
+R27523:27525 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27508:27520 VFA.SearchTree <> fast_elements def
+R27522:27522 VFA.SearchTree <> t:226 var
+R27526:27533 VFA.SearchTree <> elements def
+R27535:27535 VFA.SearchTree <> t:226 var
+prf 27778:27798 <> fast_elements_correct
+binder 27812:27812 <> V:227
+R27827:27829 VFA.SearchTree <> key def
+binder 27823:27823 <> k:228
+R27839:27839 VFA.SearchTree <> V:227 var
+binder 27833:27833 <> v:229
+binder 27835:27835 <> d:230
+R27847:27850 VFA.SearchTree <> tree ind
+R27852:27852 VFA.SearchTree <> V:227 var
+binder 27843:27843 <> t:231
+R27865:27872 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27860:27862 VFA.SearchTree <> BST ind
+R27864:27864 VFA.SearchTree <> t:231 var
+R27900:27907 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27873:27874 Coq.Lists.List <> In def
+R27884:27896 VFA.SearchTree <> fast_elements def
+R27898:27898 VFA.SearchTree <> t:231 var
+R27876:27876 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27878:27879 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27881:27881 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R27877:27877 VFA.SearchTree <> k:228 var
+R27880:27880 VFA.SearchTree <> v:229 var
+R27924:27927 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R27917:27919 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27908:27912 VFA.SearchTree <> bound def
+R27916:27916 VFA.SearchTree <> t:231 var
+R27914:27914 VFA.SearchTree <> k:228 var
+R27920:27923 Coq.Init.Datatypes <> true constr
+R27940:27942 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27928:27933 VFA.SearchTree <> lookup def
+R27939:27939 VFA.SearchTree <> t:231 var
+R27937:27937 VFA.SearchTree <> k:228 var
+R27935:27935 VFA.SearchTree <> d:230 var
+R27943:27943 VFA.SearchTree <> v:229 var
+R27971:27995 VFA.SearchTree <> fast_elements_eq_elements prfax
+R27971:27995 VFA.SearchTree <> fast_elements_eq_elements prfax
+R27971:27995 VFA.SearchTree <> fast_elements_eq_elements prfax
+R28011:28026 VFA.SearchTree <> elements_correct prfax
+R28011:28026 VFA.SearchTree <> elements_correct prfax
+prf 28800:28813 <> elements_empty
+binder 28825:28825 <> V:232
+R28862:28864 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28841:28848 VFA.SearchTree <> elements def
+R28850:28850 VFA.SearchTree <> V:232 var
+R28852:28861 VFA.SearchTree <> empty_tree def
+R28865:28866 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 29227:29236 <> kvs_insert
+binder 29239:29239 <> V:233
+R29254:29256 VFA.SearchTree <> key def
+binder 29250:29250 <> k:234
+R29264:29264 VFA.SearchTree <> V:233 var
+binder 29260:29260 <> v:235
+R29274:29277 Coq.Init.Datatypes <> list ind
+R29283:29285 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R29280:29282 VFA.SearchTree <> key def
+R29286:29286 VFA.SearchTree <> V:233 var
+binder 29268:29270 <> kvs:236
+R29301:29303 VFA.SearchTree <> kvs:236 var
+R29314:29315 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R29320:29320 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R29327:29327 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R29321:29321 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29323:29324 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29326:29326 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29322:29322 VFA.SearchTree <> k:234 var
+R29325:29325 VFA.SearchTree <> v:235 var
+R29341:29344 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R29333:29333 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29336:29337 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29340:29340 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29361:29364 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R29360:29360 VFA.SearchTree <> k:234 var
+R29400:29403 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R29399:29399 VFA.SearchTree <> k:234 var
+R29464:29467 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R29458:29458 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29460:29461 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29463:29463 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29459:29459 VFA.SearchTree <> k:234 var
+R29462:29462 VFA.SearchTree <> v:235 var
+R29420:29423 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R29412:29412 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29415:29416 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29419:29419 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29424:29433 VFA.SearchTree <> kvs_insert:237 def
+R29437:29437 VFA.SearchTree <> v:235 var
+R29435:29435 VFA.SearchTree <> k:234 var
+R29379:29382 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R29373:29373 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29375:29376 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29378:29378 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29374:29374 VFA.SearchTree <> k:234 var
+R29377:29377 VFA.SearchTree <> v:235 var
+R29383:29385 VFA.SearchTree <> kvs:236 var
+prf 29846:29861 <> kvs_insert_split
+binder 29875:29875 <> V:239
+R29893:29893 VFA.SearchTree <> V:239 var
+binder 29886:29886 <> v:240
+binder 29888:29889 <> v0:241
+R29905:29908 Coq.Init.Datatypes <> list ind
+R29914:29916 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R29911:29913 VFA.SearchTree <> key def
+R29917:29917 VFA.SearchTree <> V:239 var
+binder 29897:29898 <> e1:242
+binder 29900:29901 <> e2:243
+R29929:29931 VFA.SearchTree <> key def
+binder 29922:29922 <> k:244
+binder 29924:29925 <> k0:245
+R29973:29980 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29939:29944 Coq.Lists.List <> Forall ind
+R29971:29972 VFA.SearchTree <> e1:242 var
+R29952:29952 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29955:29955 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29957:29957 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 29953:29954 <> k':246
+binder 29952:29957 <> pat:247
+R29964:29966 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R29962:29963 VFA.SearchTree <> k':246 var
+R29967:29968 VFA.SearchTree <> k0:245 var
+R30015:30022 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R29981:29986 Coq.Lists.List <> Forall ind
+R30013:30014 VFA.SearchTree <> e2:243 var
+R29994:29994 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29997:29997 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29999:29999 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 29995:29996 <> k':248
+binder 29994:29999 <> pat:249
+R30006:30008 Coq.Init.Peano <> ::nat_scope:x_'>'_x not
+R30004:30005 VFA.SearchTree <> k':248 var
+R30009:30010 VFA.SearchTree <> k0:245 var
+R30058:30064 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30023:30032 VFA.SearchTree <> kvs_insert def
+R30041:30044 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30039:30040 VFA.SearchTree <> e1:242 var
+R30052:30054 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R30045:30045 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30048:30048 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30051:30051 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30046:30047 VFA.SearchTree <> k0:245 var
+R30049:30050 VFA.SearchTree <> v0:241 var
+R30055:30056 VFA.SearchTree <> e2:243 var
+R30036:30036 VFA.SearchTree <> v:240 var
+R30034:30034 VFA.SearchTree <> k:244 var
+R30069:30072 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R30068:30068 VFA.SearchTree <> k:244 var
+R30073:30074 VFA.SearchTree <> k0:245 var
+R30135:30138 VFA.Perm <> ::nat_scope:x_'>?'_x not
+R30134:30134 VFA.SearchTree <> k:244 var
+R30139:30140 VFA.SearchTree <> k0:245 var
+R30220:30223 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30218:30219 VFA.SearchTree <> e1:242 var
+R30229:30230 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R30224:30224 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30226:30226 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30228:30228 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30225:30225 VFA.SearchTree <> k:244 var
+R30227:30227 VFA.SearchTree <> v:240 var
+R30231:30232 VFA.SearchTree <> e2:243 var
+R30160:30163 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30158:30159 VFA.SearchTree <> e1:242 var
+R30171:30173 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R30191:30191 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R30164:30164 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30167:30167 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30170:30170 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30165:30166 VFA.SearchTree <> k0:245 var
+R30168:30169 VFA.SearchTree <> v0:241 var
+R30174:30183 VFA.SearchTree <> kvs_insert def
+R30189:30190 VFA.SearchTree <> e2:243 var
+R30187:30187 VFA.SearchTree <> v:240 var
+R30185:30185 VFA.SearchTree <> k:244 var
+R30087:30087 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30105:30109 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30088:30097 VFA.SearchTree <> kvs_insert def
+R30103:30104 VFA.SearchTree <> e1:242 var
+R30101:30101 VFA.SearchTree <> v:240 var
+R30099:30099 VFA.SearchTree <> k:244 var
+R30117:30118 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R30110:30110 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30113:30113 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30116:30116 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30111:30112 VFA.SearchTree <> k0:245 var
+R30114:30115 VFA.SearchTree <> v0:241 var
+R30119:30120 VFA.SearchTree <> e2:243 var
+prf 30360:30378 <> kvs_insert_elements
+binder 30390:30390 <> V:250
+R30405:30408 VFA.SearchTree <> tree ind
+R30410:30410 VFA.SearchTree <> V:250 var
+binder 30401:30401 <> t:251
+R30423:30430 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30418:30420 VFA.SearchTree <> BST ind
+R30422:30422 VFA.SearchTree <> t:251 var
+R30443:30445 VFA.SearchTree <> key def
+binder 30439:30439 <> k:252
+R30453:30453 VFA.SearchTree <> V:250 var
+binder 30449:30449 <> v:253
+R30486:30488 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30463:30470 VFA.SearchTree <> elements def
+R30473:30478 VFA.SearchTree <> insert def
+R30484:30484 VFA.SearchTree <> t:251 var
+R30482:30482 VFA.SearchTree <> v:253 var
+R30480:30480 VFA.SearchTree <> k:252 var
+R30489:30498 VFA.SearchTree <> kvs_insert def
+R30505:30512 VFA.SearchTree <> elements def
+R30514:30514 VFA.SearchTree <> t:251 var
+R30502:30502 VFA.SearchTree <> v:253 var
+R30500:30500 VFA.SearchTree <> k:252 var
+def 33676:33686 <> map_of_list
+binder 33689:33689 <> V:254
+R33705:33708 Coq.Init.Datatypes <> list ind
+R33714:33716 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R33711:33713 VFA.SearchTree <> key def
+R33717:33717 VFA.SearchTree <> V:254 var
+binder 33700:33701 <> el:255
+R33723:33733 VFA.Maps <> partial_map def
+R33735:33735 VFA.SearchTree <> V:254 var
+R33748:33749 VFA.SearchTree <> el:255 var
+R33760:33761 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R33766:33770 VFA.Maps <> empty def
+R33782:33785 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R33776:33776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33778:33779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33781:33781 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33793:33798 VFA.Maps <> update def
+R33801:33811 VFA.SearchTree <> map_of_list:256 def
+def 33841:33843 <> Abs
+binder 33846:33846 <> V:258
+R33861:33864 VFA.SearchTree <> tree ind
+R33866:33866 VFA.SearchTree <> V:258 var
+binder 33857:33857 <> t:259
+R33871:33881 VFA.Maps <> partial_map def
+R33883:33883 VFA.SearchTree <> V:258 var
+R33890:33900 VFA.SearchTree <> map_of_list def
+R33903:33910 VFA.SearchTree <> elements def
+R33912:33912 VFA.SearchTree <> t:259 var
+def 34521:34524 <> find
+binder 34527:34527 <> V:260
+R34542:34542 VFA.SearchTree <> V:260 var
+binder 34538:34538 <> d:261
+R34550:34552 VFA.SearchTree <> key def
+binder 34546:34546 <> k:262
+R34560:34570 VFA.Maps <> partial_map def
+R34572:34572 VFA.SearchTree <> V:260 var
+binder 34556:34556 <> m:263
+R34577:34577 VFA.SearchTree <> V:260 var
+R34590:34590 VFA.SearchTree <> m:263 var
+R34592:34592 VFA.SearchTree <> k:262 var
+R34603:34606 Coq.Init.Datatypes <> Some constr
+R34619:34622 Coq.Init.Datatypes <> None constr
+R34627:34627 VFA.SearchTree <> d:261 var
+def 34698:34706 <> map_bound
+binder 34709:34709 <> V:264
+R34724:34726 VFA.SearchTree <> key def
+binder 34720:34720 <> k:265
+R34734:34744 VFA.Maps <> partial_map def
+R34746:34746 VFA.SearchTree <> V:264 var
+binder 34730:34730 <> m:266
+R34751:34754 Coq.Init.Datatypes <> bool ind
+R34767:34767 VFA.SearchTree <> m:266 var
+R34769:34769 VFA.SearchTree <> k:265 var
+R34780:34783 Coq.Init.Datatypes <> Some constr
+R34790:34793 Coq.Init.Datatypes <> true constr
+R34799:34802 Coq.Init.Datatypes <> None constr
+R34807:34811 Coq.Init.Datatypes <> false constr
+prf 35292:35297 <> in_fst
+binder 35309:35309 <> X:267
+binder 35311:35311 <> Y:268
+R35328:35331 Coq.Init.Datatypes <> list ind
+R35335:35337 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R35334:35334 VFA.SearchTree <> X:267 var
+R35338:35338 VFA.SearchTree <> Y:268 var
+binder 35322:35324 <> lst:269
+R35347:35347 VFA.SearchTree <> X:267 var
+binder 35343:35343 <> x:270
+R35355:35355 VFA.SearchTree <> Y:268 var
+binder 35351:35351 <> y:271
+R35376:35379 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R35363:35364 Coq.Lists.List <> In def
+R35373:35375 VFA.SearchTree <> lst:269 var
+R35366:35366 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R35368:35369 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R35371:35371 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R35367:35367 VFA.SearchTree <> x:270 var
+R35370:35370 VFA.SearchTree <> y:271 var
+R35380:35381 Coq.Lists.List <> In def
+R35386:35388 Coq.Lists.List <> map def
+R35394:35396 VFA.SearchTree <> lst:269 var
+R35390:35392 Coq.Init.Datatypes <> fst def
+R35383:35383 VFA.SearchTree <> x:270 var
+prf 35522:35535 <> in_map_of_list
+binder 35547:35547 <> V:272
+R35563:35566 Coq.Init.Datatypes <> list ind
+R35572:35574 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R35569:35571 VFA.SearchTree <> key def
+R35575:35575 VFA.SearchTree <> V:272 var
+binder 35558:35559 <> el:273
+R35584:35586 VFA.SearchTree <> key def
+binder 35580:35580 <> k:274
+R35594:35594 VFA.SearchTree <> V:272 var
+binder 35590:35590 <> v:275
+R35620:35627 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R35602:35606 Coq.Lists.List <> NoDup ind
+R35609:35611 Coq.Lists.List <> map def
+R35617:35618 VFA.SearchTree <> el:273 var
+R35613:35615 Coq.Init.Datatypes <> fst def
+R35639:35642 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R35628:35629 Coq.Lists.List <> In def
+R35637:35638 VFA.SearchTree <> el:273 var
+R35631:35631 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R35633:35633 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R35635:35635 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R35632:35632 VFA.SearchTree <> k:274 var
+R35634:35634 VFA.SearchTree <> v:275 var
+R35661:35663 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R35644:35654 VFA.SearchTree <> map_of_list def
+R35656:35657 VFA.SearchTree <> el:273 var
+R35660:35660 VFA.SearchTree <> k:274 var
+R35664:35667 Coq.Init.Datatypes <> Some constr
+R35669:35669 VFA.SearchTree <> v:275 var
+prf 35796:35813 <> not_in_map_of_list
+binder 35825:35825 <> V:276
+R35841:35844 Coq.Init.Datatypes <> list ind
+R35850:35852 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R35847:35849 VFA.SearchTree <> key def
+R35853:35853 VFA.SearchTree <> V:276 var
+binder 35836:35837 <> el:277
+R35862:35864 VFA.SearchTree <> key def
+binder 35858:35858 <> k:278
+R35891:35894 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R35872:35873 Coq.Init.Logic <> ::type_scope:'~'_x not
+R35874:35875 Coq.Lists.List <> In def
+R35880:35882 Coq.Lists.List <> map def
+R35888:35889 VFA.SearchTree <> el:277 var
+R35884:35886 Coq.Init.Datatypes <> fst def
+R35877:35877 VFA.SearchTree <> k:278 var
+R35913:35915 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R35896:35906 VFA.SearchTree <> map_of_list def
+R35908:35909 VFA.SearchTree <> el:277 var
+R35912:35912 VFA.SearchTree <> k:278 var
+R35916:35919 Coq.Init.Datatypes <> None constr
+prf 35977:35988 <> empty_relate
+binder 36000:36000 <> V:279
+R36032:36034 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36016:36018 VFA.SearchTree <> Abs def
+R36020:36020 VFA.SearchTree <> V:279 var
+R36022:36031 VFA.SearchTree <> empty_tree def
+R36035:36039 VFA.Maps <> empty def
+prf 36144:36155 <> bound_relate
+binder 36167:36167 <> V:280
+R36182:36185 VFA.SearchTree <> tree ind
+R36187:36187 VFA.SearchTree <> V:280 var
+binder 36178:36178 <> t:281
+R36195:36197 VFA.SearchTree <> key def
+binder 36191:36191 <> k:282
+R36210:36217 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36205:36207 VFA.SearchTree <> BST ind
+R36209:36209 VFA.SearchTree <> t:281 var
+R36237:36239 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36218:36226 VFA.SearchTree <> map_bound def
+R36231:36233 VFA.SearchTree <> Abs def
+R36235:36235 VFA.SearchTree <> t:281 var
+R36228:36228 VFA.SearchTree <> k:282 var
+R36240:36244 VFA.SearchTree <> bound def
+R36248:36248 VFA.SearchTree <> t:281 var
+R36246:36246 VFA.SearchTree <> k:282 var
+prf 36374:36386 <> lookup_relate
+binder 36398:36398 <> V:283
+R36413:36416 VFA.SearchTree <> tree ind
+R36418:36418 VFA.SearchTree <> V:283 var
+binder 36409:36409 <> t:284
+R36426:36426 VFA.SearchTree <> V:283 var
+binder 36422:36422 <> d:285
+R36434:36436 VFA.SearchTree <> key def
+binder 36430:36430 <> k:286
+R36449:36452 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36444:36446 VFA.SearchTree <> BST ind
+R36448:36448 VFA.SearchTree <> t:284 var
+R36469:36471 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36453:36456 VFA.SearchTree <> find def
+R36463:36465 VFA.SearchTree <> Abs def
+R36467:36467 VFA.SearchTree <> t:284 var
+R36460:36460 VFA.SearchTree <> k:286 var
+R36458:36458 VFA.SearchTree <> d:285 var
+R36472:36477 VFA.SearchTree <> lookup def
+R36483:36483 VFA.SearchTree <> t:284 var
+R36481:36481 VFA.SearchTree <> k:286 var
+R36479:36479 VFA.SearchTree <> d:285 var
+prf 36607:36619 <> insert_relate
+binder 36631:36631 <> V:287
+R36646:36649 VFA.SearchTree <> tree ind
+R36651:36651 VFA.SearchTree <> V:287 var
+binder 36642:36642 <> t:288
+R36659:36661 VFA.SearchTree <> key def
+binder 36655:36655 <> k:289
+R36669:36669 VFA.SearchTree <> V:287 var
+binder 36665:36665 <> v:290
+R36680:36683 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R36675:36677 VFA.SearchTree <> BST ind
+R36679:36679 VFA.SearchTree <> t:288 var
+R36702:36704 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36684:36686 VFA.SearchTree <> Abs def
+R36689:36694 VFA.SearchTree <> insert def
+R36700:36700 VFA.SearchTree <> t:288 var
+R36698:36698 VFA.SearchTree <> v:290 var
+R36696:36696 VFA.SearchTree <> k:289 var
+R36705:36710 VFA.Maps <> update def
+R36722:36722 VFA.SearchTree <> v:290 var
+R36720:36720 VFA.SearchTree <> k:289 var
+R36713:36715 VFA.SearchTree <> Abs def
+R36717:36717 VFA.SearchTree <> t:288 var
+R36820:36822 VFA.SearchTree <> Abs def
+R36845:36863 VFA.SearchTree <> kvs_insert_elements prfax
+R36845:36863 VFA.SearchTree <> kvs_insert_elements prfax
+R36845:36863 VFA.SearchTree <> kvs_insert_elements prfax
+R36845:36863 VFA.SearchTree <> kvs_insert_elements prfax
+R36884:36891 VFA.SearchTree <> elements def
+R36884:36891 VFA.SearchTree <> elements def
+prf 38003:38017 <> elements_relate
+binder 38029:38029 <> V:291
+R38044:38047 VFA.SearchTree <> tree ind
+R38049:38049 VFA.SearchTree <> V:291 var
+binder 38040:38040 <> t:292
+R38060:38065 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R38055:38057 VFA.SearchTree <> BST ind
+R38059:38059 VFA.SearchTree <> t:292 var
+R38090:38092 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38066:38076 VFA.SearchTree <> map_of_list def
+R38079:38086 VFA.SearchTree <> elements def
+R38088:38088 VFA.SearchTree <> t:292 var
+R38093:38095 VFA.SearchTree <> Abs def
+R38097:38097 VFA.SearchTree <> t:292 var
+R38116:38118 VFA.SearchTree <> Abs def
+def 38920:38924 <> union
+binder 38927:38927 <> X:293
+R38938:38948 VFA.Maps <> partial_map def
+R38950:38950 VFA.SearchTree <> X:293 var
+binder 38931:38932 <> m1:294
+binder 38934:38935 <> m2:295
+R38955:38965 VFA.Maps <> partial_map def
+R38967:38967 VFA.SearchTree <> X:293 var
+binder 38978:38978 <> k:296
+R38993:38993 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R38998:38999 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39004:39004 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R38994:38995 VFA.SearchTree <> m1:294 var
+R38997:38997 VFA.SearchTree <> k:296 var
+R39000:39001 VFA.SearchTree <> m2:295 var
+R39003:39003 VFA.SearchTree <> k:296 var
+R39017:39017 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39022:39023 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39028:39028 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39018:39021 Coq.Init.Datatypes <> None constr
+R39024:39027 Coq.Init.Datatypes <> None constr
+R39033:39036 Coq.Init.Datatypes <> None constr
+R39044:39044 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39049:39050 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39057:39057 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39045:39048 Coq.Init.Datatypes <> None constr
+R39051:39054 Coq.Init.Datatypes <> Some constr
+R39062:39065 Coq.Init.Datatypes <> Some constr
+R39075:39075 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39082:39083 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39088:39088 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39076:39079 Coq.Init.Datatypes <> Some constr
+R39084:39087 Coq.Init.Datatypes <> None constr
+R39093:39096 Coq.Init.Datatypes <> Some constr
+R39106:39106 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39113:39114 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39121:39121 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R39107:39110 Coq.Init.Datatypes <> Some constr
+R39115:39118 Coq.Init.Datatypes <> Some constr
+R39126:39129 Coq.Init.Datatypes <> None constr
+prf 39325:39334 <> union_left
+binder 39346:39346 <> X:297
+R39357:39367 VFA.Maps <> partial_map def
+R39369:39369 VFA.SearchTree <> X:297 var
+binder 39350:39351 <> m1:298
+binder 39353:39354 <> m2:299
+binder 39372:39372 <> k:300
+R39390:39393 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39383:39385 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39379:39380 VFA.SearchTree <> m2:299 var
+R39382:39382 VFA.SearchTree <> k:300 var
+R39386:39389 Coq.Init.Datatypes <> None constr
+R39407:39409 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39394:39398 VFA.SearchTree <> union def
+R39406:39406 VFA.SearchTree <> k:300 var
+R39403:39404 VFA.SearchTree <> m2:299 var
+R39400:39401 VFA.SearchTree <> m1:298 var
+R39410:39411 VFA.SearchTree <> m1:298 var
+R39413:39413 VFA.SearchTree <> k:300 var
+prf 39459:39469 <> union_right
+binder 39481:39481 <> X:301
+R39492:39502 VFA.Maps <> partial_map def
+R39504:39504 VFA.SearchTree <> X:301 var
+binder 39485:39486 <> m1:302
+binder 39488:39489 <> m2:303
+binder 39507:39507 <> k:304
+R39525:39532 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39518:39520 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39514:39515 VFA.SearchTree <> m1:302 var
+R39517:39517 VFA.SearchTree <> k:304 var
+R39521:39524 Coq.Init.Datatypes <> None constr
+R39546:39548 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39533:39537 VFA.SearchTree <> union def
+R39545:39545 VFA.SearchTree <> k:304 var
+R39542:39543 VFA.SearchTree <> m2:303 var
+R39539:39540 VFA.SearchTree <> m1:302 var
+R39549:39550 VFA.SearchTree <> m2:303 var
+R39552:39552 VFA.SearchTree <> k:304 var
+prf 39598:39607 <> union_both
+binder 39619:39619 <> X:305
+R39631:39641 VFA.Maps <> partial_map def
+R39643:39643 VFA.SearchTree <> X:305 var
+binder 39623:39624 <> m1:306
+binder 39626:39627 <> m2:307
+binder 39646:39646 <> k:308
+binder 39648:39649 <> v1:309
+binder 39651:39652 <> v2:310
+R39673:39680 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39663:39665 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39659:39660 VFA.SearchTree <> m1:306 var
+R39662:39662 VFA.SearchTree <> k:308 var
+R39666:39669 Coq.Init.Datatypes <> Some constr
+R39671:39672 VFA.SearchTree <> v1:309 var
+R39695:39702 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39685:39687 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39681:39682 VFA.SearchTree <> m2:307 var
+R39684:39684 VFA.SearchTree <> k:308 var
+R39688:39691 Coq.Init.Datatypes <> Some constr
+R39693:39694 VFA.SearchTree <> v2:310 var
+R39716:39718 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39703:39707 VFA.SearchTree <> union def
+R39715:39715 VFA.SearchTree <> k:308 var
+R39712:39713 VFA.SearchTree <> m2:307 var
+R39709:39710 VFA.SearchTree <> m1:306 var
+R39719:39722 Coq.Init.Datatypes <> None constr
+prf 39843:39860 <> union_update_right
+binder 39872:39872 <> X:311
+R39883:39893 VFA.Maps <> partial_map def
+R39895:39895 VFA.SearchTree <> X:311 var
+binder 39876:39877 <> m1:312
+binder 39879:39880 <> m2:313
+binder 39898:39898 <> k:314
+binder 39900:39900 <> v:315
+R39918:39925 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R39911:39913 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39907:39908 VFA.SearchTree <> m1:312 var
+R39910:39910 VFA.SearchTree <> k:314 var
+R39914:39917 Coq.Init.Datatypes <> None constr
+R39950:39952 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39926:39931 VFA.Maps <> update def
+R39949:39949 VFA.SearchTree <> v:315 var
+R39947:39947 VFA.SearchTree <> k:314 var
+R39934:39938 VFA.SearchTree <> union def
+R39943:39944 VFA.SearchTree <> m2:313 var
+R39940:39941 VFA.SearchTree <> m1:312 var
+R39953:39957 VFA.SearchTree <> union def
+R39963:39968 VFA.Maps <> update def
+R39975:39975 VFA.SearchTree <> v:315 var
+R39973:39973 VFA.SearchTree <> k:314 var
+R39970:39971 VFA.SearchTree <> m2:313 var
+R39959:39960 VFA.SearchTree <> m1:312 var
+prf 40022:40038 <> union_update_left
+binder 40050:40050 <> X:316
+R40061:40071 VFA.Maps <> partial_map def
+R40073:40073 VFA.SearchTree <> X:316 var
+binder 40054:40055 <> m1:317
+binder 40057:40058 <> m2:318
+binder 40076:40076 <> k:319
+binder 40078:40078 <> v:320
+R40096:40103 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40089:40091 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40085:40086 VFA.SearchTree <> m2:318 var
+R40088:40088 VFA.SearchTree <> k:319 var
+R40092:40095 Coq.Init.Datatypes <> None constr
+R40128:40130 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40104:40109 VFA.Maps <> update def
+R40127:40127 VFA.SearchTree <> v:320 var
+R40125:40125 VFA.SearchTree <> k:319 var
+R40112:40116 VFA.SearchTree <> union def
+R40121:40122 VFA.SearchTree <> m2:318 var
+R40118:40119 VFA.SearchTree <> m1:317 var
+R40131:40135 VFA.SearchTree <> union def
+R40153:40154 VFA.SearchTree <> m2:318 var
+R40138:40143 VFA.Maps <> update def
+R40150:40150 VFA.SearchTree <> v:320 var
+R40148:40148 VFA.SearchTree <> k:319 var
+R40145:40146 VFA.SearchTree <> m1:317 var
+def 40378:40388 <> map_of_tree
+binder 40391:40391 <> V:321
+R40405:40408 VFA.SearchTree <> tree ind
+R40410:40410 VFA.SearchTree <> V:321 var
+binder 40402:40402 <> t:322
+R40415:40425 VFA.Maps <> partial_map def
+R40427:40427 VFA.SearchTree <> V:321 var
+R40440:40440 VFA.SearchTree <> t:322 var
+R40451:40451 VFA.SearchTree <> E constr
+R40456:40460 VFA.Maps <> empty def
+R40466:40466 VFA.SearchTree <> T constr
+R40479:40484 VFA.Maps <> update def
+R40487:40491 VFA.SearchTree <> union def
+R40510:40520 VFA.SearchTree <> map_of_tree:323 def
+R40494:40504 VFA.SearchTree <> map_of_tree:323 def
+prf 40613:40628 <> map_of_tree_prop
+binder 40640:40640 <> V:325
+R40658:40661 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40655:40657 VFA.SearchTree <> key def
+R40663:40666 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40662:40662 VFA.SearchTree <> V:325 var
+binder 40651:40651 <> P:326
+R40678:40681 VFA.SearchTree <> tree ind
+R40683:40683 VFA.SearchTree <> V:325 var
+binder 40674:40674 <> t:327
+R40702:40709 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40691:40697 VFA.SearchTree <> ForallT def
+R40701:40701 VFA.SearchTree <> t:327 var
+R40699:40699 VFA.SearchTree <> P:326 var
+binder 40717:40717 <> k:328
+binder 40719:40719 <> v:329
+R40748:40762 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R40739:40741 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40723:40733 VFA.SearchTree <> map_of_tree def
+R40735:40735 VFA.SearchTree <> t:327 var
+R40738:40738 VFA.SearchTree <> k:328 var
+R40742:40745 Coq.Init.Datatypes <> Some constr
+R40747:40747 VFA.SearchTree <> v:329 var
+R40763:40763 VFA.SearchTree <> P:326 var
+R40767:40767 VFA.SearchTree <> v:329 var
+R40765:40765 VFA.SearchTree <> k:328 var
+def 40928:40931 <> Abs'
+binder 40934:40934 <> V:330
+R40948:40951 VFA.SearchTree <> tree ind
+R40953:40953 VFA.SearchTree <> V:330 var
+binder 40945:40945 <> t:331
+R40958:40968 VFA.Maps <> partial_map def
+R40970:40970 VFA.SearchTree <> V:330 var
+R40977:40987 VFA.SearchTree <> map_of_tree def
+R40989:40989 VFA.SearchTree <> t:331 var
+prf 40999:41011 <> empty_relate'
+binder 41023:41023 <> V:332
+R41056:41058 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41039:41042 VFA.SearchTree <> Abs' def
+R41044:41044 VFA.SearchTree <> V:332 var
+R41046:41055 VFA.SearchTree <> empty_tree def
+R41059:41063 VFA.Maps <> empty def
+prf 41168:41180 <> bound_relate'
+binder 41192:41192 <> V:333
+R41207:41210 VFA.SearchTree <> tree ind
+R41212:41212 VFA.SearchTree <> V:333 var
+binder 41203:41203 <> t:334
+R41220:41222 VFA.SearchTree <> key def
+binder 41216:41216 <> k:335
+R41235:41242 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41230:41232 VFA.SearchTree <> BST ind
+R41234:41234 VFA.SearchTree <> t:334 var
+R41263:41265 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41243:41251 VFA.SearchTree <> map_bound def
+R41256:41259 VFA.SearchTree <> Abs' def
+R41261:41261 VFA.SearchTree <> t:334 var
+R41253:41253 VFA.SearchTree <> k:335 var
+R41266:41270 VFA.SearchTree <> bound def
+R41274:41274 VFA.SearchTree <> t:334 var
+R41272:41272 VFA.SearchTree <> k:335 var
+prf 41399:41412 <> lookup_relate'
+binder 41424:41424 <> V:336
+R41439:41439 VFA.SearchTree <> V:336 var
+binder 41435:41435 <> d:337
+R41447:41450 VFA.SearchTree <> tree ind
+R41452:41452 VFA.SearchTree <> V:336 var
+binder 41443:41443 <> t:338
+R41460:41462 VFA.SearchTree <> key def
+binder 41456:41456 <> k:339
+R41475:41478 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41470:41472 VFA.SearchTree <> BST ind
+R41474:41474 VFA.SearchTree <> t:338 var
+R41496:41498 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41479:41482 VFA.SearchTree <> find def
+R41489:41492 VFA.SearchTree <> Abs' def
+R41494:41494 VFA.SearchTree <> t:338 var
+R41486:41486 VFA.SearchTree <> k:339 var
+R41484:41484 VFA.SearchTree <> d:337 var
+R41499:41504 VFA.SearchTree <> lookup def
+R41510:41510 VFA.SearchTree <> t:338 var
+R41508:41508 VFA.SearchTree <> k:339 var
+R41506:41506 VFA.SearchTree <> d:337 var
+prf 41635:41648 <> insert_relate'
+binder 41660:41660 <> V:340
+R41675:41677 VFA.SearchTree <> key def
+binder 41671:41671 <> k:341
+R41685:41685 VFA.SearchTree <> V:340 var
+binder 41681:41681 <> v:342
+R41693:41696 VFA.SearchTree <> tree ind
+R41698:41698 VFA.SearchTree <> V:340 var
+binder 41689:41689 <> t:343
+R41710:41713 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R41705:41707 VFA.SearchTree <> BST ind
+R41709:41709 VFA.SearchTree <> t:343 var
+R41733:41735 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41714:41717 VFA.SearchTree <> Abs' def
+R41720:41725 VFA.SearchTree <> insert def
+R41731:41731 VFA.SearchTree <> t:343 var
+R41729:41729 VFA.SearchTree <> v:342 var
+R41727:41727 VFA.SearchTree <> k:341 var
+R41736:41741 VFA.Maps <> update def
+R41754:41754 VFA.SearchTree <> v:342 var
+R41752:41752 VFA.SearchTree <> k:341 var
+R41744:41747 VFA.SearchTree <> Abs' def
+R41749:41749 VFA.SearchTree <> t:343 var
+prf 42056:42070 <> map_of_list_app
+binder 42082:42082 <> V:344
+R42102:42105 Coq.Init.Datatypes <> list ind
+R42111:42113 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R42108:42110 VFA.SearchTree <> key def
+R42114:42114 VFA.SearchTree <> V:344 var
+binder 42093:42095 <> el1:345
+binder 42097:42099 <> el2:346
+R42158:42164 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R42122:42129 VFA.SearchTree <> disjoint def
+R42146:42148 Coq.Lists.List <> map def
+R42154:42156 VFA.SearchTree <> el2:346 var
+R42150:42152 Coq.Init.Datatypes <> fst def
+R42132:42134 Coq.Lists.List <> map def
+R42140:42142 VFA.SearchTree <> el1:345 var
+R42136:42138 Coq.Init.Datatypes <> fst def
+R42189:42191 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42165:42175 VFA.SearchTree <> map_of_list def
+R42181:42184 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R42178:42180 VFA.SearchTree <> el1:345 var
+R42185:42187 VFA.SearchTree <> el2:346 var
+R42192:42196 VFA.SearchTree <> union def
+R42217:42227 VFA.SearchTree <> map_of_list def
+R42229:42231 VFA.SearchTree <> el2:346 var
+R42199:42209 VFA.SearchTree <> map_of_list def
+R42211:42213 VFA.SearchTree <> el1:345 var
+prf 42359:42374 <> elements_relate'
+binder 42386:42386 <> V:347
+R42401:42404 VFA.SearchTree <> tree ind
+R42406:42406 VFA.SearchTree <> V:347 var
+binder 42397:42397 <> t:348
+R42417:42422 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R42412:42414 VFA.SearchTree <> BST ind
+R42416:42416 VFA.SearchTree <> t:348 var
+R42447:42449 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R42423:42433 VFA.SearchTree <> map_of_list def
+R42436:42443 VFA.SearchTree <> elements def
+R42445:42445 VFA.SearchTree <> t:348 var
+R42450:42453 VFA.SearchTree <> Abs' def
+R42455:42455 VFA.SearchTree <> t:348 var
