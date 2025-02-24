@@ -704,7 +704,7 @@ Theorem double_injective_take2_FAILED : forall n m,
   n = m.
 Proof.
   intros n m. induction m as [| m' IHm'].
-  - m = O simpl. intros eq. destruct n as [| n'] eqn:E.
+  - (* m = O *) simpl. intros eq. destruct n as [| n'] eqn:E.
     + (* n = O *) reflexivity.
     + (* n = S n' *) discriminate eq.
   - (* m = S m' *) intros eq. destruct n as [| n'] eqn:E.
@@ -998,11 +998,13 @@ Proof.
     induction l as [ | (x, y) l' IHl'].
     - intros. simpl in H. injection H as HL HR. 
       rewrite <- HL. rewrite <- HR. simpl. reflexivity.
-    - intros. destruct l1; destruct l2; simpl in H; destruct (split l') as (lx, ly); injection H as HL HR.
+    - intros. destruct l1; destruct l2; simpl in H;
+          destruct (split l'); injection H as HL HR.
       + discriminate.
       + discriminate.
       + discriminate.
-      + simpl. f_equal. { f_equal; symmetry; assumption. } { rewrite <- HR. rewrite <- H0. apply IHl'. reflexivity. }
+      + simpl. f_equal. { f_equal; symmetry; assumption. } 
+          { rewrite <- HR. rewrite <- H0. apply IHl'. reflexivity. }
 Qed.
       (* + simpl in H. destruct (split l') as (lx, ly). injection H as HL HR. discriminate.
       + simpl in H. destruct (split l') as (lx, ly). injection H as HL HR. discriminate.
@@ -1199,7 +1201,7 @@ Theorem eqb_trans : forall n m p,
 Proof.
   (* FILL IN HERE *) 
   intros. Check eqb_true. apply eqb_true in H. apply eqb_true in H0. 
-    rewrite -> H. rewrite -> H0. Check eqb_refl. apply eqb_refl.
+rewrite -> H. rewrite -> H0. Check eqb_refl. apply eqb_refl. Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, advanced (split_combine)
@@ -1225,10 +1227,14 @@ Theorem split_combine : split_combine_statement.
 Proof.
   (* FILL IN HERE *) 
   unfold split_combine_statement. induction l as [ | (x,y) L IHL];
-    intros [ | a l1'] [ | b l2'] H1 H2; first [ reflexivity | (simpl in H1; simpl in H2; discriminate) | idtac ].
-    simpl. destruct (split L) eqn:splitL. f_equal; f_equal.
-     
-
+    intros [ | a l1'] [ | b l2'] H1 H2.
+    all: try reflexivity. all: try (simpl; discriminate).
+    
+    simpl in H1. injection H1 as H1. injection H2 as H2_1 H2_2 H2_3. simpl. 
+    destruct (split L) eqn:E. f_equal; f_equal; symmetry; try assumption.
+    all: apply IHL in H1. all: try assumption.
+    all: try (injection H1 as HL HR; symmetry; assumption).
+Qed. 
 
 (* Do not modify the following line: *)
 Definition manual_grade_for_split_combine : option (nat*string) := None.
@@ -1240,7 +1246,13 @@ Theorem filter_exercise : forall (X : Type) (test : X -> bool)
   filter test l = x :: lf ->
   test x = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  induction l.
+  - intros. simpl in H. discriminate H.
+  - intros. simpl in H.  destruct (test x0) eqn:E.
+    -- injection H as H_1 H_2. rewrite H_1 in E. assumption.
+    -- apply IHl in H. assumption.
+Qed. 
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced, especially useful (forall_exists_challenge)
@@ -1269,43 +1281,58 @@ Proof.
     [existsb'] and [existsb] have the same behavior.
 *)
 
-Fixpoint forallb {X : Type} (test : X -> bool) (l : list X) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint forallb {X : Type} (test : X -> bool) (l : list X) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match l with 
+  | nil => true
+  | hd :: tl => if negb (test hd) then false else forallb test tl
+  end.
 
 Example test_forallb_1 : forallb odd [1;3;5;7;9] = true.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example test_forallb_2 : forallb negb [false;false] = true.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example test_forallb_3 : forallb even [0;2;4;5] = false.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example test_forallb_4 : forallb (eqb 5) [] = true.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
-Fixpoint existsb {X : Type} (test : X -> bool) (l : list X) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint existsb {X : Type} (test : X -> bool) (l : list X) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match l with
+  | nil => false
+  | hd :: tl => if (test hd) then true else existsb test tl
+  end.
 
 Example test_existsb_1 : existsb (eqb 5) [0;2;3;6] = false.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example test_existsb_2 : existsb (andb true) [true;true;false] = true.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example test_existsb_3 : existsb odd [1;0;0;0;0;3] = true.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example test_existsb_4 : existsb even [] = false.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
-Definition existsb' {X : Type} (test : X -> bool) (l : list X) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition existsb' {X : Type} (test : X -> bool) (l : list X) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  negb (forallb (fun x => negb (test x)) l).
 
 Theorem existsb_existsb' : forall (X : Type) (test : X -> bool) (l : list X),
   existsb test l = existsb' test l.
-Proof. (* FILL IN HERE *) Admitted.
-
-(** [] *)
+Proof. (* FILL IN HERE *) 
+   induction l as [ | hd tl IHtl].
+   - simpl. unfold existsb'. simpl. reflexivity.
+   - simpl. destruct (test hd) eqn:E. 
+    -- unfold existsb'. simpl. rewrite E. simpl. reflexivity.
+    -- unfold existsb'. simpl. rewrite E. simpl. rewrite -> IHtl. unfold existsb'. reflexivity.
+Qed. 
+   
+   (** [] *)
 
 (* 2025-01-13 16:00 *)
