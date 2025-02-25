@@ -144,7 +144,10 @@ Qed.
 Example plus_is_O :
   forall n m : nat, n + m = 0 -> n = 0 /\ m = 0.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros [ ] [ ]; split; try reflexivity; try discriminate. 
+Qed.
+  
 (** [] *)
 
 (** So much for proving conjunctive statements.  To go in the other
@@ -222,7 +225,9 @@ Proof.
 Lemma proj2 : forall P Q : Prop,
   P /\ Q -> Q.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. destruct H. assumption.
+Qed.
 (** [] *)
 
 (** Finally, we sometimes need to rearrange the order of conjunctions
@@ -248,7 +253,11 @@ Theorem and_assoc : forall P Q R : Prop,
   P /\ (Q /\ R) -> (P /\ Q) /\ R.
 Proof.
   intros P Q R [HP [HQ HR]].
-  (* FILL IN HERE *) Admitted.
+  split.
+  - split; assumption.
+  - assumption.
+Qed.
+  (* FILL IN HERE *) 
 (** [] *)
 
 (** Finally, the infix notation [/\] is actually just syntactic sugar for
@@ -311,7 +320,7 @@ Lemma zero_or_succ :
   forall n : nat, n = 0 \/ n = S (pred n).
 Proof.
   (* WORKED IN CLASS *)
-  intros [|n'].
+  intros [ |n'].
   - left. reflexivity.
   - right. reflexivity.
 Qed.
@@ -320,14 +329,22 @@ Qed.
 Lemma mult_is_O :
   forall n m, n * m = 0 -> n = 0 \/ m = 0.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. destruct n.
+  - left. reflexivity.
+  - simpl in H. apply plus_is_O in H. right. destruct H. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, standard (or_commut) *)
 Theorem or_commut : forall P Q : Prop,
   P \/ Q  -> Q \/ P.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros P Q [HP | HQ].
+  - right. assumption.
+  - left. assumption.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -386,7 +403,11 @@ Proof.
 Theorem not_implies_our_not : forall (P:Prop),
   ~ P -> (forall (Q:Prop), P -> Q).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  intros P HNP Q HP.
+  assert (HAND: ~P /\ P). { split; assumption. }
+  contradiction.
+Qed.
 (** [] *)
 
 (** Inequality is a very common form of negated statement, so there is a
@@ -454,14 +475,18 @@ Definition manual_grade_for_double_neg_informal : option (nat*string) := None.
 Theorem contrapositive : forall (P Q : Prop),
   (P -> Q) -> (~Q -> ~P).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros P Q HPQ HNQ. unfold not. intros HP. apply HPQ in HP. contradiction. 
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, standard (not_both_true_and_false) *)
 Theorem not_both_true_and_false : forall P : Prop,
   ~ (P /\ ~P).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. unfold not. intros. destruct H. apply H0 in H. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, advanced (not_PNP_informal)
@@ -486,7 +511,11 @@ Definition manual_grade_for_not_PNP_informal : option (nat*string) := None.
 Theorem de_morgan_not_or : forall (P Q : Prop),
     ~ (P \/ Q) -> ~P /\ ~Q.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. unfold not. unfold not in H. split.
+  - intros HP. destruct H. left. assumption.
+  - intros HQ. destruct H. right. assumption.
+Qed. 
 (** [] *)
 
 (** **** Exercise: 1 star, standard, optional (not_S_inverse_pred)
@@ -495,7 +524,9 @@ Proof.
     [S] and [pred] are inverses of each other: *)
 Lemma not_S_pred_n : ~(forall n : nat, S (pred n) = n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold not. intros. specialize (H 0). discriminate. 
+Qed.
 (** [] *)
 
 (** Since inequality involves a negation, it also requires a little
@@ -592,7 +623,9 @@ Qed.
 
 Theorem nil_is_not_cons : forall X (x : X) (xs : list X), ~ (nil = x :: xs).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. unfold not. intros. discriminate.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -655,19 +688,35 @@ Qed.
 Theorem iff_refl : forall P : Prop,
   P <-> P.
 Proof.
-  (* FILL IN HERE *) Admitted.
-
+  (* FILL IN HERE *) 
+  intros. split; intros; assumption.
+Qed.
 Theorem iff_trans : forall P Q R : Prop,
   (P <-> Q) -> (Q <-> R) -> (P <-> R).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split. destruct H. destruct H0. 
+  - intros. apply H0. apply H. assumption.
+  - destruct H. destruct H0. intros. apply H1. apply H2. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (or_distributes_over_and) *)
 Theorem or_distributes_over_and : forall P Q R : Prop,
   P \/ (Q /\ R) <-> (P \/ Q) /\ (P \/ R).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros P Q R. split.
+  - intros [IH1 | IH2]. split.
+    + left. apply IH1.
+    + left. apply IH1.
+    + split. ++ right. apply IH2. ++ right. apply IH2.
+  - intros [[HP | HQ] [HP' | HR]].
+    + left. apply HP.
+    + left. apply HP.
+    + left. apply HP'.
+    + right. split. ++ apply HQ. ++ apply HR.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -777,7 +826,9 @@ Proof.
 Theorem dist_not_exists : forall (X:Type) (P : X -> Prop),
   (forall x, P x) -> ~ (exists x, ~ P x).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. unfold not. intros [x E]. specialize (H x). apply E in H. exact H.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (dist_exists_or)
@@ -788,17 +839,41 @@ Proof.
 Theorem dist_exists_or : forall (X:Type) (P Q : X -> Prop),
   (exists x, P x \/ Q x) <-> (exists x, P x) \/ (exists x, Q x).
 Proof.
-   (* FILL IN HERE *) Admitted.
+   (* FILL IN HERE *) 
+   intros. split.
+   - intros. destruct H. destruct H as [HP | HQ].
+    -- left. exists x. exact HP.
+    -- right. exists x. exact HQ.
+  - intros. destruct H.
+    -- destruct H. exists x. left. exact H.
+    -- destruct H. exists x. right. exact H.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, optional (leb_plus_exists) *)
 Theorem leb_plus_exists : forall n m, n <=? m = true -> exists x, m = n+x.
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  intros n m H. generalize dependent n. induction m as [ | m' IHm].
+  - intros. destruct n.
+    -- exists 0. reflexivity.
+    -- discriminate H.
+  - intros. destruct n.
+    -- simpl. exists (S m'). reflexivity.
+    -- simpl in H. apply IHm in H. simpl. destruct H. rewrite -> H. exists x. reflexivity.
+Qed.  
 
 Theorem plus_exists_leb : forall n m, (exists x, m = n+x) -> n <=? m = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. generalize dependent n. induction m as [ | m' IHm].
+  - intros. destruct H. destruct n.
+    -- reflexivity.
+    -- discriminate H.
+  - intros. destruct n.
+    -- destruct H. reflexivity.
+    -- simpl. simpl in H. destruct H. injection H as H. apply IHm. exists x. exact H.
+Qed.
 
 (** [] *)
 
@@ -857,7 +932,7 @@ Theorem In_map :
          In (f x) (map f l).
 Proof.
   intros A B f l x.
-  induction l as [|x' l' IHl'].
+  induction l as [ |x' l' IHl'].
   - (* l = nil, contradiction *)
     simpl. intros [].
   - (* l = x' :: l' *)
@@ -885,16 +960,46 @@ Theorem In_map_iff :
          exists x, f x = y /\ In x l.
 Proof.
   intros A B f l y. split.
-  - induction l as [|x l' IHl'].
-    (* FILL IN HERE *) Admitted.
+  - induction l as [ |x l' IHl'].
+    (* FILL IN HERE *) 
+    -- simpl. intros [].
+    -- simpl. intros. destruct H as [LEFT | RIGHT].
+      --- exists x. split. { exact LEFT. } { left. reflexivity. }
+      --- apply IHl' in RIGHT. destruct RIGHT as [z H]. destruct H as [ HL HR ].
+          exists z. split. { exact HL. } { right. exact HR. }
+  - induction l as [ | x l' IHl ].
+    -- simpl. intros. destruct H. destruct H as [_ H]. assumption.
+    -- simpl. intros. destruct H as [ z H ]. destruct H as [HL HR].
+       destruct HR as [ HRL | HRR ]. 
+      --- rewrite <- HRL in HL. left. assumption. 
+      --- assert (HAND: f z = y /\ In z l'). { split; assumption. }
+          right. apply IHl. exists z. exact HAND.
+Qed.
+    
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (In_app_iff) *)
 Theorem In_app_iff : forall A l l' (a:A),
   In a (l++l') <-> In a l \/ In a l'.
 Proof.
-  intros A l. induction l as [|a' l' IH].
-  (* FILL IN HERE *) Admitted.
+  intros A l. induction l as [ |a' l' IH].
+  (* FILL IN HERE *) 
+  - intros. simpl. split.
+    -- intros. right. assumption.
+    -- intros. destruct H as [ HL | HR ]. { destruct HL. } { assumption. }
+  - intros. simpl. split.
+    -- intros. destruct H as [HL | HR].
+      --- left. left. exact HL.
+      --- rewrite <- or_assoc. right. apply IH in HR. assumption.
+    -- intros. destruct H as [HL | HR].
+      --- destruct HL as [HLL | HLR].
+          ---- left. assumption.
+          ---- right. assert (TMP: In a l' \/ In a l'0). { left. assumption. }
+               apply IH in TMP. assumption.
+      --- right. assert (TMP: In a l' \/ In a l'0). { right. assumption. }
+          apply IH in TMP. assumption.
+Qed.   
+                          
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, especially useful (All)
@@ -909,15 +1014,31 @@ Proof.
     lemma below.  (Of course, your definition should _not_ just
     restate the left-hand side of [All_In].) *)
 
-Fixpoint All {T : Type} (P : T -> Prop) (l : list T) : Prop
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint All {T : Type} (P : T -> Prop) (l : list T) : Prop :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match l with
+  | nil => True
+  | hd :: tl => P hd /\ All P tl
+  end.
 
 Theorem All_In :
   forall T (P : T -> Prop) (l : list T),
     (forall x, In x l -> P x) <->
     All P l.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. induction l as [ | head L IHL].
+  - simpl. split. { trivial. } { intros. contradiction. }
+  - simpl. split.
+    -- intros. split.
+        --- apply H. left. reflexivity.
+        --- apply IHL. intros z IH. apply H. right. exact IH.
+    -- intros [A B]. intros z C. destruct C as [C1 | C2]. 
+        --- rewrite <- C1. assumption.
+        --- assert (TMP: forall x : T, In x L -> P x). { apply IHL. assumption. }
+            apply TMP. assumption.
+Qed.      
+                            
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (combine_odd_even)
@@ -927,8 +1048,9 @@ Proof.
     return a property [P] such that [P n] is equivalent to [Podd n] when
     [n] is [odd] and equivalent to [Peven n] otherwise. *)
 
-Definition combine_odd_even (Podd Peven : nat -> Prop) : nat -> Prop
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition combine_odd_even (Podd Peven : nat -> Prop) : nat -> Prop :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  fun n => if odd n then Podd n else Peven n.
 
 (** To test your definition, prove the following facts: *)
 
@@ -938,7 +1060,12 @@ Theorem combine_odd_even_intro :
     (odd n = false -> Peven n) ->
     combine_odd_even Podd Peven n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. unfold combine_odd_even. destruct (odd n) eqn:T.
+  - apply H. trivial.
+  - rename H into A. rename H0 into B. apply B. trivial.
+Qed.
+
 
 Theorem combine_odd_even_elim_odd :
   forall (Podd Peven : nat -> Prop) (n : nat),
@@ -946,7 +1073,11 @@ Theorem combine_odd_even_elim_odd :
     odd n = true ->
     Podd n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros Podd Peven n P Q. unfold combine_odd_even in P. destruct (odd n) eqn:T.
+  - exact P.
+  - discriminate Q.
+Qed.
 
 Theorem combine_odd_even_elim_even :
   forall (Podd Peven : nat -> Prop) (n : nat),
@@ -954,7 +1085,11 @@ Theorem combine_odd_even_elim_even :
     odd n = false ->
     Peven n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros Podd Peven n P Q. unfold combine_odd_even in P. destruct (odd n) eqn:T.
+  - discriminate.
+  - assumption.
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -1228,7 +1363,13 @@ Lemma even_double_conv : forall n, exists k,
   n = if even n then double k else S (double k).
 Proof.
   (* Hint: Use the [even_S] lemma from [Induction.v]. *)
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  intros. induction n as [ | n' IHn].
+  - simpl. exists 0. reflexivity.
+  - rewrite -> even_S. destruct (even n') eqn:T.
+    -- simpl. destruct IHn as [y H]. exists y. f_equal. assumption.
+    -- simpl. destruct IHn as [y H]. exists (S y). simpl. f_equal. assumption.
+Qed.
 (** [] *)
 
 (** Now the main theorem: *)
@@ -1401,12 +1542,28 @@ Qed.
 Theorem andb_true_iff : forall b1 b2:bool,
   b1 && b2 = true <-> b1 = true /\ b2 = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  - intros. split.
+    -- destruct b1 eqn:T. { reflexivity. } { simpl in H. discriminate. }
+    -- destruct b1 eqn:T. { simpl in H. assumption. } { simpl in H. discriminate. }
+  - intros. destruct H as [A B]. rewrite A. rewrite B. simpl. reflexivity.
+Qed.
 
 Theorem orb_true_iff : forall b1 b2,
   b1 || b2 = true <-> b1 = true \/ b2 = true.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  - intros. destruct b1.
+    -- left. reflexivity.
+    -- simpl in H. right. assumption.
+  - intros. destruct b1. 
+    -- simpl. reflexivity.
+    -- simpl. destruct H.
+       --- discriminate.
+       --- assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, standard (eqb_neq)
@@ -1418,7 +1575,13 @@ Proof.
 Theorem eqb_neq : forall x y : nat,
   x =? y = false <-> x <> y.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  - intros. unfold not. intros. rewrite H0 in H. rewrite eqb_refl in H. discriminate.
+  - intros. unfold not in H. destruct (x =? y) eqn:T.
+    -- apply eqb_eq in T. apply H in T. contradiction.
+    -- reflexivity.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (eqb_list)
@@ -1429,16 +1592,48 @@ Proof.
     of the [eqb_list] function below.  To make sure that your
     definition is correct, prove the lemma [eqb_list_true_iff]. *)
 
-Fixpoint eqb_list {A : Type} (eqb : A -> A -> bool)
-                  (l1 l2 : list A) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint eqb_list {A : Type} (eqb : A -> A -> bool) 
+                  (l1 l2 : list A) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match l1, l2 with 
+  | [], [] => true
+  | [], hdr :: tlr => false
+  | hdl :: tll, [] => false
+  | hdl :: tll, hdr :: tlr => if (eqb hdl hdr) then (eqb_list eqb tll tlr) else false
+  end.
 
 Theorem eqb_list_true_iff :
   forall A (eqb : A -> A -> bool),
     (forall a1 a2, eqb a1 a2 = true <-> a1 = a2) ->
     forall l1 l2, eqb_list eqb l1 l2 = true <-> l1 = l2.
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  intros. split.
+  - intros. generalize dependent l2. induction l1 as [ | hd1 tl1 IHl].
+    -- intros l2 P. destruct l2. 
+       --- reflexivity.
+       --- simpl in P. discriminate.
+    -- intros l2 P. destruct l2.
+       --- simpl in P. discriminate.
+       --- f_equal. simpl in P. destruct (eqb hd1 x) eqn:T.
+           ---- apply H. exact T.
+           ---- discriminate.
+           ---- apply IHl. simpl in P. destruct (eqb hd1 x) eqn:T.
+                + exact P.
+                + discriminate.
+  - intros. generalize dependent l2. induction l1 as [ | hd tl IHl].
+    -- intros l2 P. destruct l2.
+       --- simpl. reflexivity.
+       --- simpl. discriminate.
+    -- intros l2 P. destruct l2.
+       --- simpl. discriminate.
+       --- injection P. intros P1 P2. rewrite -> P1. rewrite -> P2. simpl. 
+           destruct (eqb x x) eqn:T.
+           ---- specialize (IHl l2). rewrite -> P1 in IHl. apply IHl. reflexivity.
+           ---- specialize (H x x). destruct H as [H1 H2]. assert (TMP: x = x). { reflexivity. }  
+                apply H2 in TMP. rewrite TMP in T. discriminate.
+Qed.
+           
 
 (** [] *)
 
@@ -1450,13 +1645,34 @@ Proof.
 
 (** Copy the definition of [forallb] from your [Tactics] here
     so that this file can be graded on its own. *)
-Fixpoint forallb {X : Type} (test : X -> bool) (l : list X) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint forallb {X : Type} (test : X -> bool) (l : list X) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match l with 
+  | nil => true
+  | hd :: tl => if negb (test hd) then false else forallb test tl
+  end.
 
 Theorem forallb_true_iff : forall X test (l : list X),
   forallb test l = true <-> All (fun x => test x = true) l.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  - induction l as [ | hd tl IHl].
+    -- intros. simpl in H. simpl. trivial.
+    -- intros. simpl. split.
+       --- simpl in H. destruct (test hd) eqn:T.
+           ---- trivial.
+           ---- simpl in H. discriminate.
+       --- simpl in H. destruct (test hd) eqn:T.
+           ---- simpl in H. apply IHl in H. exact H.
+           ---- simpl in H. discriminate.
+  - induction l as [ | hd tl IHl].
+    -- intros. simpl. reflexivity.
+    -- intros. simpl. destruct (test hd) eqn:T.
+       --- simpl. simpl in H. destruct H as [H1 H2]. apply IHl in H2. exact H2.
+       --- simpl. simpl in H. destruct H as [H1 H2]. rewrite -> T in H1. discriminate.
+Qed. 
+
 
 (** (Ungraded thought question) Are there any important properties of
     the function [forallb] which are not captured by this
@@ -1604,9 +1820,21 @@ Definition tr_rev {X} (l : list X) : list X :=
 
     Prove that the two definitions are indeed equivalent. *)
 
+Lemma Helper1: forall {X} (l1 l2 l3: list X), rev_append l1 l2 ++ l3 = rev_append l1 (l2 ++ l3). 
+Proof.
+  induction l1 as [ | hd tl IHl].
+  - simpl. intros. reflexivity.
+  - simpl. intros. apply IHl with (l2 := hd :: l2). 
+Qed.
+
 Theorem tr_rev_correct : forall X, @tr_rev X = @rev X.
 Proof.
-(* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros X. apply functional_extensionality. intros l.
+  induction l as [ | x l' IHl].
+  - reflexivity.
+  - simpl. rewrite <- IHl. unfold tr_rev. simpl. rewrite -> Helper1. simpl. reflexivity.
+Qed.  
 (** [] *)
 
 (* ================================================================= *)
@@ -1737,7 +1965,9 @@ Qed.
 Theorem excluded_middle_irrefutable: forall (P : Prop),
   ~ ~ (P \/ ~ P).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold not. intros. apply H. right. intros. apply H. left. apply H0.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, advanced (not_exists_dist)
@@ -1758,7 +1988,11 @@ Theorem not_exists_dist :
   forall (X:Type) (P : X -> Prop),
     ~ (exists x, ~ P x) -> (forall x, P x).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros LEM X P H x. destruct (LEM (P x)).
+  - exact H0.
+  - exfalso. apply H. exists x. assumption.
+Qed.  
 (** [] *)
 
 (** **** Exercise: 5 stars, standard, optional (classical_axioms)
@@ -1792,6 +2026,56 @@ Definition implies_to_or := forall P Q:Prop,
 Definition consequentia_mirabilis := forall P:Prop,
   (~P -> P) -> P.
 
+
+Lemma excluded_middle_peirce : excluded_middle -> peirce.
+Proof.
+ unfold peirce; intros H P Q H0.
+ destruct (H P) as [p | np].
+ -  assumption.
+ -  apply H0; intro H1; now absurd P.
+Qed.
+
+Lemma peirce_classic : peirce -> double_negation_elimination.
+Proof.
+ intros HPeirce P H0; apply (HPeirce P False).
+ intro H1; now destruct H0.
+Qed.
+
+Lemma classic_excluded_middle: double_negation_elimination -> excluded_middle.
+Proof.
+ unfold excluded_middle; intros H P.
+ apply H; intro H0; apply H0; right.
+ intro H1; apply H0 ; now left.
+Qed.
+
+
+Lemma excluded_middle_implies_to_or :  excluded_middle -> implies_to_or.
+Proof.
+ intros H P Q H0;
+  destruct (H P) as [p | np].
+  -  right; auto.
+  - now  left.
+Qed.
+
+Lemma implies_to_or_excluded_middle : implies_to_or -> excluded_middle.
+Proof.
+ unfold excluded_middle; intros H P; destruct (H P P);auto.
+Qed.
+
+Lemma classic_de_morgan_not_and_not : double_negation_elimination -> 
+                                      de_morgan_not_and_not.
+Proof.
+ unfold de_morgan_not_and_not; intros H P Q H0.
+ apply H.
+ intro H1; apply H0; split;intro;apply H1; auto.
+Qed.
+
+Lemma de_morgan_not_and_not_excluded_middle : de_morgan_not_and_not ->
+                                              excluded_middle.
+Proof.
+ unfold excluded_middle; intros H P.
+ apply H; intros [H1 H2]; contradiction. 
+Qed.
 (* FILL IN HERE
 
     [] *)

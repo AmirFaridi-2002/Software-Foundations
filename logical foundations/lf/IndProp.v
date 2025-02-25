@@ -566,7 +566,11 @@ Qed.
 Theorem ev_double : forall n,
   ev (double n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. induction n.
+  - simpl. apply ev_0.
+  - simpl. apply ev_SS. assumption.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -606,7 +610,7 @@ Qed.
 (** **** Exercise: 1 star, standard (Perm3) *)
 Lemma Perm3_ex1 : Perm3 [1;2;3] [2;3;1].
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
 
 Lemma Perm3_refl : forall (X : Type) (a b c : X),
   Perm3 [a;b;c] [a;b;c].
