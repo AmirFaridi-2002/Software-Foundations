@@ -2254,6 +2254,19 @@ Proof. intros. lia. Qed.
 Lemma Helper_3 : forall T s (re : reg_exp T), s =~ re -> s =~ Star re.
 Proof. intros. info_auto with regex. Qed. 
 
+Lemma Helper_4 : forall a b, a <= b \/ a > b. 
+Proof. intros. lia. Qed.
+
+Lemma Helper_5 : forall a b, a < b \/ b <= a.
+Proof. intros. lia. Qed.
+
+Lemma Helper_6 : forall a b, a < b -> a <= b.
+Proof. intros. lia. Qed.
+
+Lemma Helper_7 : forall T (l1 l2 : list T) (x : T), 
+                  x :: l1 ++ l2 = (x :: l1) ++ l2.
+Proof. intros. induction l2; simpl; trivial. Qed.
+
 Lemma weak_pumping : forall T (re : reg_exp T) s,
   s =~ re ->
   pumping_constant re <= length s ->
@@ -2365,8 +2378,88 @@ Proof.
        | re | s1 s2 re Hmatch1 IH1 Hmatch2 IH2 ].
   - (* MEmpty *)
     simpl. intros contra. inversion contra.
-  (* FILL IN HERE *) 
 
+  - (* Mchar *)
+    simpl. intros contra. lia. (* It solved some irrelevant goal to arithmetic by contradiction :)  *)
+
+  - (* MApp *)
+    intros. rewrite app_length in H. simpl in H. 
+    assert (cases_on_1 := Helper_5 (pumping_constant re1) (length s1)).
+    destruct cases_on_1 as [CASE1 | CASE1].
+      + apply Helper_6 in CASE1. assert (IH1_conc := IH1 CASE1).
+        destruct IH1_conc as [A [B [C [s1_decomposition [B_notnil [len_AB_le_pump1 H_napp]]]]]].
+        exists A, B, (C ++ s2). split. { rewrite s1_decomposition. do 2 rewrite <- app_assoc. reflexivity. }
+        split. { assumption. } split. simpl. { lia. } intros. specialize H_napp with m.
+        do 2 rewrite app_assoc. constructor; try rewrite <- app_assoc; try assumption.
+      + simpl. assert (cases_on_2 := Helper_5 (length s2) (pumping_constant re2)).
+        destruct cases_on_2 as [CASE2 | CASE2].
+          ++ unfold lt in CASE2. assert (sumlen_le_sumpump : S (length s2) + (length s1) <= (length s2) + (length s1)).
+             { lia. } (* Magic :) *) simpl in sumlen_le_sumpump. lia.
+          ++ assert (IH2_conc := IH2 CASE2). 
+             destruct IH2_conc as [A [B [C [s2_decomposition [B_notnil [len_AB_le_pump2 H_napp]]]]]].
+             exists (s1 ++ A), B, C. split. { rewrite s2_decomposition. rewrite <- app_assoc. reflexivity. }
+             split. { assumption. } split. { rewrite app_length. lia. } 
+             intros. specialize H_napp with m. rewrite <- app_assoc. apply MApp; assumption.
+
+    (* GODDDDDDD!!!! *)
+    (* intros. rewrite app_length in H. simpl in H.
+    assert (HELPER := Helper_1 (pumping_constant re1) (pumping_constant re2) (length s1) (length s2) H).
+    destruct HELPER as [pump1_le_lens1 | pump2_le_lens2].
+    + assert (IH1_conc := IH1 pump1_le_lens1).
+      destruct IH1_conc as [A [B [C [s1_decomposition [B_notnil [len_AB_le_pump1 H_napp]]]]]].
+      exists A, B, (C ++ s2). split. 
+      { rewrite s1_decomposition. do 2 rewrite <- app_assoc. reflexivity. } 
+      split. { assumption. } split. { simpl. lia. } 
+      intros. specialize H_napp with m. do 2 rewrite app_assoc. constructor; try rewrite <- app_assoc; try assumption.
+
+    + simpl. assert (IH2_conc := IH2 pump2_le_lens2). 
+      destruct IH2_conc as [A [B [C [s2_decomposition [B_notnil [len_AB_le_pump2 H_napp]]]]]].
+      exists (s1 ++ A), B, C. split.
+      { rewrite s2_decomposition. rewrite <- app_assoc. reflexivity. }
+      split. { assumption. } split. {  } *)
+
+  - (* MUnionL *)
+    simpl. intros. Search (_ + _ <= _ -> _ <= _ /\ _ <= _). apply plus_le in H.
+    destruct H as [pump_len_1 pump_len_2]. assert (IH_on_re1 := IH pump_len_1).
+    destruct IH_on_re1 as [A [B [C H]]]. destruct H as [s1_decomposition H].
+    destruct H as [B_notnil H]. destruct H as [len_AB_le_pump1 H].
+    exists A, B, C. split. { assumption. } split. { assumption. }
+    split. lia. (* Really satisfying! *) intros. specialize H with m. constructor. assumption.
+
+  - (* MUnionR *)
+    simpl. intros. apply plus_le in H. destruct H as [pump_len_1 pump_len_2]. 
+    assert (IH_on_re2 := IH pump_len_2). destruct IH_on_re2 as [A [B [C H]]]. destruct H as [s2_decomposition H].
+    destruct H as [B_notnil H]. destruct H as [len_AB_le_pump2 H]. 
+    exists A, B, C. split. { assumption. } split. { assumption. } split. { lia. }
+    intros. specialize H with m. apply MUnionR. assumption. 
+  
+  - (* MStar0 *)
+    simpl. intros. inversion H. apply pumping_constant_0_false in H1. contradiction.  
+
+  - (* MStarApp *)
+    simpl. intros. rewrite app_length in H.
+      destruct s1 as [ | hd1 s1 ].
+      + simpl. simpl in H. simpl in IH1. simpl in IH2. assert (IH2_conc := IH2 H).
+        destruct IH2_conc as [A [B [C H']]]. destruct H' as [s2_decomposition [B_notnil [lenAB_le_pumpre H_napp]]].
+        exists A, B, C. repeat split; assumption.
+      + simpl. simpl in IH2. 
+        assert (CASE := Helper_5 (length (hd1 :: s1)) (pumping_constant re)).  
+        destruct CASE as [CASE_1 | CASE_2].
+        ++ simpl in CASE_1. exists [], (hd1 :: s1), s2.
+           split. { simpl. trivial. } split. { unfold not. intros contra. inversion contra. }
+           split. { simpl. apply Helper_6 in CASE_1. assumption. }
+           intros. simpl. apply napp_star; assumption.
+        
+        ++ simpl in CASE_2. simpl in IH1. assert (IH1_conc := IH1 CASE_2).
+           destruct IH1_conc as [A [B [C [hd_s1_decomposition [B_notnil [lenAB_le_pumpre H_napp]]]]]].
+           exists A, B, (C ++ s2). split. { rewrite Helper_7. rewrite hd_s1_decomposition. do 2 rewrite <- app_assoc. trivial. }
+           split. { assumption. } split. { assumption. }
+           intros. specialize H_napp with m. assert (re__Star_re := MStar1 T (A ++ napp m B ++ C) re H_napp).
+           assert (HELPER := star_app T (A ++ napp m B ++ C) s2 re re__Star_re Hmatch2). do 2 rewrite <- app_assoc in HELPER.
+           assumption.
+Qed.
+           (* OUUUUUUUCHHHHHH!!!!!! *)    
+  (* FILL IN HERE *) 
 
 End Pumping.
 (** [] *)
