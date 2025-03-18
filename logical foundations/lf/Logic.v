@@ -2065,9 +2065,9 @@ Qed.
 Lemma classic_de_morgan_not_and_not : double_negation_elimination -> 
                                       de_morgan_not_and_not.
 Proof.
- unfold de_morgan_not_and_not; intros H P Q H0.
+ unfold de_morgan_not_and_not. intros H P Q H0.
  apply H.
- intro H1; apply H0; split;intro;apply H1; auto.
+ intro H1; apply H0; split; intro; apply H1; auto 5.
 Qed.
 
 Lemma de_morgan_not_and_not_excluded_middle : de_morgan_not_and_not ->

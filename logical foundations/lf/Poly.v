@@ -290,6 +290,25 @@ Inductive list' {X:Type} : Type :=
   | nil'
   | cons' (x : X) (l : list').
 
+Check nil'.
+Check cons'.
+
+
+
+
+
+(* Inductive LIST : Type :=
+  | NIL : LIST
+  | CONS (X : Type) (x : X) (l : LIST) : LIST.
+Compute CONS nat 1 ( ( CONS Prop True ) NIL). *)
+
+
+
+
+
+
+
+
 (** Because [X] is declared as implicit for the _entire_ inductive
     definition including [list'] itself, we now have to write just
     [list'] whether we are talking about lists of numbers or booleans
