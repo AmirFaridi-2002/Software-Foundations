@@ -106,12 +106,18 @@ Proof.
     here so that this file can be graded on its own.  *)
 Inductive total_relation : nat -> nat -> Prop :=
   (* FILL IN HERE *)
-.
+  | tot n m : total_relation n m.
 
 Theorem total_relation_not_partial_function :
   ~ (partial_function total_relation).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold not. unfold partial_function. intros. 
+  assert (BRUH: 0 = 1). {
+    apply (H 0); apply tot.
+  }
+  discriminate.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (empty_relation_partial_function)
@@ -128,7 +134,9 @@ Inductive empty_relation : nat -> nat -> Prop :=
 Theorem empty_relation_partial_function :
   partial_function empty_relation.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  unfold partial_function. intros x y1 y2 H1 H2. inversion H1. 
+Qed. 
 (** [] *)
 
 (* ----------------------------------------------------------------- *)
@@ -168,7 +176,7 @@ Proof.
   unfold lt. unfold transitive.
   intros n m o Hnm Hmo.
   apply le_S in Hnm.
-  apply le_trans with (a := (S n)) (b := (S m)) (c := o).
+  apply le_trans with (a := (S n)) (b := (S m)) (c := o). 
   apply Hnm.
   apply Hmo. Qed.
 
@@ -183,8 +191,11 @@ Proof.
   (* Prove this by induction on evidence that [m] is less than [o]. *)
   unfold lt. unfold transitive.
   intros n m o Hnm Hmo.
-  induction Hmo as [| m' Hm'o].
-    (* FILL IN HERE *) Admitted.
+  induction Hmo as [ | m' Hm'o].
+    (* FILL IN HERE *) 
+    + apply le_S in Hnm. assumption.
+    + apply le_S in IHHm'o. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (lt_trans'')
@@ -196,8 +207,15 @@ Theorem lt_trans'' :
 Proof.
   unfold lt. unfold transitive.
   intros n m o Hnm Hmo.
-  induction o as [| o'].
-  (* FILL IN HERE *) Admitted.
+  induction o as [ | o'].
+  (* FILL IN HERE *) 
+  + apply le_S in Hnm. apply le_trans with (a := (S n)) (b := (S m)) (c := 0).
+    - assumption.
+    - assumption.
+  + apply le_S in Hnm. apply le_trans with (a := (S n)) (b := (S m)) (c := (S o')).
+    - assumption.
+    - assumption.
+Qed. 
 (** [] *)
 
 (** The transitivity of [le], in turn, can be used to prove some facts
@@ -215,7 +233,12 @@ Qed.
 Theorem le_S_n : forall n m,
   (S n <= S m) -> (n <= m).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. inversion H. 
+  + apply le_n.
+  + apply le_Sn_le in H1. assumption.
+Qed.
+  
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (le_Sn_n_inf)
@@ -236,7 +259,11 @@ Proof.
 Theorem le_Sn_n : forall n,
   ~ (S n <= n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold not. intros. induction n.
+  + inversion H.
+  + apply le_S_n in H. apply IHn in H. assumption.
+Qed. 
 (** [] *)
 
 (** Reflexivity and transitivity are the main concepts we'll need for
@@ -255,7 +282,11 @@ Definition symmetric {X: Type} (R: relation X) :=
 Theorem le_not_symmetric :
   ~ (symmetric le).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold not. intros. unfold symmetric in H.
+  assert (BRUH := H 0 1). assert (prem := O_le_n). specialize prem with 1.
+  apply BRUH in prem. inversion prem. (* Whattt?! *)
+Qed.
 (** [] *)
 
 (** A relation [R] is _antisymmetric_ if [R a b] and [R b a] together
@@ -269,8 +300,20 @@ Definition antisymmetric {X: Type} (R: relation X) :=
 Theorem le_antisymmetric :
   antisymmetric le.
 Proof.
-  (* FILL IN HERE *) Admitted.
-(** [] *)
+  (* FILL IN HERE *) 
+  unfold antisymmetric. induction a as [ | a' IHa].
+  + intros b H1 H2. inversion H1. 
+    - trivial.
+    - destruct b.
+      -- inversion H0.
+      -- inversion H2.
+  + intros. destruct b.
+    -- inversion H.
+    -- Check le_S_n. apply le_S_n in H. apply le_S_n in H0. specialize IHa with b.
+       assert (G := IHa H H0). f_equal. assumption.
+Qed.
+    
+    (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (le_step) *)
 Theorem le_step : forall n m p,
@@ -278,7 +321,11 @@ Theorem le_step : forall n m p,
   m <= S p ->
   n <= p.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. unfold lt in H. assert (transit := le_trans). unfold transitive in transit.
+  specialize transit with (a := (S n)) (b := m) (c := (S p)).
+  assert (G := transit H H0). apply le_S_n in G. assumption.
+Qed. 
 (** [] *)
 
 (* ----------------------------------------------------------------- *)
@@ -394,7 +441,13 @@ Lemma rsc_trans :
       clos_refl_trans_1n R y z ->
       clos_refl_trans_1n R x z.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros X R x y z H1 H2. induction H1.
+  + assumption.
+  + apply rt1n_trans with y.
+    - assumption.
+    - apply IHclos_refl_trans_1n. assumption.
+Qed.
 (** [] *)
 
 (** Then we use these facts to prove that the two definitions of
@@ -406,7 +459,22 @@ Theorem rtc_rsc_coincide :
   forall (X:Type) (R: relation X) (x y : X),
     clos_refl_trans R x y <-> clos_refl_trans_1n R x y.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  + intros. induction H.
+    - apply rt1n_trans with y.
+      -- assumption.
+      -- apply rt1n_refl.
+    - apply rt1n_refl.
+    - apply rsc_trans with y.
+      -- assumption.
+      -- assumption.
+  + intros. induction H.
+    - apply rt_refl.
+    - apply rt_trans with y.
+      -- apply rt_step. assumption.
+      -- assumption.
+Qed.
 (** [] *)
 
 (* 2024-12-25 16:46 *)
