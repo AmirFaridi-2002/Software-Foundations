@@ -32,6 +32,8 @@ From LF Require Import Maps Imp.
 (* ================================================================= *)
 (** ** Lexical Analysis *)
 
+Check nat_of_ascii.
+
 Definition isWhite (c : ascii) : bool :=
   let n := nat_of_ascii c in
   orb (orb (n =? 32)   (* space *)

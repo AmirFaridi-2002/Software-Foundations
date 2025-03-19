@@ -106,7 +106,7 @@ Proof.
     here so that this file can be graded on its own.  *)
 Inductive total_relation : nat -> nat -> Prop :=
   (* FILL IN HERE *)
-  | tot n m : total_relation n m.
+  | tot : forall n m, total_relation n m.
 
 Theorem total_relation_not_partial_function :
   ~ (partial_function total_relation).

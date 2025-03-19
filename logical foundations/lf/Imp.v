@@ -440,7 +440,9 @@ Proof.
      then need to interrupt Coq to make it listen to you again.  (In
      Proof General, [C-c C-c] does this.) *)
   (* repeat rewrite Nat.add_comm. *)
-Admitted.
+  Search (_ + _ = _ + _).
+  apply add_comm.
+Qed.
 
 (** Wait -- did we just write an infinite loop in Coq?!?!
 
@@ -463,23 +465,37 @@ Admitted.
     it is sound.  Use the tacticals we've just seen to make the proof
     as short and elegant as possible. *)
 
-Fixpoint optimize_0plus_b (b : bexp) : bexp
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint optimize_0plus_b (b : bexp) : bexp :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match b with
+  | BTrue       => BTrue
+  | BFalse      => BFalse
+  | BEq a1 a2   => BEq (optimize_0plus a1) (optimize_0plus a2)
+  | BNeq a1 a2  => BNeq (optimize_0plus a1) (optimize_0plus a2)
+  | BLe a1 a2   => BLe (optimize_0plus a1) (optimize_0plus a2)
+  | BGt a1 a2   => BGt (optimize_0plus a1) (optimize_0plus a2)
+  | BNot b1     => BNot (optimize_0plus_b b1)
+  | BAnd b1 b2  => BAnd (optimize_0plus_b b1) (optimize_0plus_b b2)
+  end.
 
 Example optimize_0plus_b_test1:
   optimize_0plus_b (BNot (BGt (APlus (ANum 0) (ANum 4)) (ANum 8))) =
                    (BNot (BGt (ANum 4) (ANum 8))).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Example optimize_0plus_b_test2:
   optimize_0plus_b (BAnd (BLe (APlus (ANum 0) (ANum 4)) (ANum 5)) BTrue) =
                    (BAnd (BLe (ANum 4) (ANum 5)) BTrue).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) reflexivity. Qed.
 
 Theorem optimize_0plus_b_sound : forall b,
   beval (optimize_0plus_b b) = beval b.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  induction b; try reflexivity; try (simpl; repeat (rewrite optimize_0plus_sound); reflexivity).
+  + simpl. f_equal. apply IHb.
+  + simpl. rewrite IHb1. rewrite IHb2. trivial.
+Qed. 
 (** [] *)
 
 (** **** Exercise: 4 stars, standard, optional (optimize)
@@ -565,12 +581,14 @@ Example silly_presburger_example : forall m n o p,
   m <= p.
 Proof.
   intros. lia.
+  Show Proof. (* -_- *)
 Qed.
 
 Example add_comm__lia : forall m n,
     m + n = n + m.
 Proof.
   intros. lia.
+  Show Proof. (* -_- *)
 Qed.
 
 Example add_assoc__lia : forall m n p,
@@ -858,6 +876,14 @@ Qed.
 
 Reserved Notation "e '==>b' b" (at level 90, left associativity).
 Inductive bevalR: bexp -> bool -> Prop :=
+  | E_BTrue : BTrue ==>b true
+  | E_BFalse : BFalse ==>b false
+  | E_BEq (e1 e2 : aexp) (n1 n2 : nat) (H1 : e1 ==> n1) (H2 : e2 ==> n2) : (BEq e1 e2) ==>b (n1 =? n2)
+  | E_BNeq (e1 e2 : aexp) (b : bool) (H : (BEq e1 e2) ==>b b) : (BNeq e1 e2) ==>b (negb b)
+  | E_BLe (e1 e2 : aexp) (n1 n2 : nat) (H1 : e1 ==> n1) (H2 : e2 ==> n2) : (BLe e1 e2) ==>b (n1 <=? n2)
+  | E_BGt (e1 e2 : aexp) (b : bool) (H : (BLe e1 e2) ==>b b) : (BGt e1 e2) ==>b (negb b)
+  | E_BNot (e : bexp) (b : bool)  (H : e ==>b b) : (BNot e) ==>b (negb b)
+  | E_BAnd (e1 e2 : bexp) (b1 b2 : bool) (H1 : e1 ==>b b1) (H2 : e2 ==>b b2) : (BAnd e1 e2) ==>b (b1 && b2)
 (* FILL IN HERE *)
 where "e '==>b' b" := (bevalR e b) : type_scope
 .
@@ -865,7 +891,22 @@ where "e '==>b' b" := (bevalR e b) : type_scope
 Lemma bevalR_iff_beval : forall b bv,
   b ==>b bv <-> beval b = bv.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  split.
+  + intros. induction H; try reflexivity; try rewrite aevalR_iff_aeval in H1; try rewrite aevalR_iff_aeval in H2;
+    subst; reflexivity.
+  + intros. generalize dependent bv. induction b; simpl; intros; rewrite <- H.
+    - constructor.
+    - constructor.
+    - constructor; apply aevalR_iff_aeval; reflexivity.
+    - constructor. constructor; apply aevalR_iff_aeval; reflexivity.
+    - constructor; apply aevalR_iff_aeval; reflexivity.
+    - constructor; constructor; apply aevalR_iff_aeval; reflexivity.
+    - constructor. apply IHb. constructor.
+    - constructor. 
+      -- apply IHb1. reflexivity.
+      -- apply IHb2. reflexivity.
+Qed.
 (** [] *)
 
 End AExp.
@@ -1561,6 +1602,22 @@ Proof.
     + apply E_Asgn. reflexivity.
 Qed.
 
+Example ceval_example1':
+  empty_st =[
+     X := 2;
+     if (X <= 1)
+       then Y := 3
+       else Z := 4
+     end
+  ]=> (Z !-> 4 ; X !-> 2).
+Proof.
+  eapply E_Seq.
+  - apply E_Asgn. reflexivity.
+  - apply E_IfFalse.
+    -- simpl. reflexivity.
+    -- simpl. apply E_Asgn. simpl. reflexivity. 
+Qed.
+
 (** **** Exercise: 2 stars, standard (ceval_example2) *)
 Example ceval_example2:
   empty_st =[
@@ -1569,7 +1626,30 @@ Example ceval_example2:
     Z := 2
   ]=> (Z !-> 2 ; Y !-> 1 ; X !-> 0).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  apply E_Seq with (X !-> 0).
+  + apply E_Asgn. simpl. reflexivity.
+  + apply E_Seq with (Y !-> 1; X !-> 0).
+    - apply E_Asgn. simpl. reflexivity.
+    - apply E_Asgn. simpl. reflexivity.
+Qed. 
+
+
+Example ceval_example2':
+  empty_st =[
+    X := 0;
+    Y := 1;
+    Z := 2
+  ]=> (Z !-> 2 ; Y !-> 1 ; X !-> 0).
+Proof.
+  (* FILL IN HERE *) 
+  eapply E_Seq.
+  + apply E_Asgn. simpl. reflexivity.
+  + eapply E_Seq.
+    - apply E_Asgn. simpl. reflexivity.
+    - apply E_Asgn. simpl. reflexivity.
+Qed.
+  
 (** [] *)
 
 Set Printing Implicit.
@@ -1583,15 +1663,54 @@ Check @ceval_example2.
     which you can reverse-engineer to discover the program you should
     write.  The proof of that theorem will be somewhat lengthy. *)
 
-Definition pup_to_n : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition pup_to_n : com :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  <{
+    Y := 0;
+    while X > 0 do
+      Y := Y + X;
+      X := X - 1
+      end
+  }>.
+
+Theorem pup_to_2_ceval':
+  (X !-> 2) =[
+    pup_to_n
+  ]=> (X !-> 0 ; Y !-> 3 ; X !-> 1 ; Y !-> 2 ; Y !-> 0 ; X !-> 2).
+Proof.
+  eapply E_Seq.
+  + apply E_Asgn. simpl. reflexivity.
+  + eapply E_WhileTrue.
+    - simpl. reflexivity.
+    - eapply E_Seq.
+      -- apply E_Asgn. simpl. reflexivity.
+      -- apply E_Asgn. simpl. reflexivity.
+    - eapply E_WhileTrue.
+      -- simpl. reflexivity.
+      -- eapply E_Seq; apply E_Asgn; simpl; reflexivity.
+      -- apply E_WhileFalse. simpl. reflexivity.
+Qed.
 
 Theorem pup_to_2_ceval :
   (X !-> 2) =[
     pup_to_n
   ]=> (X !-> 0 ; Y !-> 3 ; X !-> 1 ; Y !-> 2 ; Y !-> 0 ; X !-> 2).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  apply E_Seq with (Y !-> 0 ; X !-> 2).
+  + apply E_Asgn. simpl. reflexivity.
+  + apply E_WhileTrue with (X !-> 1 ; Y !-> 2 ; Y !-> 0 ; X !-> 2). 
+    - simpl. reflexivity.
+    - apply E_Seq with (Y !-> 2 ; Y !-> 0 ; X !-> 2).
+      -- apply E_Asgn. simpl. reflexivity.
+      -- apply E_Asgn. simpl. reflexivity.
+    - apply E_WhileTrue with (X !-> 0 ; Y !-> 3 ; X !-> 1 ; Y !-> 2 ; Y !-> 0 ; X !-> 2).
+      -- simpl. reflexivity.
+      -- apply E_Seq with (Y !-> 3 ; X !-> 1 ; Y !-> 2 ; Y !-> 0 ; X !-> 2).
+         --- apply E_Asgn. simpl. reflexivity.
+         --- apply E_Asgn. simpl. reflexivity.
+      -- apply E_WhileFalse. simpl. reflexivity.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1686,7 +1805,11 @@ Proof.
       contradictory and so can be solved in one step with
       [discriminate]. *)
 
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  induction contra; try discriminate.
+  + inversion Heqloopdef. rewrite H1 in H. simpl in H. discriminate.
+  + apply IHcontra2 in Heqloopdef. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (no_whiles_eqv)
@@ -1714,12 +1837,36 @@ Fixpoint no_whiles (c : com) : bool :=
 
 Inductive no_whilesR: com -> Prop :=
  (* FILL IN HERE *)
-.
+  | NoWhile_Skip : no_whilesR <{ skip }>
+  | NoWhile_Asgn x y : no_whilesR <{ x := y }>
+  | NoWhile_Seq c1 c2 (H1: no_whilesR c1) (H2: no_whilesR c2) : no_whilesR <{ c1; c2 }>
+  | NoWHile_If b c1 c2 (H1: no_whilesR c1) (H2: no_whilesR c2) : no_whilesR <{ if b then c1 else c2 end }>.
 
 Theorem no_whiles_eqv:
   forall c, no_whiles c = true <-> no_whilesR c.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  split.
+  + intros. induction c.
+    - constructor.
+    - constructor.
+    - constructor. 
+      -- simpl in H. Search (_ && _ = true). apply andb_true_iff in H. destruct H as [Left Right].
+         apply IHc1 in Left. apply IHc2 in Right. assumption.
+      -- simpl in H. Search (_ && _ = true). apply andb_true_iff in H. destruct H as [Left Right].
+         apply IHc1 in Left. apply IHc2 in Right. assumption.
+    - constructor.  
+      -- simpl in H. apply andb_true_iff in H. destruct H as [Left Right].
+         apply IHc1 in Left. apply IHc2 in Right. assumption.
+      -- simpl in H. apply andb_true_iff in H. destruct H as [Left Right].
+        apply IHc1 in Left. apply IHc2 in Right. assumption.
+    - discriminate.
+  + intros. induction H; try constructor.
+    - simpl. rewrite IHno_whilesR1. rewrite IHno_whilesR2. reflexivity.
+    - simpl. rewrite IHno_whilesR1. rewrite IHno_whilesR2. reflexivity.
+Qed.
+
+      
 (** [] *)
 
 (** **** Exercise: 4 stars, standard (no_whiles_terminating)
@@ -1798,10 +1945,16 @@ Inductive sinstr : Type :=
     But for sake of later exercises, it would be best to skip the
     offending instruction and continue with the next one.  *)
 
-Fixpoint s_execute (st : state) (stack : list nat)
-                   (prog : list sinstr)
-                 : list nat
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint s_execute (st : state) (stack : list nat) (prog : list sinstr) : list nat :=
+match prog, stack with
+    | [], _ => stack
+    | SPush n :: rest_of_prog, _ => s_execute st (n :: stack) rest_of_prog
+    | SLoad x :: rest_of_prog, _ => s_execute st ((st x) :: stack) rest_of_prog
+    | SPlus :: rest_of_prog, n2 :: n1 :: rest_stack => s_execute st ((n1 + n2) :: rest_stack) rest_of_prog
+    | SMinus :: rest_of_prog, n2 :: n1 :: rest_stack => s_execute st ((n1 - n2) :: rest_stack) rest_of_prog
+    | SMult :: rest_of_prog, n2 :: n1 :: rest_stack => s_execute st ((n1 * n2) :: rest_stack) rest_of_prog
+    | _ :: rest_of_prog, _ => s_execute st stack rest_of_prog
+end.
 
 Check s_execute.
 
@@ -1809,20 +1962,29 @@ Example s_execute1 :
      s_execute empty_st []
        [SPush 5; SPush 3; SPush 1; SMinus]
    = [2; 5].
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. simpl. reflexivity. Qed.
 
 Example s_execute2 :
      s_execute (X !-> 3) [3;4]
        [SPush 4; SLoad X; SMult; SPlus]
    = [15; 4].
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. simpl. reflexivity. Qed.
 
 (** Next, write a function that compiles an [aexp] into a stack
     machine program. The effect of running the program should be the
     same as pushing the value of the expression on the stack. *)
 
-Fixpoint s_compile (e : aexp) : list sinstr
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint s_compile (e : aexp) : list sinstr :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match e with 
+  | ANum n => [SPush n]
+  | AId n => [SLoad n]
+  | <{e1 + e2}> => (s_compile e1) ++ (s_compile e2) ++ [SPlus]
+  | <{e1 - e2}> => (s_compile e1) ++ (s_compile e2) ++ [SMinus]
+  | <{e1 * e2}> => (s_compile e1) ++ (s_compile e2) ++ [SMult]
+  end.
 
 (** After you've defined [s_compile], prove the following to test
     that it works. *)
@@ -1830,7 +1992,8 @@ Fixpoint s_compile (e : aexp) : list sinstr
 Example s_compile1 :
   s_compile <{ X - (2 * Y) }>
   = [SLoad X; SPush 2; SLoad Y; SMult; SMinus].
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. simpl. reflexivity. Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (execute_app) *)
@@ -1843,7 +2006,11 @@ Example s_compile1 :
 Theorem execute_app : forall st p1 p2 stack,
   s_execute st stack (p1 ++ p2) = s_execute st (s_execute st stack p1) p2.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros stt. induction p1.
+  + intros. simpl. reflexivity.
+  + intros. destruct a; try (simpl; assumption); try (simpl; apply IHp1); 
+    try (destruct stack; [ | destruct stack]; simpl; apply IHp1).
+Qed.        
 
 (** [] *)
 
@@ -1857,14 +2024,19 @@ Proof.
 Lemma s_compile_correct_aux : forall st e stack,
   s_execute st stack (s_compile e) = aeval st e :: stack.
 Proof.
-  (* FILL IN HERE *) Admitted.
-
+  intros st. induction e; intros; simpl;
+    try (rewrite execute_app; rewrite IHe1; 
+          rewrite execute_app; rewrite IHe2);
+    reflexivity.
+  Qed.
 (** The main theorem should be a very easy corollary of that lemma. *)
 
 Theorem s_compile_correct : forall (st : state) (e : aexp),
   s_execute st [] (s_compile e) = [ aeval st e ].
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. apply s_compile_correct_aux.
+Qed.
 
 (** [] *)
 
@@ -2006,11 +2178,46 @@ Reserved Notation "st '=[' c ']=>' st' '/' s"
 (** Based on the above description, complete the definition of the
     [ceval] relation. *)
 
-Inductive ceval : com -> state -> result -> state -> Prop :=
-  | E_Skip : forall st,
-      st =[ CSkip ]=> st / SContinue
-  (* FILL IN HERE *)
+Inductive ceval   : com -> state -> result -> state -> Prop :=
+  | E_Skip        :   forall st, st =[ CSkip ]=> st / SContinue
 
+  | E_Break : forall st, st =[ break ]=> st / SBreak
+    
+  | E_Asgn        : forall st a n x, 
+                     aeval st a = n -> st =[x := a]=> (x !-> n ; st) / SContinue
+
+  | E_SeqCont     : forall c1 c2 st st' st'' s, 
+                      st =[ c1 ]=> st' / SContinue -> st' =[ c2 ]=> st'' / s
+                    -> st =[ c1; c2 ]=> st'' / s
+  
+  | E_SeqBreak    : forall c1 c2 st st',
+                      st =[ c1 ]=> st' / SBreak
+                    -> st =[ c1; c2 ]=> st' / SBreak
+          
+  | E_IfTrue      : forall st st' b c1 c2 s, 
+                    beval st b = true -> st =[ c1 ]=> st' / s 
+                      -> st =[ if b then c1 else c2 end ]=> st' / s
+                
+  | E_IfFalse     : forall st st' b c1 c2 s,
+                    beval st b = false -> st =[ c2 ]=> st' / s
+                      -> st =[ if b then c1 else c2 end ]=> st' / s
+                
+  | E_WhileFalse  : forall b st c, 
+                      beval st b = false 
+                       -> st =[ while b do c end ]=> st / SContinue
+    
+  | E_WhileTrueCont : forall st st' st'' b c s, 
+                        beval st b = true 
+                          -> st =[ c ]=> st' / SContinue
+                          -> st' =[ while b do c end ]=> st'' / s
+                          -> st  =[ while b do c end ]=> st'' / s
+
+
+  | E_WhileTrueBreak : forall st st' b c,
+                          beval st b = true
+                          -> st =[ c ]=> st' / SBreak
+                          -> st =[ while b do c end ]=> st' / SContinue
+  (* FILL IN HERE *)
   where "st '=[' c ']=>' st' '/' s" := (ceval c st s st').
 
 (** Now prove the following properties of your definition of [ceval]: *)
@@ -2019,33 +2226,46 @@ Theorem break_ignore : forall c st st' s,
      st =[ break; c ]=> st' / s ->
      st = st'.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. inversion H.
+  + inversion H2.
+  + inversion H5. auto.
+Qed. 
 
 Theorem while_continue : forall b c st st' s,
   st =[ while b do c end ]=> st' / s ->
   s = SContinue.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. remember <{ while b do c end }> as loopd eqn:Heqloopd.
+  induction H; try auto; try inversion Heqloopd.
+Qed.
 
 Theorem while_stops_on_break : forall b c st st',
   beval st b = true ->
   st =[ c ]=> st' / SBreak ->
   st =[ while b do c end ]=> st' / SContinue.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros b c st st' H1 H2. constructor; assumption.
+Qed.
 
 Theorem seq_continue : forall c1 c2 st st' st'',
   st =[ c1 ]=> st' / SContinue ->
   st' =[ c2 ]=> st'' / SContinue ->
   st =[ c1 ; c2 ]=> st'' / SContinue.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. rename H into H1. rename H0 into H2. apply E_SeqCont with st'; auto.
+Qed.
 
 Theorem seq_stops_on_break : forall c1 c2 st st',
   st =[ c1 ]=> st' / SBreak ->
   st =[ c1 ; c2 ]=> st' / SBreak.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. apply E_SeqBreak. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, advanced, optional (while_break_true) *)
@@ -2054,7 +2274,12 @@ Theorem while_break_true : forall b c st st',
   beval st' b = true ->
   exists st'', st'' =[ c ]=> st' / SBreak.
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  intros b c st st' H1 H2. remember <{ while b do c end }> as loopdef eqn:Heqloopdef.
+  induction H1; try inversion Heqloopdef; try auto.
+  + subst. rewrite H in H2. inversion H2.
+  + subst. exists st; auto.
+Qed.
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced, optional (ceval_deterministic) *)
@@ -2063,8 +2288,35 @@ Theorem ceval_deterministic: forall (c:com) st st1 st2 s1 s2,
      st =[ c ]=> st2 / s2 ->
      st1 = st2 /\ s1 = s2.
 Proof.
-  (* FILL IN HERE *) Admitted.
-
+  (* FILL IN HERE *) 
+  intros. generalize dependent s1. generalize dependent st1.
+  induction H0; intros.
+  + inversion H. auto.
+  + inversion H. auto.
+  + inversion H0. subst. auto.
+  + apply IHceval2. inversion H.
+    - subst. specialize IHceval1 with st'0 SContinue. destruct IHceval1.
+      -- auto.
+      -- subst. auto.
+    - subst. apply IHceval1 in H5. destruct H5. discriminate.
+  + apply IHceval. inversion H; subst; auto.
+      apply IHceval in H0. apply IHceval in H3. destruct H3. discriminate.
+  + apply IHceval. inversion H1; subst; auto.
+      apply IHceval in H0. rewrite H8 in H. inversion H.
+  + apply IHceval. inversion H1; subst; auto.
+      rewrite H8 in H. inversion H.
+  + inversion H0; subst; auto; split; rewrite H in H3; inversion H3.
+  + inversion H0; subst.
+    - rewrite H in H6. inversion H6.
+    - apply IHceval2. apply IHceval2 in H0_0. apply IHceval1 in H0_. apply IHceval1 in H4.
+      destruct H4. rewrite <- H1. assumption.
+    - apply IHceval2. apply IHceval2 in H0_0. apply IHceval1 in H0_. apply IHceval1 in H7.
+      destruct H7. inversion H2.
+  + inversion H1; subst.
+    - rewrite H in H7. inversion H7.
+    - apply IHceval in H5. destruct H5. inversion H3. 
+    - split; auto. apply IHceval in H8. destruct H8. assumption.
+Qed.
 (** [] *)
 End BreakImp.
 

@@ -207,13 +207,21 @@ Proof. reflexivity. Qed.
    [X] (inclusive -- i.e., [1 + 2 + ... + X]) in the variable [Y].  Make
    sure your solution satisfies the test that follows. *)
 
-Definition pup_to_n : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition pup_to_n : com :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  <{
+    Y := 0;
+    while (X > 0) do 
+      Y := Y + X;
+      X := X - 1
+      end
+  }>.
 
 Example pup_to_n_1 :
   test_ceval (X !-> 5) pup_to_n
   = Some (0, 15, 0).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof. reflexivity. Qed.
 (*
 Proof. reflexivity. Qed.
 *)
@@ -225,6 +233,16 @@ Proof. reflexivity. Qed.
     sets [Z] to [1] otherwise.  Use [test_ceval] to test your
     program. *)
 
+Definition peven : com :=
+  <{
+    while X > 1 do
+      X := X - 2
+    end;
+    Z := X
+  }>.
+Example peven_test :
+  test_ceval (X !-> 16) peven = Some (0, 0, 0).
+Proof. reflexivity. Qed.
 (* FILL IN HERE
 
     [] *)
@@ -360,7 +378,39 @@ Theorem ceval__ceval_step: forall c st st',
 Proof.
   intros c st st' Hce.
   induction Hce.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  + exists 1. simpl. trivial.
+  + exists 1. simpl. rewrite H. trivial.
+  + destruct IHHce1 as [i1 H1]. destruct IHHce2 as [i2 H2]. 
+    exists (i1 + i2). destruct i1.
+      - inversion H1.
+      - destruct i2.
+        -- inversion H2.
+        -- simpl. assert (H_le_1 : S i1 <= i1 + S i2). { lia. }
+                  assert (step_more_1 := ceval_step_more (S i1) (i1 + S i2) st st' c1 H_le_1 H1). 
+                  rewrite step_more_1. 
+                  assert (H_le_2 : S i2 <= i1 + S i2). { lia. }
+                  assert (HELPER := ceval_step_more (S i2) (i1 + (S i2)) st' st'' c2 H_le_2 H2).
+                  assumption. (* Ouch! *)
+  + (* 4 more to go :( *)
+    destruct IHHce as [i H2]. rename H into H1. exists (S i). simpl. rewrite H1. assumption.
+  + destruct IHHce as [i H2]. rename H into H1. exists (S i). simpl. rewrite H1. assumption.
+  + exists 1. simpl. rewrite H. trivial.
+  +  (* Last one :) *)
+    destruct IHHce1 as [i1 H1]. destruct IHHce2 as [i2 H2].
+    exists (i1 + i2). destruct i1.
+      - inversion H1.
+      - destruct i2.
+        -- inversion H2.
+        -- simpl. rewrite H. 
+           assert (H_le_1 : (S i1) <= (i1 + S i2)). { lia. }
+           assert (step_more_1 := ceval_step_more (S i1) (i1 + (S i2)) st st' c H_le_1 H1).
+           rewrite step_more_1.
+           assert (H_le_2 : (S i2) <= (i1 + S i2)). { lia. }
+           assert (step_more_2 := ceval_step_more (S i2) (i1 + S i2) st' st'' <{ while b do c end }> H_le_2 H2).
+           assumption.
+Qed.                            
+                    
 (** [] *)
 
 Theorem ceval_and_ceval_step_coincide: forall c st st',
