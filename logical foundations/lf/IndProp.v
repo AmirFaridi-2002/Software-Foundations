@@ -2606,8 +2606,15 @@ Fixpoint count n l :=
 Theorem eqbP_practice : forall n l,
   count n l = 0 -> ~(In n l).
 Proof.
-  intros n l Hcount. induction l as [| m l' IHl'].
-  (* FILL IN HERE *) Admitted.
+  intros n l Hcount. induction l as [ | m l' IHl'].
+  (* FILL IN HERE *) 
+  + unfold not. auto.
+  + unfold not. intros. simpl in Hcount. destruct (eqbP n m).
+    - discriminate Hcount.
+    - simpl in Hcount. apply IHl' in Hcount. simpl in H. destruct H.
+      -- rewrite H in H0. contradiction.
+      -- contradiction.
+Qed. 
 (** [] *)
 
 (** This small example shows reflection giving us a small gain in
@@ -2641,6 +2648,9 @@ Proof.
 
 Inductive nostutter {X:Type} : list X -> Prop :=
  (* FILL IN HERE *)
+  | nil_nostutter : nostutter nil
+  | singleton_nostutter x : nostutter [x]
+  | ind_nostutter (x y : X) (l : list X) (H_diff: ~(x = y)) (IH: nostutter (x :: l)) : nostutter ( y :: x :: l )
 .
 (** Make sure each of these tests succeeds, but feel free to change
     the suggested proof (in comments) if the given one doesn't work
@@ -2653,27 +2663,30 @@ Inductive nostutter {X:Type} : list X -> Prop :=
     example with more basic tactics.)  *)
 
 Example test_nostutter_1: nostutter [3;1;4;1;5;6].
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) Proof. repeat constructor; apply eqb_neq; auto. Qed.
 (*
   Proof. repeat constructor; apply eqb_neq; auto.
   Qed.
 *)
 
 Example test_nostutter_2:  nostutter (@nil nat).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) Proof. repeat constructor; apply eqb_neq; auto. Qed.
 (*
   Proof. repeat constructor; apply eqb_neq; auto.
   Qed.
 *)
 
 Example test_nostutter_3:  nostutter [5].
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) Proof. repeat constructor; apply eqb_neq; auto. Qed.
 (*
   Proof. repeat constructor; auto. Qed.
 *)
 
 Example test_nostutter_4:      not (nostutter [3;1;1;4]).
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+Proof.
+   unfold not. intros. inversion H. subst. inversion IH. subst. contradiction.
+Qed.
 (*
   Proof. intro.
   repeat match goal with
@@ -2717,7 +2730,23 @@ Definition manual_grade_for_nostutter : option (nat*string) := None.
 
 Inductive merge {X:Type} : list X -> list X -> list X -> Prop :=
 (* FILL IN HERE *)
+  | nil_merge : merge nil nil nil
+  | fst_merge (x : X) (l1 l2 l : list X) (H: merge l1 l2 l) : merge (x :: l1) l2 (x :: l)
+  | snd_merge (x : X) (l1 l2 l : list X) (H: merge l1 l2 l) : merge l1 (x :: l2) (x :: l)
 .
+
+Fixpoint All {T : Type} (P : T -> Prop) (l : list T) : Prop :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match l with
+  | nil => True
+  | hd :: tl => P hd /\ All P tl
+end.
+
+Theorem All_cons : forall (X : Set) (x : X) (P : X -> Prop) (l : list X),
+              All P (x :: l) -> P x /\ All P l.
+Proof.
+  intros. cbv in H. auto.
+Qed.
 
 Theorem merge_filter : forall (X : Set) (test: X->bool) (l l1 l2 : list X),
   merge l1 l2 l ->
@@ -2725,7 +2754,12 @@ Theorem merge_filter : forall (X : Set) (test: X->bool) (l l1 l2 : list X),
   All (fun n => test n = false) l2 ->
   filter test l = l1.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros X test l l1 l2 H. induction H.
+  + simpl. trivial.
+  + simpl. intros H1 H2. destruct H1. rewrite H0. assert (TMP := IHmerge H1 H2). rewrite TMP. trivial.
+  + simpl. intros H1 H2. destruct H2. rewrite H0. assert (TMP := IHmerge H1 H2). assumption.
+Qed. 
 
 (* FILL IN HERE *)
 
@@ -2737,6 +2771,10 @@ Proof.
     this: Among all subsequences of [l] with the property that [test]
     evaluates to [true] on all their members, [filter test l] is the
     longest.  Formalize this claim and prove it. *)
+
+
+(* Theorem filter_challenge_2 : forall (X : Set) (test : X -> bool) () *)
+
 
 (* FILL IN HERE
 
@@ -2767,16 +2805,29 @@ Proof.
 
 Inductive pal {X:Type} : list X -> Prop :=
 (* FILL IN HERE *)
+  | pal_nil : pal nil
+  | pal_single (x : X) : pal [x]
+  | pal_induc (x : X) (l : list X) (H : pal l) : pal (x :: l ++ [x]) 
 .
 
 Theorem pal_app_rev : forall (X:Type) (l : list X),
   pal (l ++ (rev l)).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. induction l.
+  + simpl. constructor.
+  + simpl. rewrite app_assoc. apply pal_induc. assumption.
+Qed.
 
 Theorem pal_rev : forall (X:Type) (l: list X) , pal l -> l = rev l.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. induction H.
+  + simpl. trivial.
+  + simpl. trivial.
+  + simpl. rewrite rev_app_distr. rewrite <- app_assoc. rewrite <- IHpal. 
+    simpl. trivial.
+Qed.
 (** [] *)
 
 (** **** Exercise: 5 stars, standard, optional (palindrome_converse)
@@ -2788,10 +2839,35 @@ Proof.
      forall l, l = rev l -> pal l.
 *)
 
+Lemma cons_right_def : forall {X : Type} (l : list X),
+  l = nil \/ exists x L, l = L ++ [x].
+Proof.
+  induction l as [ | hd tl IHl].
+  + left. trivial.
+  + destruct IHl.
+    - right. exists hd, []. simpl. rewrite H. trivial.
+    - right. destruct H as [x [L H]]. rewrite H. exists x, (hd :: L). trivial.
+Qed.  
+
+Lemma rev_cons : forall {X : Type} (x : X) (l : list X),
+  x :: l = rev (x :: l) -> l = rev l.
+Proof.
+  intros. generalize dependent x. induction l.
+  + simpl. intros. trivial.
+  + simpl. intros. simpl in H. simpl in IHl.
+Admitted.
+
 Theorem palindrome_converse: forall {X: Type} (l: list X),
     l = rev l -> pal l.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. induction l.
+  + constructor.
+  + pose proof (cons_right_def l) as conRdef. destruct conRdef as [NIL | NNIL].
+    - rewrite NIL. constructor.
+    - destruct NNIL as [lst [L HL]]. simpl in H.
+Admitted. 
+    
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced, optional (NoDup)
@@ -2800,7 +2876,7 @@ Proof.
     chapter, which asserts that a value [x] appears at least once in a
     list [l]: *)
 
-Module RecallIn.
+Module RecallIn. 
    Fixpoint In (A : Type) (x : A) (l : list A) : Prop :=
      match l with
      | [] => False
@@ -2847,14 +2923,23 @@ Lemma in_split : forall (X:Type) (x:X) (l:list X),
   In x l ->
   exists l1 l2, l = l1 ++ x :: l2.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  induction l. intros.
+  + inversion H.
+  + simpl. intros. destruct H as [xx0 | INxl].
+    - rewrite xx0. simpl. exists nil. simpl. exists l. trivial.
+    - pose proof (IHl INxl). destruct H as [l1 [l2 H]].
+      rewrite H. exists (x0 :: l1), l2. simpl. trivial.
+Qed.  
 
 (** Now define a property [repeats] such that [repeats X l] asserts
     that [l] contains at least one repeated element (of type [X]).  *)
 
 Inductive repeats {X:Type} : list X -> Prop :=
   (* FILL IN HERE *)
-.
+  | fst_repeat (x : X) (l : list X) (H : In x l) : repeats (x :: l)
+  | rep_repeat (x : X) (l : list X) (H : repeats l) : repeats (x :: l).
+
 
 (* Do not modify the following line: *)
 Definition manual_grade_for_check_repeats : option (nat*string) := None.
@@ -2877,8 +2962,21 @@ Theorem pigeonhole_principle: excluded_middle ->
   length l2 < length l1 ->
   repeats l1.
 Proof.
-  intros EM X l1. induction l1 as [|x l1' IHl1'].
-  (* FILL IN HERE *) Admitted.
+  intros EM X l1. induction l1 as [ | hd1 L1 IHl1].
+  (* FILL IN HERE *) 
+  + intros l HIn Hlen. simpl in Hlen. lia.
+  + simpl. intros l HIn Hlen. cbv in EM. pose proof (EM (In hd1 L1)).
+    destruct H as [IN | NOTIN].
+    - apply fst_repeat. assumption.
+    - apply rep_repeat. destruct l.
+      -- simpl in Hlen. unfold lt in Hlen. specialize HIn with hd1. 
+         assert (Inhd1 : In hd1 []). { apply HIn. left. trivial. }
+         contradiction.
+      -- assert (TMP : In hd1 (x :: l)). { apply HIn. left. trivial. }
+         Check in_split. assert (T := in_split X hd1 (x :: l) TMP). clear TMP. rename T into TMP.
+         destruct TMP as [spltL [spltR H]]. assert (TMP := IHl1). 
+Admitted.
+      
 (** [] *)
 
 (* ================================================================= *)
@@ -3023,7 +3121,22 @@ Lemma app_ne : forall (a : ascii) s re0 re1,
   ([ ] =~ re0 /\ a :: s =~ re1) \/
   exists s0 s1, s = s0 ++ s1 /\ a :: s0 =~ re0 /\ s1 =~ re1.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  + intros. apply app_exists in H. destruct H as [A [B [H1 [H2 H3]]]].
+    destruct A as [ | i A].
+    - simpl in H1. left. split.
+      -- assumption.
+      -- rewrite H1. assumption.
+    - right. simpl in H1. exists A, B. injection H1. intros. subst. split. { trivial. }
+      split. { assumption. } assumption.
+  + intros. destruct H.
+    - apply (MApp nil). destruct H. 
+      -- assumption.
+      -- destruct H. assumption.
+    - destruct H as [A [B [H1 [H2 H3]]]].
+      rewrite H1. rewrite Pumping.Helper_7. apply MApp; assumption.
+Qed. 
 (** [] *)
 
 (** [s] matches [Union re0 re1] iff [s] matches [re0] or [s] matches [re1]. *)
@@ -3059,7 +3172,16 @@ Lemma star_ne : forall (a : ascii) s re,
   a :: s =~ Star re <->
   exists s0 s1, s = s0 ++ s1 /\ a :: s0 =~ re /\ s1 =~ Star re.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split.
+  + intros. remember (Star re) as SRE. remember (a :: s) as AS. induction H; try inversion HeqAS; try inversion HeqSRE.
+    subst. rename s1 into A. rename s2 into B. rename H into H1. destruct A as [ | hdA A].
+    - apply IHexp_match2. { trivial. } simpl in H2. assumption.
+    - simpl in HeqAS. injection HeqAS. intros. subst. exists A, B.
+      split. { trivial. } split. { assumption. } assumption.
+    
+  + intros. destruct H as [A [B [H1 [H2 H3]]]]. rewrite H1. rewrite Pumping.Helper_7. apply MStarApp; assumption.
+Qed. 
 (** [] *)
 
 (** The definition of our regex matcher will include two fixpoint
@@ -3073,8 +3195,16 @@ Definition refl_matches_eps m :=
 
     Complete the definition of [match_eps] so that it tests if a given
     regex matches the empty string: *)
-Fixpoint match_eps (re: reg_exp ascii) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint match_eps (re: reg_exp ascii) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match re with
+  | EmptySet => false
+  | EmptyStr => true
+  | Char c => false
+  | App re1 re2 => match_eps re1 && match_eps re2
+  | Union re1 re2 => match_eps re1 || match_eps re2
+  | Star re1 => true
+  end.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, optional (match_eps_refl)
@@ -3082,9 +3212,33 @@ Fixpoint match_eps (re: reg_exp ascii) : bool
     Now, prove that [match_eps] indeed tests if a given regex matches
     the empty string.  (Hint: You'll want to use the reflection lemmas
     [ReflectT] and [ReflectF].) *)
+
+Lemma app_AB_nil : forall {X : Type} (A B : list X), A ++ B = nil -> A = nil /\ B = nil.
+Proof.
+  intros. destruct A; destruct B; try inversion H.
+  split; trivial.
+Qed.
+
 Lemma match_eps_refl : refl_matches_eps match_eps.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold refl_matches_eps. intros. apply iff_reflect. split.
+  + intros. induction re; try constructor; try inversion H.
+    - subst. apply app_AB_nil in H1. destruct H1. subst. apply IHre1 in H3. apply IHre2 in H4.
+      simpl. apply andb_true_iff. split; assumption.
+    - simpl. apply orb_true_iff. subst. apply IHre1 in H2. left. assumption.
+    - simpl. apply orb_true_iff. subst. apply IHre2 in H1. right. assumption.
+  
+  + intros. induction re; try (solve [constructor]); try (solve [inversion H]).
+    - inversion H. apply andb_true_iff in H1. destruct H1. apply IHre1 in H0. apply IHre2 in H1.
+      Search (_ =~ App _ _). apply (MApp nil); assumption.
+    - inversion H. apply orb_true_iff in H1. destruct H1 as [L | R].
+      -- apply MUnionL. apply IHre1 in L. assumption.
+      -- apply MUnionR. apply IHre2 in R. assumption.
+Qed. 
+      
+      
+      
 (** [] *)
 
 (** We'll define other functions that use [match_eps]. However, the
@@ -3111,8 +3265,19 @@ Definition derives d := forall a re, is_der re a (d a re).
     Define [derive] so that it derives strings. One natural
     implementation uses [match_eps] in some cases to determine if key
     regex's match the empty string. *)
-Fixpoint derive (a : ascii) (re : reg_exp ascii) : reg_exp ascii
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint derive (a : ascii) (re : reg_exp ascii) : reg_exp ascii :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match re with
+  | EmptySet => EmptySet
+  | EmptyStr => EmptySet
+  | Char c => if ascii_dec a c then EmptyStr else EmptySet
+  | App re1 re2 => 
+    if match_eps re1 
+      then Union (derive a re2) (App (derive a re1) re2)
+      else App (derive a re1) re2
+  | Union re1 re2 => Union (derive a re1) (derive a re2)
+  | Star re' => App (derive a re') (Star re')
+  end.
 (** [] *)
 
 (** The [derive] function should pass the following tests. Each test
@@ -3125,45 +3290,45 @@ Example d := ascii_of_nat 100.
 
 (** "c" =~ EmptySet: *)
 Example test_der0 : match_eps (derive c (EmptySet)) = false.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+(* FILL IN HERE *) 
 
 (** "c" =~ Char c: *)
 Example test_der1 : match_eps (derive c (Char c)) = true.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+  (* FILL IN HERE *) 
 
 (** "c" =~ Char d: *)
 Example test_der2 : match_eps (derive c (Char d)) = false.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+  (* FILL IN HERE *) 
 
 (** "c" =~ App (Char c) EmptyStr: *)
 Example test_der3 : match_eps (derive c (App (Char c) EmptyStr)) = true.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+  (* FILL IN HERE *) 
 
 (** "c" =~ App EmptyStr (Char c): *)
 Example test_der4 : match_eps (derive c (App EmptyStr (Char c))) = true.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+  (* FILL IN HERE *) 
 
 (** "c" =~ Star c: *)
 Example test_der5 : match_eps (derive c (Star (Char c))) = true.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+  (* FILL IN HERE *) 
 
 (** "cd" =~ App (Char c) (Char d): *)
 Example test_der6 :
   match_eps (derive d (derive c (App (Char c) (Char d)))) = true.
-Proof.
-  (* FILL IN HERE *) Admitted.
+Proof. simpl. reflexivity. Qed.
+  (* FILL IN HERE *) 
 
 (** "cd" =~ App (Char d) (Char c): *)
 Example test_der7 :
   match_eps (derive d (derive c (App (Char d) (Char c)))) = false.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) simpl. reflexivity. Qed.
 
 (** **** Exercise: 4 stars, standard, optional (derive_corr)
 
