@@ -2849,13 +2849,19 @@ Proof.
     - right. destruct H as [x [L H]]. rewrite H. exists x, (hd :: L). trivial.
 Qed.  
 
-Lemma rev_cons : forall {X : Type} (x : X) (l : list X),
-  x :: l = rev (x :: l) -> l = rev l.
+Lemma left_L_right : forall {X : Type} (l : list X),
+  l = nil \/ (exists x, l = [x]) \/ (exists x y L, l = x :: L ++ [y]).
 Proof.
-  intros. generalize dependent x. induction l.
-  + simpl. intros. trivial.
-  + simpl. intros. simpl in H. simpl in IHl.
-Admitted.
+  intros. induction l.
+  + left. trivial.
+  + destruct IHl.
+    - right. left. subst. exists x. trivial.
+    - destruct H.
+      -- destruct H. right. right. rename x into a. rename x0 into b.
+         exists a, b, []. simpl. subst. trivial.
+      -- destruct H as [a [b [L H]]]. right. right. subst. 
+         exists x, b, (a :: L). auto.
+Qed.
 
 Theorem palindrome_converse: forall {X: Type} (l: list X),
     l = rev l -> pal l.
@@ -2863,9 +2869,11 @@ Proof.
   (* FILL IN HERE *) 
   intros. induction l.
   + constructor.
-  + pose proof (cons_right_def l) as conRdef. destruct conRdef as [NIL | NNIL].
-    - rewrite NIL. constructor.
-    - destruct NNIL as [lst [L HL]]. simpl in H.
+  + pose proof (left_L_right l) as l_decom. destruct l_decom.
+    - subst. constructor.
+    - destruct H0. 
+      -- destruct H0. subst. cbv in H. injection H. intros. subst. apply (pal_induc x nil pal_nil).
+      -- destruct H0 as [a [b [L H0]]]. subst. 
 Admitted. 
     
 (** [] *)
@@ -2956,8 +2964,28 @@ Definition manual_grade_for_check_repeats : option (nat*string) := None.
     go through _without_ assuming that [In] is decidable; if you
     manage to do this, you will not need the [excluded_middle]
     hypothesis. *)
+
+Lemma eq__leneq : forall {X : Type} (A B : list X), A = B -> length A = length B.
+Proof.
+  intros. generalize dependent B. induction A.
+  + intros. subst. trivial.
+  + intros. subst. simpl. constructor.
+Qed.
+
+Lemma Random_lemma : forall {X : Type} (L R : list X) (m q : X), 
+      m <> q -> In q (L ++ (m :: R)) -> In q (L ++ R).
+Proof. 
+  induction L.
+  + intros. simpl in H0. destruct H0.
+    ++ simpl. rewrite H0 in H. contradiction.
+    ++ simpl. assumption.
+  + intros. simpl. simpl in H0. destruct H0.
+    ++ left. assumption.
+    ++ right. apply (IHL R m q H H0).
+Qed. 
+
 Theorem pigeonhole_principle: excluded_middle ->
-  forall (X:Type) (l1  l2:list X),
+forall (X:Type) (l1  l2:list X),
   (forall x, In x l1 -> In x l2) ->
   length l2 < length l1 ->
   repeats l1.
@@ -2974,8 +3002,20 @@ Proof.
          contradiction.
       -- assert (TMP : In hd1 (x :: l)). { apply HIn. left. trivial. }
          Check in_split. assert (T := in_split X hd1 (x :: l) TMP). clear TMP. rename T into TMP.
-         destruct TMP as [spltL [spltR H]]. assert (TMP := IHl1). 
-Admitted.
+         destruct TMP as [spltL [spltR H]]. assert (TMP := IHl1 (spltL ++ spltR)). apply TMP.
+         --- intros a INa. pose proof (EM (a = hd1)) as aISx. destruct aISx.
+             ++ subst. apply NOTIN in INa. contradiction.
+             ++ pose proof (HIn a) as HEEEEEELP. assert (In a (x :: l)). { apply HEEEEEELP. right. assumption. }
+                rewrite H in H1. 
+                apply (Random_lemma spltL spltR hd1 a).
+                +++ symmetry. assumption.
+                +++ assumption. 
+         --- rewrite app_length. simpl in HIn. simpl in Hlen. clear TMP.
+             unfold lt. pose proof (eq__leneq (x :: l) (spltL ++ hd1 :: spltR) H) as len_xl_LhdR.
+             simpl in len_xl_LhdR. rewrite app_length in len_xl_LhdR. simpl in len_xl_LhdR. 
+             Search (_ + S _ = S(_ + _)). rewrite PeanoNat.Nat.add_succ_r in len_xl_LhdR.
+             injection len_xl_LhdR. intros. rewrite <- H0. lia. 
+Qed.
       
 (** [] *)
 
