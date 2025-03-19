@@ -183,11 +183,15 @@ Theorem andb_eq_orb :
   forall (b c : bool),
   (andb b c = orb b c) ->
   b = c.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *)
+  intros [][]; simpl; intros; try trivial; try discriminate.
+Qed.
 
 Theorem add_assoc : forall n m p : nat,
     n + (m + p) = (n + m) + p.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+  induction n; intros; simpl; try trivial; f_equal; apply IHn.
+Qed. 
 
 Fixpoint nonzeros (lst : list nat) :=
   match lst with
@@ -198,7 +202,13 @@ Fixpoint nonzeros (lst : list nat) :=
 
 Lemma nonzeros_app : forall lst1 lst2 : list nat,
   nonzeros (lst1 ++ lst2) = (nonzeros lst1) ++ (nonzeros lst2).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+  induction lst1; intros.
+  + reflexivity.
+  + destruct x eqn:E. 
+    -- simpl. apply IHlst1.
+    -- simpl. f_equal. apply IHlst1.
+Qed.
 
 (** [] *)
 
@@ -283,7 +293,9 @@ Qed.
 
 Theorem add_assoc' : forall n m p : nat,
     n + (m + p) = (n + m) + p.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+  induction n; simpl; intros; [ reflexivity | f_equal; apply IHn ].
+Qed.
 
 (** [] *)
 
@@ -352,7 +364,9 @@ Qed.
     Prove that 100 is even. Your proof script should be quite short. *)
 
 Theorem ev100: ev 100.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+  do 50 apply ev_SS. apply ev_0.
+Qed.
 
 (** [] *)
 
@@ -587,7 +601,10 @@ Qed.
 Lemma re_opt_match' : forall T (re: reg_exp T) s,
   s =~ re -> s =~ re_opt re.
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  apply re_opt_match.
+Qed.
+
 (* Do not modify the following line: *)
 Definition manual_grade_for_re_opt : option (nat*string) := None.
 (** [] *)
@@ -713,6 +730,9 @@ Proof.
     assumption.
 Qed.
 
+Example ev_500 : ev 500.
+Proof. do 251 constructor. Qed.
+
 (** Warning: if more than one constructor can apply,
     [constructor] picks the first one, in the order in which they were
     defined in the [Inductive] definition. That might not be the one
@@ -798,6 +818,7 @@ Theorem mult_comm : forall (n m : nat),
     n * m = m * n.
 Proof.
   intros n m. ring.
+  Show Proof.
 Qed.
 
 (* ================================================================= *)
@@ -922,20 +943,20 @@ Qed.
 
 Theorem plus_id_exercise_from_basics : forall n m o : nat,
   n = m -> m = o -> n + m = m + o.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) lia. Qed.
 
 Theorem add_assoc_from_induction : forall n m p : nat,
     n + (m + p) = (n + m) + p.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) lia. Qed.
 
 Theorem S_injective_from_tactics : forall (n m : nat),
   S n = S m ->
   n = m.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) lia. Qed.
 
 Theorem or_distributes_over_and_from_logic : forall P Q R : Prop,
     P \/ (Q /\ R) <-> (P \/ Q) /\ (P \/ R).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) intuition congruence. Qed.
 
 (** [] *)
 
@@ -1134,10 +1155,18 @@ Qed.
     very long proof, and shorten it, rather than starting with
     [re_opt_match']; but, either way can work. *)
 
+Create HintDb regex.
+Hint Constructors exp_match : regex.
+Hint Resolve star_app : regex.
+Hint Rewrite app_nil_r : regex.
+Hint Resolve app_assoc app_nil_r app_nil_l rev_app_distr rev_involutive : regex.
+
 Lemma re_opt_match'' : forall T (re: reg_exp T) s,
   s =~ re -> s =~ re_opt re.
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  apply re_opt_match.
+Qed.
 (* Do not modify the following line: *)
 Definition manual_grade_for_re_opt_match'' : option (nat*string) := None.
 (** [] *)
@@ -1379,7 +1408,9 @@ Qed.
 
 Theorem andb3_exchange :
   forall b c d, andb (andb b c) d = andb (andb b d) c.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+    intros. destructpf b. destructpf c. destructpf d. destructpf d. 
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (andb_true_elim2)
@@ -1401,16 +1432,15 @@ Qed.
     own, improved version of [destructpf]. Use it to prove the
     theorem. *)
 
-(*
-Ltac destructpf' x := ...
-*)
+Ltac destructpf' x := destruct x; simpl; try (intros H; try rewrite H; try discriminate H); try reflexivity.
 
 (** Your one-shot proof should need only [intros] and
     [destructpf']. *)
 
 Theorem andb_true_elim2' : forall b c : bool,
     andb b c = true -> c = true.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+intros b c. destructpf' b. Qed.
 
 (** Double-check that [intros] and your new [destructpf'] still
     suffice to prove this earlier theorem -- i.e., that your improved
@@ -1418,7 +1448,8 @@ Proof. (* FILL IN HERE *) Admitted.
 
 Theorem andb3_exchange' :
   forall b c d, andb (andb b c) d = andb (andb b d) c.
-Proof. (* FILL IN HERE *) Admitted.
+Proof. (* FILL IN HERE *) 
+intros b c d. destructpf' b. destructpf' c; destructpf' d. Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1797,6 +1828,21 @@ Qed.
     and [nor]. *)
 
 (* Ltac nor_intuition := ... *)
+Ltac nor_intuition :=
+  repeat match goal with
+         | [ H : ?P |- ?P ] => exact H
+         | [ |- forall _, _ ] => intro
+         | [ H1 : ?P -> ?Q, H2 : ?P |- _ ] => apply H1 in H2
+         | [ H : _ /\ _ |- _ ] => destruct H
+         | [ |- _ /\ _ ] => split
+         | [ H : ~ ?P |- _ ] => unfold not in H
+         | [ |- ~ ?P ] => unfold not; intros
+         | [ H : _ <-> _ |- _ ] => destruct H
+         | [ |- _ <-> _ ] => split
+         | [ H : nor _ _ |- _ ] => destruct H
+         | [ H1 : ?P, H2 : ~?P |- _ ] => exfalso; apply H2; exact H1
+         | [ |- nor _ _ ] => constructor
+         end.
 
 (** Each of the three theorems below, and many others involving these
     logical connectives, should be provable with just
@@ -1804,15 +1850,15 @@ Qed.
 
 Theorem nor_comm' : forall (P Q : Prop),
     nor P Q <-> nor Q P.
-Proof. (* FILL IN HERE *) Admitted.
+    Proof. (* FILL IN HERE *) nor_intuition. Qed.
 
 Theorem nor_not' : forall (P : Prop),
     nor P P <-> ~P.
-Proof. (* FILL IN HERE *) Admitted.
+    Proof. (* FILL IN HERE *) nor_intuition. Qed.
 
 Theorem nor_not_and' : forall (P Q : Prop),
     nor P Q -> ~ (P /\ Q).
-Proof. (* FILL IN HERE *) Admitted.
+    Proof. (* FILL IN HERE *) nor_intuition. Qed.
 (* Do not modify the following line: *)
 Definition manual_grade_for_nor_intuition : option (nat*string) := None.
 (** [] *)
