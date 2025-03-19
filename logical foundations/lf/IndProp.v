@@ -2801,33 +2801,28 @@ Qed.
     - Prove ([pal_rev] that)
 
        forall l, pal l -> l = rev l.
-*)
+*)  
 
 Inductive pal {X:Type} : list X -> Prop :=
 (* FILL IN HERE *)
-  | pal_nil : pal nil
-  | pal_single (x : X) : pal [x]
-  | pal_induc (x : X) (l : list X) (H : pal l) : pal (x :: l ++ [x]) 
 .
+
 
 Theorem pal_app_rev : forall (X:Type) (l : list X),
   pal (l ++ (rev l)).
 Proof.
   (* FILL IN HERE *) 
-  intros. induction l.
-  + simpl. constructor.
-  + simpl. rewrite app_assoc. apply pal_induc. assumption.
-Qed.
+Admitted.
 
 Theorem pal_rev : forall (X:Type) (l: list X) , pal l -> l = rev l.
 Proof.
   (* FILL IN HERE *) 
-  intros. induction H.
+  (* intros. induction H.
   + simpl. trivial.
   + simpl. trivial.
   + simpl. rewrite rev_app_distr. rewrite <- app_assoc. rewrite <- IHpal. 
-    simpl. trivial.
-Qed.
+    simpl. trivial. *)
+Admitted.
 (** [] *)
 
 (** **** Exercise: 5 stars, standard, optional (palindrome_converse)
@@ -2839,43 +2834,13 @@ Qed.
      forall l, l = rev l -> pal l.
 *)
 
-Lemma cons_right_def : forall {X : Type} (l : list X),
-  l = nil \/ exists x L, l = L ++ [x].
-Proof.
-  induction l as [ | hd tl IHl].
-  + left. trivial.
-  + destruct IHl.
-    - right. exists hd, []. simpl. rewrite H. trivial.
-    - right. destruct H as [x [L H]]. rewrite H. exists x, (hd :: L). trivial.
-Qed.  
 
-Lemma left_L_right : forall {X : Type} (l : list X),
-  l = nil \/ (exists x, l = [x]) \/ (exists x y L, l = x :: L ++ [y]).
-Proof.
-  intros. induction l.
-  + left. trivial.
-  + destruct IHl.
-    - right. left. subst. exists x. trivial.
-    - destruct H.
-      -- destruct H. right. right. rename x into a. rename x0 into b.
-         exists a, b, []. simpl. subst. trivial.
-      -- destruct H as [a [b [L H]]]. right. right. subst. 
-         exists x, b, (a :: L). auto.
-Qed.
 
 Theorem palindrome_converse: forall {X: Type} (l: list X),
     l = rev l -> pal l.
 Proof.
   (* FILL IN HERE *) 
-  intros. induction l.
-  + constructor.
-  + pose proof (left_L_right l) as l_decom. destruct l_decom.
-    - subst. constructor.
-    - destruct H0. 
-      -- destruct H0. subst. cbv in H. injection H. intros. subst. apply (pal_induc x nil pal_nil).
-      -- destruct H0 as [a [b [L H0]]]. subst. 
-Admitted. 
-    
+Admitted.    
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced, optional (NoDup)
@@ -3393,7 +3358,9 @@ Proof.
     [Prop]'s naturally using [intro] and [destruct]. *)
 Lemma derive_corr : derives derive.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold derives. unfold is_der.
+Admitted.
 (** [] *)
 
 (** We'll define the regex matcher using [derive]. However, the only
@@ -3410,8 +3377,12 @@ Definition matches_regex m : Prop :=
 
     Complete the definition of [regex_match] so that it matches
     regexes. *)
-Fixpoint regex_match (s : string) (re : reg_exp ascii) : bool
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint regex_match (s : string) (re : reg_exp ascii) : bool :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match s with
+  | nil => match_eps re
+  | a :: s' => regex_match s' (derive a re)
+  end.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, optional (regex_match_correct)
@@ -3429,7 +3400,12 @@ Fixpoint regex_match (s : string) (re : reg_exp ascii) : bool
     [s =~ derive x re], and vice versa. *)
 Theorem regex_match_correct : matches_regex regex_match.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold matches_regex. induction s.
+  + simpl. intros. apply match_eps_refl.
+  + simpl. intros. pose proof (IHs (derive x re)) as T. 
+    destruct T; constructor; rewrite (derive_corr x re s); assumption.
+Qed.
 (** [] *)
 
 (* 2025-01-13 16:19 *)
