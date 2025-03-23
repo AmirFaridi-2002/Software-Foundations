@@ -154,7 +154,13 @@ Compute (show 42).
 (** **** Exercise: 1 star, standard (showNatBool)
 
     Write a [Show] instance for pairs of a nat and a bool. *)
-
+#[export] Instance showNatBool : Show (nat * bool) :=
+  {
+    show := fun p => 
+      let (n, b) := p in 
+        "(" ++ show n ++ ", " ++ show b ++ ")"
+  }.
+Compute show (42, true).
 (* FILL IN HERE
 
     [] *)
@@ -165,8 +171,15 @@ Compute (show 42).
 Definition showOne {A : Type} `{Show A} (a : A) : string :=
   "The value is " ++ show a.
 
+Definition showOne_test1 {A : Type} (H : Show A) (a : A) : string :=
+  "The value is " ++ show a.
+
 Compute (showOne true).
 Compute (showOne 42).
+
+
+Compute (showOne_test1 showBool true).
+Compute (showOne_test1 showNat 42).
 
 (** The parameter [`{Show A}] is a _class constraint_, which states
     that the function [showOne] is expected to be applied only to
@@ -197,8 +210,10 @@ Compute (showTwo Red Green).
     What happens if we forget the class constraints in the definitions
     of [showOne] or [showTwo]?  Try deleting them and see what
     happens.
-
     [] *)
+
+Compute (showTwo Red Green).
+
 
 (** Of course, [Show] is not the only interesting typeclass.  There
     are many other situations where it is useful to be able to
@@ -249,6 +264,12 @@ Notation "x =? y" := (eqb x y) (at level 70).
     checking equality makes perfect sense.  Write an [Eq] instance for
     this type. *)
 
+#[export] Instance eqArrowBool : Eq (bool -> bool) :=
+  {
+    eqb := fun (f g : bool -> bool) =>
+      (f true =? g true) && (f false =? g false)
+  }.
+Compute (eqb (fun b => negb b) (fun b => if b then false else true)). 
 (* FILL IN HERE
 
     [] *)
@@ -299,7 +320,34 @@ Fixpoint showListAux {A : Type} (s : A -> string) (l : list A) : string :=
 
     Write an [Eq] instance for lists and [Show] and [Eq] instances for
     the [option] type constructor. *)
+#[export] Instance eqList {A : Type} `{Eq A} : Eq (list A) :=
+  {
+    eqb := fix eqb_list l1 l2 :=
+      match l1, l2 with 
+      | [], [] => true
+      | a :: tl1, b :: tl2 => if (a =? b) then eqb_list tl1 tl1 else false
+      | _, _ => false
+      end
+  }.
 
+#[export] Instance eqOption {A: Type} `{Eq A} : Eq (option A) :=
+{
+  eqb := fun o1 o2 =>
+    match o1, o2 with
+    | None, None => true
+    | Some x, Some y => (x =? y)
+    | _, _ => false
+    end
+}.
+
+#[export] Instance showOption {A : Type} `{Show A} : Show (option A) :=
+{
+  show := fun o => 
+    match o with 
+    | None => "None"
+    | Some x => "Some" ++ show x
+    end
+}.
 (* FILL IN HERE
 
     [] *)

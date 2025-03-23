@@ -35,7 +35,7 @@ Conjecture removeP : forall x l,  ~ (In x (remove x l)).
     the discrepancy between the definition and specification is
     to _test_ it: *)
 
-(* QuickChick removeP. *)
+QuickChick removeP.
 
 (** (Try uncommenting and evaluating the previous line.) *)
 
@@ -74,6 +74,8 @@ Fixpoint insert x l :=
     always yields a list containing [x]."  Make sure QuickChick finds
     a counterexample. *)
 
+Conjecture insertP : forall x l, In x (insert x l).
+QuickChick insertP.
 (* FILL IN HERE
 
     [] *)
@@ -86,6 +88,8 @@ Fixpoint insert x l :=
     inserting [x] into [l]" (i.e., [insert] preserves all the elements
     already in [l]). Make sure QuickChick finds a counterexample. *)
 
+Conjecture insertP2 : forall x y l, (In y l) -> In y (insert x l).
+QuickChick insertP2.
 (* FILL IN HERE
 
     [] *)
