@@ -417,6 +417,8 @@ Check Ord.
 Definition max {A: Type} `{Eq A} `{Ord A} (x y : A) : A :=
   if le x y then y else x.
 
+Compute max 3 4.
+
 (** **** Exercise: 1 star, standard (missingConstraintAgain)
 
     What does Coq say if the [Ord] class constraint is left out of the
@@ -427,6 +429,25 @@ Definition max {A: Type} `{Eq A} `{Ord A} (x y : A) : A :=
 (** **** Exercise: 3 stars, standard (ordMisc)
 
     Define [Ord] instances for options and pairs. *)
+  
+#[export] Instance optOrd {A : Type} `{Ord A} : Ord (option A) :=
+{
+  le := fun o1 o2 =>
+    match o1, o2 with
+    | None, None => true
+    | None, Some _ => true
+    | Some _, None => false
+    | Some x, Some y => (x <=? y)
+    end
+}.
+
+#[export] Instance pairOrd {A B : Type} `{Ord A} `{Ord B} : Ord (A * B) :=
+{
+  le := fun p q => 
+    let (a,b) := p in
+    let (c,d) := q in
+      andb (a <=? c) (b <=? d)
+}.
 
 (* FILL IN HERE
 
@@ -436,13 +457,24 @@ Definition max {A: Type} `{Eq A} `{Ord A} (x y : A) : A :=
 
     For a little more practice, define an [Ord] instance for lists. *)
 
-(* FILL IN HERE
+#[export] Instance listOrd {A : Type} `{Ord A} : Ord (list A) :=
+{
+  le := fix le_list l1 l2 :=
+    match l1, l2 with
+    | [], [] => true
+    | [], _ => false
+    | _, [] => false
+    | a :: X, b :: Y => if (a <=? b) then le_list X Y else false
+    end
+}.
 
-    [] *)
+
+(*   [] *)
 
 (* ################################################################# *)
 (** * How It Works *)
 
+(* FILL IN HERE *)
 (** Typeclasses in Coq are a powerful tool, but the expressiveness of
     the Coq logic makes it hard to implement sanity checks like
     Haskell's "overlapping instances" detector.
@@ -645,6 +677,7 @@ Record Point :=
       py : nat
     }.
 
+
 (** Internally, this declaration is desugared into a single-field
     inductive type, roughly like this:
 
@@ -789,9 +822,8 @@ Unset Printing Implicit.
     Show" in the output and have a look at the entries for [showNat]
     and [showPair]. *)
 
-(* Print HintDb typeclass_instances.
+Print HintDb typeclass_instances.
 
-    [] *)
 
 (** We can see what's happening during the instance inference process
     if we issue the [Set Typeclasses Debug] command. *)
@@ -1005,9 +1037,24 @@ Defined.
     Give instance declarations showing that, if [P] and [Q] are
     decidable propositions, then so are [~P] and [P\/Q]. *)
 
-(* FILL IN HERE
+#[export] Instance Dec_neg {P} {H : Dec P} : Dec (~P).
+Proof. 
+  constructor. unfold decidable.
+  destruct H as [D]. destruct D.
+  + right. unfold not. intros. auto.
+  + left. unfold not. intros. auto. 
+Defined.
 
-    [] *)
+#[export] Instance Dec_dist {P Q} {H : Dec P} {I : Dec Q} : Dec (P \/ Q).
+Proof.
+  constructor. unfold decidable.
+  destruct H as [D]; destruct D;
+    destruct I as [D]; destruct D; auto;
+      right; intro; destruct H; contradiction.
+Defined.
+(* FILL IN HERE
+   [] *)
+
 
 (** **** Exercise: 4 stars, standard (Dec_All)
 
@@ -1024,6 +1071,15 @@ Fixpoint All {T : Type} (P : T -> Prop) (l : list T) : Prop :=
 (** Create an instance of [Dec] for [All P l], given that [P a] is
     decidable for every [a]. *)
 
+#[export] Instance Dec_All {T : Type} (P : T -> Prop) (l : list T)
+    (H : forall x, Dec (P x)) : Dec (All P l).
+Proof.
+  constructor. unfold decidable. induction l as [ | x xs IH].
+  + left. simpl. apply I.
+  + simpl. specialize H with x. destruct H as [H]. destruct H as [PX | NPX].
+    - destruct IH as [A | B].
+      -- left; auto.
+      --
 (* FILL IN HERE
 
     [] *)
