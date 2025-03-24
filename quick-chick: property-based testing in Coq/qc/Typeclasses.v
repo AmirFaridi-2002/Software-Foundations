@@ -1079,7 +1079,9 @@ Proof.
   + simpl. specialize H with x. destruct H as [H]. destruct H as [PX | NPX].
     - destruct IH as [A | B].
       -- left; auto.
-      --
+      -- right. unfold not. intros. destruct H. contradiction.
+    - right. unfold not. intros. destruct H. contradiction.
+Defined.
 (* FILL IN HERE
 
     [] *)
@@ -1173,6 +1175,7 @@ Open Scope monad_scope.
 (** For example, we can define a monad instance for [option] like
     this: *)
 
+(* TODO : Category Theory?? What exactly is a monad? *)
 #[export] Instance optionMonad : Monad option :=
   {
     ret T x :=

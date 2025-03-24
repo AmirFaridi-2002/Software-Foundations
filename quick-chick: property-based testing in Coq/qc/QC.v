@@ -44,7 +44,7 @@ Check returnGen.
 
      ===> [42, 42, 42, 42, 42, 42, 42, 42, 42, 42, 42]
 *)
-
+Sample (returnGen 42).
 (** Next, given a random generator for [A] and a _function_ [f] taking
     an [A] and yielding a random generator for [B], we can plumb the
     two together into a generator for [B] that works by internally
@@ -107,7 +107,7 @@ Print ChoosableFromInterval.
          ...
        }.
 *)
-
+Sample (choose (0, 10)).
 (* Sample (choose (0,10)).
 
      ===> [ 1, 2, 1, 9, 8, 10, 3, 6, 0, 1, 8 ]
@@ -476,10 +476,26 @@ Fixpoint genTreeSized' {A} (sz : nat) (g : G A) : G (Tree A) :=
 
     Write a sized generator for lists, following [genTreeSized']. *)
 
+Fixpoint genListSized {A} (sz : nat) (g : G A) : G (list A) :=
+  match sz with
+  | 0 => ret []
+  | S sz' => 
+        freq [(1, ret []);
+                (sz, liftM2 cons g (genListSized sz' g))
+                ]
+  end.
+
 (* FILL IN HERE
 
     [] *)
 
+Definition genColorOption : G (option color) :=
+  freq [ (2, ret None) ;
+         (9, ret (Some Red)) ;
+         (3, ret (Some Green)) ;
+         (3, ret (Some Blue)) ;
+         (3, ret (Some Yellow))
+       ].
 (** **** Exercise: 3 stars, standard (genColorOption)
 
     Write a custom generator for values of type [option color].  Make
@@ -502,7 +518,7 @@ Fixpoint mirror {A : Type} (t : Tree A) : Tree A :=
     | Leaf => Leaf
     | Node x l r => Node x (mirror r) (mirror l)
   end.
-
+(* TODO: Continue from here. *)
 (** To formulate a property about [mirror], we need a structural
     equality test on trees.  We can obtain that with minimal effort
     using the [Dec] typeclass and the [dec_eq] tactic. *)
@@ -704,11 +720,9 @@ Definition isRed c :=
 
 (** Now back to a more realistic example. What about [mirrorP]? *)
 
-(*
-Sample (CheckerPlayground3.forAll
+(*  Sample (CheckerPlayground3.forAll
           (genTreeSized' 3 (choose(0,3)))
-          mirrorP).
-*)
+          mirrorP).*)
 (**
 
      ===>
@@ -724,11 +738,10 @@ Sample (CheckerPlayground3.forAll
 
 Definition faultyMirrorP (t : Tree nat) := (mirror t) = t ?.
 
-(*
-Sample (CheckerPlayground3.forAll
-          (genTreeSized' 3 (choose(0,3)))
-          faultyMirrorP).
-*)
+(**)
+(*Sample (CheckerPlayground3.forAll*)
+(*          (genTreeSized' 3 (choose(0,3)))*)
+(*          faultyMirrorP).*)
 (**
 
      ===>
