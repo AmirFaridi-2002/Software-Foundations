@@ -2805,24 +2805,29 @@ Qed.
 
 Inductive pal {X:Type} : list X -> Prop :=
 (* FILL IN HERE *)
-.
+  | pal_nil : pal nil
+  | pal_sin x : pal [x]
+  | pal_step x l (H : pal l) : pal (x :: l ++ [x]).
 
 
 Theorem pal_app_rev : forall (X:Type) (l : list X),
   pal (l ++ (rev l)).
 Proof.
   (* FILL IN HERE *) 
-Admitted.
+  intros. induction l.
+  + simpl. constructor.
+  + simpl. rewrite app_assoc. constructor. assumption.
+Qed.
 
 Theorem pal_rev : forall (X:Type) (l: list X) , pal l -> l = rev l.
 Proof.
   (* FILL IN HERE *) 
-  (* intros. induction H.
+   intros. induction H.
   + simpl. trivial.
   + simpl. trivial.
   + simpl. rewrite rev_app_distr. rewrite <- app_assoc. rewrite <- IHpal. 
-    simpl. trivial. *)
-Admitted.
+    simpl. trivial. 
+Qed.
 (** [] *)
 
 (** **** Exercise: 5 stars, standard, optional (palindrome_converse)
@@ -2840,7 +2845,35 @@ Theorem palindrome_converse: forall {X: Type} (l: list X),
     l = rev l -> pal l.
 Proof.
   (* FILL IN HERE *) 
-Admitted.    
+  intros X.
+  assert (rev_length: forall (l: list X), length (rev l) = length l).
+  {
+    intros l. induction l as [| n l' IHl'].
+    - reflexivity.
+    - simpl. rewrite -> app_length.
+      simpl. rewrite -> IHl'. rewrite add_comm.
+      reflexivity.
+  }
+  assert (lemma: forall (n: nat) (l: list X), length l <= n -> l = rev l -> pal l).
+  {
+    induction n.
+    - intros l Hn _. destruct l. apply pal_nil. inversion Hn.
+    - destruct l.
+      + intros _ _. apply pal_nil.
+      + intros Hlen Hrev. destruct (rev l) as [| x' l'] eqn:H'.
+        * destruct l. apply pal_sin. apply f_equal with (f:=rev) in H'. rewrite rev_involutive in H'. discriminate.
+        * simpl in Hrev. rewrite H' in Hrev. rewrite Hrev. injection Hrev as H0 H. destruct H0. constructor.
+          apply f_equal with (f:=rev) in H. rewrite rev_app_distr in H. simpl in H. rewrite H' in H. injection H as H.
+          apply f_equal with (f:=length) in H'. simpl in H'.
+          simpl in Hlen. apply Sn_le_Sm__n_le_m in Hlen.
+          rewrite rev_length in H'.
+          assert (Hlen': length l' <= n).
+          { apply Sn_le_Sm__n_le_m. rewrite <- H'. apply le_S. apply Hlen. }
+          apply (IHn l' Hlen' H).
+  }
+  intros l.
+  apply (lemma (length l) l). apply le_n.
+Qed.   
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced, optional (NoDup)
@@ -3356,11 +3389,83 @@ Proof.
     regex's (e.g., [s =~ re0 \/ s =~ re1]) using lemmas given above
     that are logical equivalences. You can then reason about these
     [Prop]'s naturally using [intro] and [destruct]. *)
+Lemma cons_app : forall {X : Type} (x : X) (l1 l2 : list X),
+  x :: l1 ++ l2 = (x :: l1) ++ l2.
+Proof.
+  simpl. reflexivity.
+Qed.  
+
+
 Lemma derive_corr : derives derive.
 Proof.
   (* FILL IN HERE *) 
-  unfold derives. unfold is_der.
-Admitted.
+   unfold derives. unfold is_der. intros a re s. split.
+  - intros H. remember (a :: s). generalize dependent s. induction H.
+    + intros s contra. discriminate contra.
+    + intros s H1. injection H1 as H2 H3. rewrite H2. simpl.
+      destruct (ascii_dec a a) as [H4 | H4]. 
+      * apply empty_matches_eps. symmetry. apply H3.
+      * exfalso. apply H4. reflexivity.
+    + intros s H1. simpl. destruct (match_eps re1) eqn: Hre1.
+      * destruct s1 as [| a1 s1']. {
+        simpl in H1. apply MUnionL.
+        apply IHexp_match2. apply H1.
+      } {
+        injection H1 as H2 H3. rewrite <- H3. apply MUnionR.
+        apply MApp. apply IHexp_match1. rewrite H2. reflexivity.
+        apply H0.
+      }
+      * destruct s1 as [| a1 s1']. {
+        destruct (match_eps_refl re1). discriminate Hre1.
+        exfalso. apply H2. apply H.
+      } {
+        simpl in H1. injection H1 as H2 H3.
+        rewrite <- H3. apply MApp. apply IHexp_match1.
+        rewrite H2. reflexivity. apply H0.
+      }
+    + intros s H1. simpl. apply MUnionL. apply IHexp_match. apply H1.
+    + intros s H1. simpl. apply MUnionR. apply IHexp_match. apply H1.
+    + intros s contra. discriminate contra.
+    + intros s H1. destruct s1 as [| a1 s1'].
+      * simpl in H1. apply IHexp_match2. apply H1.
+      * simpl in H1. injection H1 as H2 H3. simpl. rewrite <- H3.
+        apply MApp. apply IHexp_match1. rewrite H2. reflexivity.
+        apply H0.
+  - generalize dependent s. induction re.
+    + simpl. intros s contra. exfalso. 
+      apply (null_matches_none s). apply contra.
+    + simpl. intros s contra. exfalso.
+      apply (null_matches_none s). apply contra.
+    + simpl. destruct (ascii_dec a t) as [H1 | H1].
+      * intros s H2. apply empty_matches_eps in H2.
+        rewrite H2. rewrite H1. apply MChar.
+      * intros s contra. exfalso.
+        apply (null_matches_none s). apply contra.
+    + simpl. destruct (match_eps re1) eqn:H1.
+      * intros s H2. apply union_disj in H2. destruct H2 as [H2 | H2].
+        { 
+          destruct (match_eps_refl re1) as [H3 | H3]. 
+          - assert (H4: a :: s = [] ++ a :: s). simpl. reflexivity.
+            rewrite H4. apply MApp. apply H3. apply IHre2. apply H2.
+          - discriminate H1. 
+        }
+        {
+          rewrite app_exists in H2.
+          destruct H2 as [s1 [s2 [H3 [H4 H5]]]].
+          rewrite H3. rewrite cons_app. apply MApp.
+          apply IHre1. apply H4. apply H5.
+        }
+      * intros s H2. rewrite app_exists in H2.
+        destruct H2 as [s1 [s2 [H3 [H4 H5]]]]. rewrite H3.
+        rewrite cons_app. apply MApp. apply IHre1. apply H4. apply H5.
+    + simpl. intros s H1. apply union_disj in H1.
+      destruct H1 as [H2 | H2].
+      * apply MUnionL. apply IHre1. apply H2.
+      * apply MUnionR. apply IHre2. apply H2.
+    + simpl. intros s H1. apply app_exists in H1.
+      destruct H1 as [s1 [s2 [H2 [H3 H4]]]]. rewrite H2.
+      rewrite cons_app. apply MStarApp. apply IHre. apply H3. apply H4.
+Qed.
 (** [] *)
 
 (** We'll define the regex matcher using [derive]. However, the only

@@ -1179,6 +1179,32 @@ Definition manual_grade_for_re_opt_match'' : option (nat*string) := None.
 
 Import Pumping.
 
+
+
+Lemma Helper_1 : forall a b c d, a + b <= c + d -> a <= c \/ b <= d.
+Proof. intros. lia. Qed.
+
+Lemma Helper_2 : forall n, n <= 0 -> n = 0.
+Proof. intros. lia. Qed.
+
+Lemma Helper_3 : forall T s (re : reg_exp T), s =~ re -> s =~ Star re.
+Proof. intros. apply MStar1. assumption. Qed.
+
+Lemma Helper_4 : forall a b, a <= b \/ a > b. 
+Proof. intros. lia. Qed.
+
+Lemma Helper_5 : forall a b, a < b \/ b <= a.
+Proof. intros. lia. Qed.
+
+Lemma Helper_6 : forall a b, a < b -> a <= b.
+Proof. intros. lia. Qed.
+
+Lemma Helper_7 : forall T (l1 l2 : list T) (x : T), 
+                  x :: l1 ++ l2 = (x :: l1) ++ l2.
+Proof. intros. induction l2; simpl; trivial. Qed.
+
+
+
 Lemma weak_pumping : forall T (re : reg_exp T) s,
     s =~ re ->
     pumping_constant re <= length s ->
@@ -1188,7 +1214,78 @@ Lemma weak_pumping : forall T (re : reg_exp T) s,
         forall m, s1 ++ napp m s2 ++ s3 =~ re.
 
 Proof.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) 
+  
+  intros T re s Hmatch.
+  induction Hmatch
+    as [ | x | s1 re1 s2 re2 Hmatch1 IH1 Hmatch2 IH2
+       | s1 re1 re2 Hmatch IH | s2 re1 re2 Hmatch IH
+       | re | s1 s2 re Hmatch1 IH1 Hmatch2 IH2 ].
+
+  + (* MEmpty *)
+    simpl. intros contra. inversion contra.
+
+  + (* MChar *)
+    simpl. intros contra. inversion contra. inversion H0. 
+
+  + (* MApp *) 
+    simpl. intros. rewrite app_length in H. 
+    assert (split_sum := Helper_1 
+            (pumping_constant re1) 
+            (pumping_constant re2) 
+            (length s1) (length s2)).
+            apply split_sum in H. destruct H as [re1_le_s1 | re2_le_s2].
+    - apply IH1 in re1_le_s1. destruct re1_le_s1 as [x H]. destruct H as [y H]. destruct H as [z H].
+      rename s1 into A. rename s2 into B. destruct H as [EQ_A H]. destruct H as [len_y H].
+      exists x, y, (z ++ B). rewrite EQ_A. split. { do 2 rewrite <- app_assoc. trivial. }
+      -- split. { assumption. } intros. do 2 rewrite app_assoc. apply MApp.
+         { rewrite <- app_assoc. apply H. }
+         { assumption. }
+    - apply IH2 in re2_le_s2. destruct re2_le_s2 as [x H]. destruct H as [y H]. destruct H as [z H].
+      rename s1 into A. rename s2 into B. destruct H as [EQ_B H]. destruct H as [len_y H].
+      exists (A ++ x), y, z. rewrite EQ_B. split. { rewrite <- app_assoc. trivial. }
+      -- split. { assumption. } intros. rewrite <- app_assoc. apply MApp. { assumption. } { apply H. }
+  
+  + (* MUnionL *)
+    intros. simpl in H. Search (_ + _ <= _ -> _ <= _ /\ _ <= _).
+    apply plus_le in H. destruct H as [re1_le_s1 re2_le_s2]. rename s1 into A.
+    apply IH in re1_le_s1. rename re1_le_s1 into H. destruct H as [x [y [z H]]].
+    destruct H as [EQ_A [len_y H]]. exists x, y, z.
+    split; try assumption. split; try assumption. intros. apply MUnionL. apply H.
+
+  + (* MUnionR *)
+    intros. simpl in H. Search (_ + _ <= _ -> _ <= _ /\ _ <= _).
+    apply plus_le in H. destruct H as [re1_le_s1 re2_le_s2]. rename s2 into B.
+    apply IH in re2_le_s2. rename re2_le_s2 into H. destruct H as [x [y [z H]]].
+    destruct H as [EQ_B [len_y H]]. exists x, y, z.
+    split; try assumption. split; try assumption. intros. apply MUnionR. apply H.
+
+  + (* MStar0 *)
+    intros. simpl in H. Search (?a <= 0 -> ?a = 0).
+    inversion H. assert (conta := pumping_constant_0_false T re H1). contradiction.
+
+  + (* MStarApp *)
+    intros. rename s1 into A. rename s2 into B. simpl in H. rewrite app_length in H.
+    simpl in IH2. assert (HELP1 := pumping_constant_ge_1 T re). unfold ge in HELP1.
+    assert (HELP2 := le_trans 1 (pumping_constant re) (length A + length B) HELP1 H).
+    assert (HELP3 : length A <> 0 \/ length B <> 0). { lia. }
+    assert (LEMMA : A <> [] \/ B <> []).
+     { 
+      destruct A eqn:DESA; destruct B eqn:DESB.
+      - destruct HELP3; contradiction.
+      - destruct HELP3; [ contradiction | right; intros contra; inversion contra ].
+      - left. intros contra. inversion contra.
+      - left. intros contra. inversion contra.
+     }
+    destruct LEMMA as [TEST_A | TEST_B].
+    - exists [], A, B. split. simpl. trivial. split. assumption. intros.
+      simpl. apply napp_star; assumption.
+    - exists A, B, []. split. rewrite app_nil_r. trivial. split. assumption. intros.
+      apply MStarApp. assumption. rewrite app_nil_r.
+      induction m.
+      -- simpl. constructor.
+      -- simpl. apply star_app; assumption.
+Qed.
 (* Do not modify the following line: *)
 Definition manual_grade_for_pumping_redux : option (nat*string) := None.
 (** [] *)
@@ -1209,14 +1306,94 @@ Lemma pumping : forall T (re : reg_exp T) s,
         forall m, s1 ++ napp m s2 ++ s3 =~ re.
 
 Proof.
+  
   intros T re s Hmatch.
   induction Hmatch
     as [ | x | s1 re1 s2 re2 Hmatch1 IH1 Hmatch2 IH2
        | s1 re1 re2 Hmatch IH | s2 re1 re2 Hmatch IH
-       | re | s1 s2 re Hmatch1 IH1 Hmatch2 IH2 ];
-    simpl; try lia;
-    intros Hlen.
-(* FILL IN HERE *) Admitted.
+       | re | s1 s2 re Hmatch1 IH1 Hmatch2 IH2 ].
+  - (* MEmpty *)
+    simpl. intros contra. inversion contra.
+
+  - (* Mchar *)
+    simpl. intros contra. lia. (* It solved some irrelevant goal to arithmetic by contradiction :)  *)
+
+  - (* MApp *)
+    intros. rewrite app_length in H. simpl in H. 
+    assert (cases_on_1 := Helper_5 (pumping_constant re1) (length s1)).
+    destruct cases_on_1 as [CASE1 | CASE1].
+      + apply Helper_6 in CASE1. assert (IH1_conc := IH1 CASE1).
+        destruct IH1_conc as [A [B [C [s1_decomposition [B_notnil [len_AB_le_pump1 H_napp]]]]]].
+        exists A, B, (C ++ s2). split. { rewrite s1_decomposition. do 2 rewrite <- app_assoc. reflexivity. }
+        split. { assumption. } split. simpl. { lia. } intros. specialize H_napp with m.
+        do 2 rewrite app_assoc. constructor; try rewrite <- app_assoc; try assumption.
+      + simpl. assert (cases_on_2 := Helper_5 (length s2) (pumping_constant re2)).
+        destruct cases_on_2 as [CASE2 | CASE2].
+          ++ unfold lt in CASE2. assert (sumlen_le_sumpump : S (length s2) + (length s1) <= (length s2) + (length s1)).
+             { lia. } (* Magic :) *) simpl in sumlen_le_sumpump. lia.
+          ++ assert (IH2_conc := IH2 CASE2). 
+             destruct IH2_conc as [A [B [C [s2_decomposition [B_notnil [len_AB_le_pump2 H_napp]]]]]].
+             exists (s1 ++ A), B, C. split. { rewrite s2_decomposition. rewrite <- app_assoc. reflexivity. }
+             split. { assumption. } split. { rewrite app_length. lia. } 
+             intros. specialize H_napp with m. rewrite <- app_assoc. apply MApp; assumption.
+
+    (* GODDDDDDD!!!! *)
+    (* intros. rewrite app_length in H. simpl in H.
+    assert (HELPER := Helper_1 (pumping_constant re1) (pumping_constant re2) (length s1) (length s2) H).
+    destruct HELPER as [pump1_le_lens1 | pump2_le_lens2].
+    + assert (IH1_conc := IH1 pump1_le_lens1).
+      destruct IH1_conc as [A [B [C [s1_decomposition [B_notnil [len_AB_le_pump1 H_napp]]]]]].
+      exists A, B, (C ++ s2). split. 
+      { rewrite s1_decomposition. do 2 rewrite <- app_assoc. reflexivity. } 
+      split. { assumption. } split. { simpl. lia. } 
+      intros. specialize H_napp with m. do 2 rewrite app_assoc. constructor; try rewrite <- app_assoc; try assumption.
+
+    + simpl. assert (IH2_conc := IH2 pump2_le_lens2). 
+      destruct IH2_conc as [A [B [C [s2_decomposition [B_notnil [len_AB_le_pump2 H_napp]]]]]].
+      exists (s1 ++ A), B, C. split.
+      { rewrite s2_decomposition. rewrite <- app_assoc. reflexivity. }
+      split. { assumption. } split. {  } *)
+
+  - (* MUnionL *)
+    simpl. intros. Search (_ + _ <= _ -> _ <= _ /\ _ <= _). apply plus_le in H.
+    destruct H as [pump_len_1 pump_len_2]. assert (IH_on_re1 := IH pump_len_1).
+    destruct IH_on_re1 as [A [B [C H]]]. destruct H as [s1_decomposition H].
+    destruct H as [B_notnil H]. destruct H as [len_AB_le_pump1 H].
+    exists A, B, C. split. { assumption. } split. { assumption. }
+    split. lia. (* Really satisfying! *) intros. specialize H with m. constructor. assumption.
+
+  - (* MUnionR *)
+    simpl. intros. apply plus_le in H. destruct H as [pump_len_1 pump_len_2]. 
+    assert (IH_on_re2 := IH pump_len_2). destruct IH_on_re2 as [A [B [C H]]]. destruct H as [s2_decomposition H].
+    destruct H as [B_notnil H]. destruct H as [len_AB_le_pump2 H]. 
+    exists A, B, C. split. { assumption. } split. { assumption. } split. { lia. }
+    intros. specialize H with m. apply MUnionR. assumption. 
+  
+  - (* MStar0 *)
+    simpl. intros. inversion H. apply pumping_constant_0_false in H1. contradiction.  
+
+  - (* MStarApp *)
+    simpl. intros. rewrite app_length in H.
+      destruct s1 as [ | hd1 s1 ].
+      + simpl. simpl in H. simpl in IH1. simpl in IH2. assert (IH2_conc := IH2 H).
+        destruct IH2_conc as [A [B [C H']]]. destruct H' as [s2_decomposition [B_notnil [lenAB_le_pumpre H_napp]]].
+        exists A, B, C. repeat split; assumption.
+      + simpl. simpl in IH2. 
+        assert (CASE := Helper_5 (length (hd1 :: s1)) (pumping_constant re)).  
+        destruct CASE as [CASE_1 | CASE_2].
+        ++ simpl in CASE_1. exists [], (hd1 :: s1), s2.
+           split. { simpl. trivial. } split. { unfold not. intros contra. inversion contra. }
+           split. { simpl. apply Helper_6 in CASE_1. assumption. }
+           intros. simpl. apply napp_star; assumption.
+        
+        ++ simpl in CASE_2. simpl in IH1. assert (IH1_conc := IH1 CASE_2).
+           destruct IH1_conc as [A [B [C [hd_s1_decomposition [B_notnil [lenAB_le_pumpre H_napp]]]]]].
+           exists A, B, (C ++ s2). split. { rewrite Helper_7. rewrite hd_s1_decomposition. do 2 rewrite <- app_assoc. trivial. }
+           split. { assumption. } split. { assumption. }
+           intros. specialize H_napp with m. assert (re__Star_re := MStar1 T (A ++ napp m B ++ C) re H_napp).
+           assert (HELPER := star_app T (A ++ napp m B ++ C) s2 re re__Star_re Hmatch2). do 2 rewrite <- app_assoc in HELPER.
+           assumption.
+Qed.
 (* Do not modify the following line: *)
 Definition manual_grade_for_pumping_redux_strong : option (nat*string) := None.
 (** [] *)
