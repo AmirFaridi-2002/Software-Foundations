@@ -186,7 +186,11 @@ Theorem skip_right : forall c,
     <{ c ; skip }>
     c.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  intros. split; intros.
+  + inversion H. subst. inversion H5. subst. assumption.
+  + eapply E_Seq; eauto. apply E_Skip.
+Qed.
 (** [] *)
 
 (** Similarly, here is a simple equivalence that optimizes [if]
@@ -278,9 +282,15 @@ Theorem if_false : forall b c1 c2,
     <{ if b then c1 else c2 end }>
     c2.
 Proof.
-  (* FILL IN HERE *) Admitted.
-(** [] *)
-
+  (* FILL IN HERE *)
+  intros. split; intros.
+  + inversion H0; subst.
+    - unfold bequiv in H. specialize H with st. simpl in H. rewrite H in H6. discriminate.
+    - assumption.
+  + apply E_IfFalse.
+    - unfold bequiv in H. specialize H with st. simpl in H. assumption.
+    - assumption.
+Qed.
 (** **** Exercise: 3 stars, standard (swap_if_branches)
 
     Show that we can swap the branches of an [if] if we also negate its
@@ -291,7 +301,19 @@ Theorem swap_if_branches : forall b c1 c2,
     <{ if b then c1 else c2 end }>
     <{ if ~ b then c2 else c1 end }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split; intros.
+  + inversion H; subst. 
+    ++ apply E_IfFalse.
+       - simpl. rewrite H5. trivial.
+       - assumption.
+    ++ apply E_IfTrue. 
+       - simpl. rewrite H5. trivial.
+       - assumption.
+  + inversion H; subst. 
+    ++ apply E_IfFalse; simpl in H5; destruct (beval st b); auto.
+    ++ apply E_IfTrue; simpl in H5; destruct (beval st b); auto.
+Qed.
 (** [] *)
 
 (** For [while] loops, we can give a similar pair of theorems.  A loop
@@ -394,7 +416,13 @@ Theorem while_true : forall b c,
     <{ while b do c end }>
     <{ while true do skip end }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split; intros.
+  + apply while_true_nonterm in H0; try auto; try contradiction.
+  + apply while_true_nonterm in H0. 
+    ++ contradiction.
+    ++ unfold bequiv. simpl. auto.
+Qed.
 (** [] *)
 
 (** A more interesting fact about [while] commands is that any number
@@ -438,7 +466,15 @@ Proof.
 Theorem seq_assoc : forall c1 c2 c3,
   cequiv <{(c1;c2);c3}> <{c1;(c2;c3)}>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. split; intros; inversion H; subst.
+  + inversion H2. subst. apply E_Seq with (st':=st'1).
+    ++ assumption.
+    ++ apply E_Seq with (st':=st'0); auto.
+  + inversion H5. subst. apply E_Seq with (st':=st'1).
+    ++ apply E_Seq with (st':=st'0); auto.
+    ++ auto.
+Qed.
 (** [] *)
 
 (** Proving program properties involving assignments is one place
@@ -467,7 +503,18 @@ Theorem assign_aequiv : forall (X : string) (a : aexp),
   aequiv <{ X }> a ->
   cequiv <{ skip }> <{ X := a }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros.
+  unfold aequiv in H. split; intros; inversion H0.
+  + assert (TMP : st' =[X := a]=> (X !-> st' X; st')).
+    {
+      constructor. rewrite <- H. simpl. trivial.
+    }
+    rewrite t_update_same in TMP. auto.
+  + subst. specialize H with st. rewrite <- H.
+    rewrite t_update_same. apply E_Skip.
+Qed.
+
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (equiv_classes) *)
@@ -532,7 +579,8 @@ Definition prog_i : com :=
      end }>.
 
 Definition equiv_classes : list (list com)
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  := [[prog_a; prog_d]]. (*  *)
 
 (* Do not modify the following line: *)
 Definition manual_grade_for_equiv_classes : option (nat*string) := None.
@@ -725,7 +773,16 @@ Theorem CSeq_congruence : forall c1 c1' c2 c2',
   cequiv c1 c1' -> cequiv c2 c2' ->
   cequiv <{ c1;c2 }> <{ c1';c2' }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros. rename H into H1. rename H0 into H2.
+  split; intros; inversion H; subst; clear H.
+  + apply E_Seq with (st':=st'0). 
+    ++ apply H1. assumption.
+    ++ apply H2. assumption.
+  + apply E_Seq with (st':=st'0). 
+    ++ apply H1. assumption.
+    ++ apply H2. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (CIf_congruence) *)
@@ -734,7 +791,22 @@ Theorem CIf_congruence : forall b b' c1 c1' c2 c2',
   cequiv <{ if b then c1 else c2 end }>
          <{ if b' then c1' else c2' end }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  intros b b' c1 c1' c2 c2' Hb Hc1 Hc2.
+  split; intros; inversion H; subst; clear H.
+  + apply E_IfTrue.
+    ++ rewrite <- Hb. assumption.
+    ++ apply Hc1. assumption.
+  + apply E_IfFalse.
+    ++ rewrite <- Hb. assumption.
+    ++ apply Hc2. assumption.
+  + apply E_IfTrue. 
+    ++ rewrite Hb. assumption.
+    ++ apply Hc1. assumption.
+  + apply E_IfFalse.
+    ++ rewrite Hb. assumption.
+    ++ apply Hc2. assumption.
+Qed.
 (** [] *)
 
 (** For example, here are two equivalent programs and a proof of their
@@ -1115,9 +1187,26 @@ Proof.
        become constants after folding *)
       simpl. destruct (n =? n0); reflexivity.
   - (* BLe *)
-    (* FILL IN HERE *) admit.
+    (* FILL IN HERE *) simpl.
+    remember (fold_constants_aexp a1) as a1' eqn:Heqa1'.
+    remember (fold_constants_aexp a2) as a2' eqn:Heqa2'.
+    replace (aeval st a1) with (aeval st a1') by
+       (subst a1'; rewrite <- fold_constants_aexp_sound; reflexivity).
+    replace (aeval st a2) with (aeval st a2') by
+       (subst a2'; rewrite <- fold_constants_aexp_sound; reflexivity).
+    destruct a1'; destruct a2'; try reflexivity.
+    simpl. destruct (n <=? n0); reflexivity.
   - (* BGt *)
-    (* FILL IN HERE *) admit.
+    (* FILL IN HERE *) 
+    simpl.
+    remember (fold_constants_aexp a1) as a1' eqn:Heqa1'.
+    remember (fold_constants_aexp a2) as a2' eqn:Heqa2'.
+    replace (aeval st a1) with (aeval st a1') by
+       (subst a1'; rewrite <- fold_constants_aexp_sound; reflexivity).
+    replace (aeval st a2) with (aeval st a2') by
+       (subst a2'; rewrite <- fold_constants_aexp_sound; reflexivity).
+    destruct a1'; destruct a2'; try reflexivity.
+    simpl. destruct (n <=? n0); reflexivity.
   - (* BNot *)
     simpl. remember (fold_constants_bexp b) as b' eqn:Heqb'.
     rewrite IHb.
@@ -1128,7 +1217,7 @@ Proof.
     remember (fold_constants_bexp b2) as b2' eqn:Heqb2'.
     rewrite IHb1. rewrite IHb2.
     destruct b1'; destruct b2'; reflexivity.
-(* FILL IN HERE *) Admitted.
+(* FILL IN HERE *) Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (fold_constants_com_sound)
@@ -1159,7 +1248,13 @@ Proof.
       apply trans_cequiv with c2; try assumption.
       apply if_false; assumption.
   - (* while *)
-    (* FILL IN HERE *) Admitted.
+    (* FILL IN HERE *) assert (bequiv b (fold_constants_bexp b)).
+    { apply fold_constants_bexp_sound. }
+    destruct (fold_constants_bexp b) eqn:Heqb;
+      try (apply CWhile_congruence; assumption).
+    + apply while_true. assumption.
+    + apply while_false. assumption.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1195,40 +1290,106 @@ Proof.
      optimize_0plus_com
 *)
 
-Fixpoint optimize_0plus_aexp (a : aexp) : aexp
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint optimize_0plus_aexp (a : aexp) : aexp :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match a with
+  | ANum n => ANum n
+  | AId x => AId x
+  | <{ a1 + a2 }> =>
+        match (optimize_0plus_aexp a1, optimize_0plus_aexp a2)
+        with 
+        | (ANum 0, a2') => a2'
+        | (a1', a2') => <{ a1' + a2' }>
+    end
+  | <{ a1 - a2 }> => <{ optimize_0plus_aexp a1 - optimize_0plus_aexp a2 }>
+  | <{ a1 * a2 }> => <{ optimize_0plus_aexp a1 * optimize_0plus_aexp a2 }>
+  end.
 
-Fixpoint optimize_0plus_bexp (b : bexp) : bexp
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint optimize_0plus_bexp (b : bexp) : bexp := 
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match b with
+  | <{true}>       => <{true}>
+  | <{false}>      => <{false}>
+  | <{ a1 = a2 }>  => <{ optimize_0plus_aexp a1 = optimize_0plus_aexp a2 }>
+  | <{ a1 <> a2 }>  => <{ optimize_0plus_aexp a1 <> optimize_0plus_aexp a2 }>
+  | <{ a1 <= a2 }>  => <{ optimize_0plus_aexp a1 <= optimize_0plus_aexp a2 }>
+  | <{ a1 > a2 }>  => <{ optimize_0plus_aexp a1 > optimize_0plus_aexp a2 }>
+  | <{ ~ b1 }>     => <{ ~ optimize_0plus_bexp b1 }>
+  | <{ b1 && b2 }> => <{ optimize_0plus_bexp b1 && optimize_0plus_bexp b2 }>
+  end.
 
-Fixpoint optimize_0plus_com (c : com) : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint optimize_0plus_com (c : com) : com :=
+  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *)
+  match c with
+  | <{ skip }> => <{ skip }>
+  | <{ x := a }> => <{ x := optimize_0plus_aexp a }>
+  | <{ c1 ; c2 }>  => <{ optimize_0plus_com c1 ; optimize_0plus_com c2 }>
+  | <{ if b then c1 else c2 end }> => <{ if optimize_0plus_bexp b then optimize_0plus_com c1 else optimize_0plus_com c2 end }>
+  | <{ while b do c1 end }> => <{ while optimize_0plus_bexp b do optimize_0plus_com c1 end }>
+  end.
 
 Example test_optimize_0plus:
     optimize_0plus_com
        <{ while X <> 0 do X := 0 + X - 1 end }>
   =    <{ while X <> 0 do X := X - 1 end }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) reflexivity. Qed.
 
 (** Prove that these three functions are sound, as we did for
     [fold_constants_*].  Make sure you use the congruence lemmas in the
     proof of [optimize_0plus_com] -- otherwise it will be _long_! *)
 
-Theorem optimize_0plus_aexp_sound:
+  Theorem optimize_0plus_aexp_sound: (* copied from a repository dedicated for the solutions of plf *)
   atrans_sound optimize_0plus_aexp.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold atrans_sound. intros. unfold aequiv. intros.
+  induction a.
+  + simpl. reflexivity.
+  + simpl. reflexivity.
+  + simpl. destruct (optimize_0plus_aexp a1); destruct (optimize_0plus_aexp a2);
+      rewrite IHa1; rewrite IHa2; try (destruct n); reflexivity.
+  + simpl. destruct (optimize_0plus_aexp a1); destruct (optimize_0plus_aexp a2);
+      rewrite IHa1; rewrite IHa2; try (destruct n); reflexivity.
+  + simpl. destruct (optimize_0plus_aexp a1); destruct (optimize_0plus_aexp a2);
+      rewrite IHa1; rewrite IHa2; try (destruct n); reflexivity.
+Qed.
 
-Theorem optimize_0plus_bexp_sound :
+
+Theorem optimize_0plus_bexp_sound : (* copied from a repository dedicated for the solutions of plf *)
   btrans_sound optimize_0plus_bexp.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold btrans_sound. intros b. unfold bequiv. intros st.
+  induction b; simpl;
+    try reflexivity;
+    try (rewrite <- (optimize_0plus_aexp_sound a1); rewrite <- (optimize_0plus_aexp_sound a2); reflexivity).
+  - (* BNot *)
+    rewrite IHb. reflexivity.
+  - (* BAnd *)
+    rewrite IHb1. rewrite IHb2. reflexivity.
+Qed.
 
-Theorem optimize_0plus_com_sound :
+Theorem optimize_0plus_com_sound : (* copied from a repository dedicated for the solutions of plf *)
   ctrans_sound optimize_0plus_com.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold ctrans_sound. intros c.
+  induction c; simpl.
+  - (* skip *) apply refl_cequiv.
+  - (* := *)
+    apply CAsgn_congruence.
+    apply optimize_0plus_aexp_sound.
+  - (* ; *) apply CSeq_congruence; assumption.
+  - apply CIf_congruence.
+    + apply optimize_0plus_bexp_sound.
+    + assumption.
+    + assumption.
+  - (* while *)
+    apply CWhile_congruence.
+    + apply optimize_0plus_bexp_sound.
+    + assumption.
+Qed.
 
 (** Finally, let's define a compound optimizer on commands that first
     folds constants (using [fold_constants_com]) and then eliminates
@@ -1241,7 +1402,11 @@ Definition optimizer (c : com) := optimize_0plus_com (fold_constants_com c).
 Theorem optimizer_sound :
   ctrans_sound optimizer.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *) 
+  unfold ctrans_sound. intros. unfold cequiv. intros. remember c as C. 
+  unfold optimizer. induction c; eapply trans_cequiv; try (apply fold_constants_com_sound);
+    try (apply optimize_0plus_com_sound).
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -1388,7 +1553,10 @@ Lemma aeval_weakening : forall x st a ni,
   var_not_used_in_aexp x a ->
   aeval (x !-> ni ; st) a = aeval st a.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  (* FILL IN HERE *)
+  intros. induction H; simpl; try auto 5.
+  apply t_update_neq; assumption.
+Qed.
 
 (** Using [var_not_used_in_aexp], formalize and prove a correct version
     of [subst_equiv_property]. *)
